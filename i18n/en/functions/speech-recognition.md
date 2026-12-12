@@ -1,104 +1,129 @@
 # Speech recognition
 
 This is SSP's built-in speech recognition feature.<br>
-It cannot recognize free-form sentences, but it lets you reliably give commands by voice.
+It cannot recognize arbitrary sentences, but it reliably follows spoken commands.
 
-You can choose the recognition engine to use and train it to improve accuracy from 「[Speech recognition/Voice synthesis](../config/dictation.md)」 in Preferences.
+In Preferences, under [Speech recognition/Voice synthesis](../config/dictation.md), you can select the recognition engine and train it to improve accuracy.
 
 !!! tip "ヒント"
 
-    For information about the feature that reads a ghost's lines aloud, see the 「[Voice synthesis](speech-synthesis.md)」 page.
+    For the feature that reads ghost dialogue aloud, see [Voice synthesis](speech-synthesis.md).
 
 ## Getting started
 
 1. Connect a microphone to your computer (a headset is also fine).
-2. From the right-click menu, select 「Functions」→「Speech recognition」. A small window (the palette) labeled 「Speech recognition」 opens.
-3. Check that the palette's volume meter moves when you speak into the microphone. If it does not, check that the correct microphone is selected and check 「Audio input source」 in 「[Speech recognition/Voice synthesis](../config/dictation.md)」 in Preferences.
-4. Then speak to the ghost, following the steps in 「Basic operation」 below.
+2. Select “Functions”→“Speech recognition” from the right-click menu. A small window labeled “Speech recognition” (the palette) opens.
+3. Speak into the microphone and check that the volume meter on the palette moves. If it does not, check “Voice input source” under [Speech recognition/Voice synthesis](../config/dictation.md) in Preferences to make sure the correct microphone is selected.
+4. Follow the steps under “Basic operation” below to speak to a ghost.
 
-Speech recognition works only while the palette is open. Close it using the 「×」 at the upper right of the palette or the Esc key to stop speech recognition.<br>
-If you exit SSP while the palette is open, it will open automatically the next time you start SSP, and recognition will resume. If you no longer need it, close the palette before exiting.<br>
-The palette remembers its position.
+Speech recognition works only while the palette is open. Closing the palette stops speech recognition. You can close it in any of the following ways:
+
+- Click “×” at the top right of the palette.
+- Press the Esc key.
+- Select “Functions”→“Speech recognition” again.
+
+If you quit SSP with the palette open, it will open automatically and resume recognition the next time you start SSP. Close it before quitting when you no longer need it.<br>
+The palette's position is remembered.
+
+When you open or close the palette, the ghost receives `OnVoiceRecognitionStatus`.
 
 !!! tip "ヒント"
 
-    In environments where speech recognition is unavailable, for example because no speech recognition engine is installed on the computer, opening the palette will not recognize anything. In that case, the speech recognition options in Preferences are also grayed out.
+    If speech recognition is unavailable, for example because no recognition engine is installed on your computer, nothing will be recognized even if you open the palette. In that case, the speech recognition settings in Preferences will also be grayed out.
 
 ## Understanding the palette
 
-The palette consists of three sections—「Conversation partner」, 「Request」, and 「Content」—with a volume meter and status display below them.<br>
-The highlighted section shows what you should say next.
+![Diagram of the speech recognition palette](../assets/screenshots/functions/speech-recognition/palette.svg)
+
+The palette has three sections: “Conversation partner,” “Request,” and “Content,” followed by a volume meter and a status display.<br>
+The section whose label is black and the highlighted field show what you can say at any given time.
 
 - **Conversation partner**<br>
-  Shows who you are speaking to (in the format 「Character name | Ghost name」).
+  Shows who you are speaking to, in the form “Character name | Ghost name.”
 - **Request**<br>
-  Shows the words of the choice in the balloon that was recognized most recently.
+  Shows the most recently recognized choice from the balloon.
 - **Content**<br>
-  Shows a list of options to choose from after selecting something from 「Menu」. The palette extends downward to show the list only while this section is in use.
+  Shows a list of options when you select something from a “Menu.” The palette expands downward to show the list only while this section is in use.
 - **Volume meter**<br>
-  Shows the volume of the sound picked up by the microphone. If it does not move when you speak, your voice is not being picked up.
-- **Status display at the lower right**<br>
-  Shows the last words recognized. Use it to check when the words recognized differ from what you expected.<br>
-  Right after startup, 「\[Ready\]」 is shown. 「\[Update/Pause\]」 or 「\[ModeChange/Pause\]」 appears briefly when the choices are updated or the section changes (speech is not recognized during this time, so wait a moment and try speaking again).
+  Shows the level of the voice picked up by the microphone. If it does not move when you speak, your voice is not being picked up.
+- **Status display at the bottom right**<br>
+  Shows the last recognized words. Use it to check whether what was heard differs from what you intended to say.<br>
+  It displays “\[Ready\]” immediately after startup, and briefly displays “\[Update/Pause\]” or “\[ModeChange/Pause\]” when choices are updated or the active section changes. It does not listen during these moments. Wait and speak again.
 
 ## Basic operation
 
-When you start, the 「Conversation partner」 section is highlighted, and the other sections are inactive.<br>
-First, clearly say who you want to talk to.
+When you first start, the “Conversation partner” field is highlighted and the others are inactive.<br>
+First, clearly say the name of the person you want to speak to.
 
-The sequence is: 「Call the conversation partner → Make a request (→ Select content if needed)」.<br>
-For example: say 「Emily」 → say 「Menu Shell」 → say 「3」 from the displayed list → Emily's shell changes.
+The sequence is “Call a conversation partner → Make a request (→ Select content if necessary).”<br>
+Example: Call “Emily” → Say “Menu Shell” → Say “3” from the displayed list → Emily's shell changes.
+
+The words that can be recognized differ by section. Only words for the currently active section are recognized.
+
+| Section | Recognized words |
+|---|---|
+| Conversation partner | The conversation partner's name |
+| Request | Choices and anchors, “Menu ...,” “Cancel,” another conversation partner's name |
+| Content | List items, numbers, “Tsugi e,” “Mae e,” “Saki e,” “Modoru,” “Cancel” |
 
 ### Conversation partner
 
-The name of the person you want to give voice commands to. Say any of the following names of a **currently running ghost** to speak to that ghost:
+This is the name of the person you want to address with voice commands. Say any of the following for a **currently running ghost** to address that character.
 
 - The ghost's name
-- The name of the main character (`\0`)
-- The name of a sub character (`\1`) …… Calling this name means you are speaking to that ghost's **sub character**.
+- The main character's name (`\0`)
+- The sub-character's name (`\1`) ... Calling this name addresses the ghost's **sub-character**.
 
-For example, for Emily/Phase4.5, say 「Emily」, 「Teddy」, or 「Emilio」. Usually, 「Emily」 is best.<br>
-When you call a name, the conversation partner is shown in the section, and the palette moves on to 「Request」. If the ghost supports it, a menu also appears in the balloon as soon as you call its name.<br>
-When you start or exit a ghost, the list of names you can call is updated automatically. Names of ghosts that are not running will not be recognized.
+For example, for Emily/Phase4.5, say “Emily,” “Teddy,” or “Emilio.” “Emily” is usually the best choice.<br>
+When you call a name, the person appears in the conversation partner field and the palette advances to the “Request” section.
+
+The words you use to call the character are sent to the ghost as `OnVoiceRecognitionWord` (Reference0 is 0 for the main character and 1 for the sub-character). If the ghost supports this event, a menu appears in the balloon when you call. If the ghost does not respond to this event, the result is the same as double-clicking that character.
+
+The list of names you can call updates automatically when ghosts start or exit. Calling the name of a ghost that is not running has no effect. If the ghost you were speaking to exits, the palette returns to the “Conversation partner” section.
 
 ### Request
 
-Say the request you want the ghost to carry out. The following requests can be recognized.
+Say what you want the ghost to do. The following requests are recognized.
 
 | What to say | Function |
 |---|---|
-| A choice or anchor displayed in the balloon | All displayed choices and anchors can be recognized. When recognized, the choice or anchor is selected. The words that can be recognized are updated automatically when choices appear or disappear. |
-| 「Menu Shell」 | Shell switching feature ⇒ Select 「Content」 |
-| 「Menu Change ghost」 | Change ghost feature ⇒ Select 「Content」 |
-| 「Menu Call another ghost」 | Ghost calling feature ⇒ Select 「Content」 |
-| 「Menu Balloon」 | Balloon switching feature ⇒ Select 「Content」 |
-| 「Cancel」 | Cancel the request and return to 「Conversation partner」 |
-| The name of another conversation partner | Switch the conversation partner to that person. |
+| A choice or anchor displayed in the balloon | All displayed choices and anchors can be recognized. When one is recognized, it is selected. The recognized words update automatically as choices appear or disappear. |
+| “Menu Shell” | Changes the shell ⇒ proceeds to “Content” selection |
+| “Menu Change ghost” | Changes the ghost ⇒ proceeds to “Content” selection |
+| “Menu Call another ghost” | Calls another ghost ⇒ proceeds to “Content” selection |
+| “Menu Balloon” | Changes the balloon ⇒ proceeds to “Content” selection |
+| “Cancel” | Cancels the request and returns to “Conversation partner” |
+| Another conversation partner's name | Switches the conversation partner to that person. |
 
-Say 「Menu」 followed by the item name. The item name is the name shown in the right-click menu (such as 「Shell」 or 「Balloon」).<br>
-Say 「Cancel」 to cancel the request and return to the 「Conversation partner」 section. To change who you are speaking to, you can also call the name of the person you want to speak to without saying 「Cancel」 first.
+Say “Menu” and the item name together. The item name is the name shown in the right-click menu, such as “Shell” or “Balloon”; when you change SSP's display language, use the name in that language.<br>
+Say “Cancel” to cancel the request and return to the conversation partner section. To change conversation partners, you can also call the new partner's name directly without saying “Cancel.”
+
+The words for a choice are sent to the ghost as `OnVoiceRecognitionWord`. If the ghost responds to this event, its response takes priority. If it does not respond, the choice is selected.<br>
+If a choice has the same wording as “Cancel,” the choice takes priority.
 
 ### Content
 
-This section appears when there are multiple options to choose from, such as after selecting 「Menu Shell」.<br>
-Say the name of an option shown in the list, or one of the special commands below.
+This section appears when there are further choices, such as when you select “Menu Shell.”<br>
+Say a choice displayed in the list or one of the special commands below. Conversation partner names are not recognized in this section. To change partners, first say “Cancel” to go back.
 
-- The list shows up to 10 items per page, with numbered icons from 1 to 10. If there are many items, they are split across pages.
-- The 「Change ghost」 and 「Call another ghost」 lists include all installed ghosts, not just those that are running. You can select a ghost by its name, or by the name of its main character or sub character.
-- The 「Shell」 list includes the shells of the conversation partner's ghost. The 「Balloon」 list includes all installed balloons.
-- After you make a selection, the palette returns to 「Conversation partner」 for 「Change ghost」, and to 「Request」 for all other selections.
+- The list displays up to 10 items per page, with numbered icons from 1 to 10. Longer lists are split into pages.
+- The “Change ghost” and “Call another ghost” lists contain installed ghosts, not just running ones. You can select a ghost by its name or by the name of its main or sub-character.
+- The “Shell” list contains the conversation partner ghost's shells. The “Balloon” list contains installed balloons.
+- After you make a selection, the palette returns to the conversation partner section for “Change ghost,” or to the “Request” section for other selections.
 
 | What to say | Function |
 |---|---|
-| A number (spoken in Japanese) | Say the number shown on the icon before an option to get the same result as selecting that item. |
-| 「Next」, 「Previous」 | Turn to the next or previous page of choices. 「Next」 appears in the list only when there is a next page, and 「Previous」 appears only when there is a previous page. |
-| 「Forward」, 「Back」 | Turn 10 pages at a time. 「Forward」 appears in the list only when there are pages more than 10 pages ahead, and 「Back」 appears only when you are on page 11 or later. |
-| 「Cancel」 | Cancel the selection and return to 「Request」 |
+| A number (spoken in Japanese) | Say the number shown in the icon at the beginning of a choice to select that item. |
+| “Tsugi e” (Next), “Mae e” (Previous) | Turns the page of choices. “Tsugi e” appears in the list only when there is a next page, and “Mae e” only when there is a previous page. |
+| “Saki e” (Forward), “Modoru” (Back) | Moves through the choices 10 pages at a time. “Saki e” appears in the list only when there are pages beyond the page 10 pages ahead; “Modoru” appears only when you are on page 11 or later. |
+| “Cancel” | Cancels the selection and returns to “Request” |
 
-## If speech is not recognized correctly
+“Tsugi e,” “Mae e,” “Saki e,” and “Modoru” are Japanese words regardless of SSP's display language. Use the word for “Cancel” in the display language.
 
-- Check whether the volume meter moves. If it does not, the microphone may not be selected or may be muted. Check 「Audio input source」 and the microphone volume in Windows sound settings.
-- Recognition works better in a quiet place if you speak clearly in one breath. Say long names without pausing.
-- If your environment supports 「Training」, which teaches the recognition engine the characteristics of your voice, run it from 「[Speech recognition/Voice synthesis](../config/dictation.md)」 in Preferences to improve recognition.
-- Check that you are calling the correct name. Only the names of running ghosts can be recognized.
-- If a choice appears but your words are not recognized, recognition may be paused while the choices are updated right after they appear. Wait a moment and try speaking again.
+## If recognition is not working well
+
+- Check whether the volume meter moves. If it does not, the microphone may not be selected or may be muted. Check “Voice input source” and the microphone volume in Windows sound settings.
+- Recognition is more likely to work in a quiet place if you speak clearly and in one breath. Say long names without breaking them up.
+- If your environment supports “training” the recognition engine to learn your voice, running it from [Speech recognition/Voice synthesis](../config/dictation.md) in Preferences can improve recognition.
+- Check that you called the correct name. Only the names of running ghosts are recognized.
+- If words are not recognized even though choices have appeared, the palette may still be updating immediately after they appear and may not be listening. Wait a moment and speak again.

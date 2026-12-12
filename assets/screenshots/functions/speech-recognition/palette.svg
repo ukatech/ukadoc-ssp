@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 270" width="380" height="270" font-family="'Yu Gothic UI','Meiryo UI','Segoe UI',sans-serif" role="img" aria-label="音声認識パレットの模式図">
+<title>音声認識パレットの模式図（「内容」の段で一覧から選んでいるところ）</title>
+<rect x="0.5" y="0.5" width="379" height="269" fill="#f0f0f0" stroke="#5a5a5a" stroke-width="1"/>
+<rect x="1" y="1" width="378" height="24" fill="#ffffff"/>
+<text x="10" y="17" font-size="12" fill="#1a1a1a" text-anchor="start">音声認識</text>
+<text x="364" y="17" font-size="12" fill="#1a1a1a" text-anchor="middle">✕</text>
+<rect x="1" y="25" width="378" height="190" fill="#ffffff"/>
+<!-- 会話相手 -->
+<text x="64" y="50" font-size="12" fill="#8a8a8a" text-anchor="end">会話相手</text>
+<rect x="72.5" y="34.5" width="298" height="22" fill="#f0f0f0" stroke="#a0a0a0" stroke-width="1"/>
+<text x="80" y="50" font-size="12" fill="#1a1a1a" text-anchor="start">エミリ | Emily/Phase4.5</text>
+<!-- お願い -->
+<text x="64" y="80" font-size="12" fill="#8a8a8a" text-anchor="end">お願い</text>
+<rect x="72.5" y="64.5" width="298" height="22" fill="#f0f0f0" stroke="#a0a0a0" stroke-width="1"/>
+<text x="80" y="80" font-size="12" fill="#1a1a1a" text-anchor="start">メニュー シェル</text>
+<!-- 内容 -->
+<text x="64" y="109" font-size="12" fill="#1a1a1a" text-anchor="end">内容</text>
+<rect x="72.5" y="94.5" width="298" height="112" fill="#ffffe1" stroke="#a0a0a0" stroke-width="1"/>
+<g font-size="12" fill="#1a1a1a">
+<rect x="78" y="100" width="14" height="14" fill="#3b82c4"/>
+<text x="85" y="111" font-size="10" fill="#ffffff" text-anchor="middle">1</text>
+<text x="100" y="111" text-anchor="start">master</text>
+<rect x="78" y="120" width="14" height="14" fill="#3b82c4"/>
+<text x="85" y="131" font-size="10" fill="#ffffff" text-anchor="middle">2</text>
+<text x="100" y="131" text-anchor="start">summer</text>
+<rect x="78" y="140" width="14" height="14" fill="#3b82c4"/>
+<text x="85" y="151" font-size="10" fill="#ffffff" text-anchor="middle">3</text>
+<text x="100" y="151" text-anchor="start">winter</text>
+<rect x="78" y="160" width="14" height="14" fill="#b8b8b8"/>
+<text x="100" y="171" text-anchor="start">次へ</text>
+<rect x="78" y="180" width="14" height="14" fill="#b8b8b8"/>
+<text x="100" y="191" text-anchor="start">キャンセル</text>
+</g>
+<!-- 音量メーターと状態表示 -->
+<rect x="8.5" y="224.5" width="104" height="24" fill="#e6e6e6" stroke="#8a8a8a" stroke-width="1"/>
+<rect x="10" y="226" width="62" height="21" fill="#06b025"/>
+<text x="372" y="241" font-size="12" fill="#1a1a1a" text-anchor="end">メニュー シェル</text>
+<!-- 注記 -->
+<g font-size="11" fill="#555555">
+<text x="10" y="264" text-anchor="start">ラベルが黒い段が、いま言葉を認識する段です。</text>
+</g>
+</svg>

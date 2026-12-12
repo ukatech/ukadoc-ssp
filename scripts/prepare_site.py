@@ -83,6 +83,7 @@ PAGES = {
     'explorer-menu': 'functions/explorer/menu.md',
     'pictureviewer': 'functions/pictureviewer.md',
     'archiveviewer': 'functions/archiveviewer.md',
+    'backlog': 'functions/backlog.md',
     'windowmode': 'functions/windowmode.md',
     'speech_recognition': 'functions/speech-recognition.md',
     'speech_synthesis': 'functions/speech-synthesis.md',

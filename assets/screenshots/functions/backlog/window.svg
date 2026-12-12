@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" width="640" height="330" font-family="'Yu Gothic UI','Meiryo UI','Segoe UI',sans-serif" role="img" aria-label="バックログの画面構成の模式図">
+<title>バックログの画面構成の模式図</title>
+<rect x="0.5" y="0.5" width="639" height="329" fill="#ffffff" stroke="#5a5a5a" stroke-width="1"/>
+<rect x="1" y="1" width="638" height="30" fill="#ffffff"/>
+<rect x="9" y="9" width="14" height="14" fill="#e0457b" rx="3"/>
+<text x="31" y="21" font-size="12" fill="#1a1a1a" text-anchor="start">ゴーストの名前</text>
+<text x="556" y="21" font-size="12" fill="#1a1a1a" text-anchor="middle">─</text>
+<text x="590" y="21" font-size="12" fill="#1a1a1a" text-anchor="middle">□</text>
+<text x="624" y="21" font-size="12" fill="#1a1a1a" text-anchor="middle">✕</text>
+<rect x="1" y="31" width="618" height="268" fill="#ffffff"/>
+<rect x="619" y="31" width="20" height="268" fill="#f0f0f0"/>
+<rect x="621" y="150" width="16" height="145" fill="#c1c1c1"/>
+<!-- 会話1 -->
+<rect x="8" y="40" width="48" height="48" fill="#fbe6ee" stroke="#e33b3b" stroke-width="1"/>
+<circle cx="32" cy="64" r="15" fill="#f6d3b8"/>
+<circle cx="27" cy="62" r="2" fill="#333"/>
+<circle cx="37" cy="62" r="2" fill="#333"/>
+<polygon points="72,40 602,40 610,48 610,88 64,88 64,48" fill="#ffffff" stroke="#e33b3b" stroke-width="3" stroke-linejoin="miter"/>
+<text x="76" y="69" font-size="13" fill="#1a1a1a" text-anchor="start">こんにちは。今日はいい天気ですね。</text>
+<rect x="8" y="96" width="48" height="48" fill="#e6eefb" stroke="#3b6fd8" stroke-width="1"/>
+<circle cx="32" cy="120" r="15" fill="#f6d3b8"/>
+<circle cx="27" cy="118" r="2" fill="#333"/>
+<circle cx="37" cy="118" r="2" fill="#333"/>
+<polygon points="64,96 610,96 610,136 602,144 72,144 64,136" fill="#ffffff" stroke="#3b6fd8" stroke-width="3" stroke-linejoin="miter"/>
+<text x="76" y="125" font-size="13" fill="#1a1a1a" text-anchor="start">そうですね。散歩に行きましょうか。</text>
+<!-- 選んだ選択肢 -->
+<rect x="8" y="160" width="48" height="48" fill="none" stroke="#888888" stroke-width="1"/>
+<polygon points="72,160 602,160 610,168 610,208 64,208 64,168" fill="#ffffff" stroke="#888888" stroke-width="3" stroke-linejoin="miter"/>
+<text x="76" y="189" font-size="13" fill="#1a1a1a" text-anchor="start">散歩に行く</text>
+<!-- 会話2 -->
+<rect x="8" y="216" width="48" height="48" fill="#fbe6ee" stroke="#e33b3b" stroke-width="1"/>
+<circle cx="32" cy="240" r="15" fill="#f6d3b8"/>
+<circle cx="27" cy="238" r="2" fill="#333"/>
+<circle cx="37" cy="238" r="2" fill="#333"/>
+<polygon points="64,216 610,216 610,256 602,264 72,264 64,256" fill="#ffffff" stroke="#e33b3b" stroke-width="3" stroke-linejoin="miter"/>
+<text x="76" y="245" font-size="13" fill="#1a1a1a" text-anchor="start">いいですね。行ってらっしゃい。</text>
+<!-- ステータスバー -->
+<rect x="1" y="299" width="638" height="30" fill="#f0f0f0"/>
+<rect x="1" y="299" width="638" height="1" fill="#a0a0a0"/>
+<text x="10" y="319" font-size="12" fill="#1a1a1a" text-anchor="start">Update : 2026-12-13 10:24:15</text>
+<!-- 注記 -->
+<g font-size="11">
+<text x="598" y="80" text-anchor="end" fill="#a02020">\0（赤系）</text>
+<text x="598" y="136" text-anchor="end" fill="#2050b0">\1（青系）</text>
+<text x="598" y="200" text-anchor="end" fill="#666666">選んだ選択肢（灰色）</text>
+<text x="598" y="256" text-anchor="end" fill="#a02020">\0（赤系）</text>
+</g>
+</svg>
