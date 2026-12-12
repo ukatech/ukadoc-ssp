@@ -1,66 +1,66 @@
-# Settings: External Applications
+# Settings: External applications
 
-This page explains the “External Applications” page in the dialog opened by selecting “Preferences” in the “Settings” submenu of the right-click menu.
+This page explains the External applications page in the dialog opened by selecting Preferences from the Options submenu of the right-click menu.
 
-This page lets you configure applications to launch from SSP.
+On this page, you can configure the applications launched by SSP.
 
-These are applications that SSP launches as needed. Usually, default settings and other options are detected automatically, so you do not necessarily need to configure them.
+These settings control applications that SSP launches when needed. Default applications are usually detected automatically, so you do not necessarily need to configure them.
 
-## Item descriptions
+## Setting descriptions
 
 ### Browser settings
 
-Configure the browser to use when opening URLs from recommendations and similar sources.<br>
-Set this only if you want to use a different browser.<br>
-Usually, if this field is blank, the browser set as the default (which in most cases is Internet Explorer) is used, so you probably do not need to configure it.
+This setting specifies the browser used to open URLs from recommendations and elsewhere.<br>
+Configure it if you want to use a different browser.<br>
+If left blank, the default browser (Internet Explorer in most cases) is normally used, so you probably do not need to change it.
 
 ### File manager settings
 
-Configure the software to launch when a file management program is needed, such as when you select “Open” from Explorer’s right-click menu.<br>
-Usually, if this field is blank, Windows Explorer is launched, so you do not need to configure it.
+This setting specifies the file manager launched when needed, such as when you select Open from the Explorer right-click menu.<br>
+If left blank, Windows Explorer is normally launched, so you do not need to change it.
 
 ### Editor settings
 
-Configure the application to use when opening a text file from a ghost.<br>
-Usually, if this field is blank, the default application, such as Notepad, is used, so you probably do not need to configure it.
+This setting specifies the application used to open text files from a ghost.<br>
+If left blank, the default application, such as Notepad, is normally used, so you probably do not need to change it.
 
 **Arguments**: You can specify arguments to pass to the editor.<br>
-%1 is replaced with the file name (full path), and %2 is replaced with the line selected when the file was opened (a number).
+%1 is replaced with the file name (full path), and %2 with the selected line when the file is opened (a number).
 
 ### Mail client settings
 
-Configure the mail client to use when a ghost launches a mail program or issues a command to create a new email.<br>
-Usually, if this field is blank, the mail client set as the default is used, so you probably do not need to configure it.
+This setting specifies the mail client used when a ghost requests that a mail client be launched or a new message be created.<br>
+If left blank, the default mail client is normally used, so you probably do not need to change it.
 
-**Arguments**: Specify the arguments to use only when sending a new email. Configure how the email address is passed to the mail client when it receives a command to create a new email. The settings differ for each mail client, so refer to its documentation.
+**Arguments**: Specify arguments used only when sending a new message. This determines how the email address is passed to the mail client when a request to create a new message is received. The settings differ by mail client, so consult its documentation.
 
 The %1 portion is replaced with "mailto:address".
 
 Example for EdMax:　/A="%1"<br>
-Example for Becky!Ver2:　"%1"<br>
+Example for Becky! Ver2:　"%1"<br>
 Example for Outlook Express:　/mailurl:%1
 
 ### Version control tools
 
-By running Subversion or Git from SSP, you can update a version control tool using the same operation as updating a regular ghost.<br>
-Here you can manually select which of these tools to run.<br>
-These tools are usually detected automatically, so you do not need to configure them.
+By running Subversion or Git from SSP, you can update using a version control tool in the same way you would update a regular ghost.<br>
+Here, you can manually select which of these tools to run.<br>
+They are normally detected automatically, so you do not need to configure this.
 
 - **Subversion**<br>
-  If this field is blank, TortoiseSVN is detected automatically.
+  If left blank, SSP automatically searches for TortoiseSVN.
 - **Git**<br>
-  If this field is blank, TortoiseGit is detected automatically.
+  If left blank, SSP automatically searches for TortoiseGit.
 
-**Note**:<br>
-※If both the browser and mail client fields are blank, the settings in the “Internet” Control Panel are used.<br>
-※If the file manager field is blank, Windows Explorer is used.<br>
-※If the editor field is blank, the application associated with .txt files is used. Usually, this is Notepad.
+**Notes**:<br>
+※ If both the browser and mail client fields are blank, the settings in the Internet Control Panel are used.<br>
+※ If the file manager field is blank, Windows Explorer is used.<br>
+※ If the editor field is blank, the application associated with .txt files is used. This is normally Notepad.
 
 ## Buttons at the bottom
 
 - **Help**<br>
-  Opens the help page for the page currently selected in the Preferences dialog (that is, this page).<br>
-  The “?” mark at the top right of the dialog does the same thing.
+  Opens the help for the current page of the Preferences dialog (that is, this page).<br>
+  The "?" button at the top right of the dialog does the same.
 - **Close**<br>
   Closes the Preferences dialog.<br>
-  The “×” mark at the top right of the dialog does the same thing.
+  The "×" button at the top right of the dialog does the same.

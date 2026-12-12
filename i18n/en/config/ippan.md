@@ -1,73 +1,73 @@
-# Settings: General
+# Options: General
 
-This page explains the “General” page of the dialog opened by selecting “Preferences” in the “Settings” submenu of the right-click menu.
+This page explains the General page of the dialog opened by selecting Preferences in the Options submenu of the right-click menu.
 
-This page contains settings that apply to SSP as a whole.
+Use this page to configure settings for SSP as a whole.
 
-## Item descriptions
+## Settings
 
-- **Automatically check whether SSP has been updated**<br>
-  Automatically runs the SSP update check. If the checkbox is gray or shown as a horizontal bar, SSP asks whether to install an update when one is available. If checked, the update is downloaded automatically and SSP is replaced with the new version when it starts next time.
+- **Automatically check for SSP updates**<br>
+  Automatically checks for SSP updates. When the checkbox is gray or shows a horizontal bar, SSP asks whether to install available updates. When checked, SSP downloads updates automatically and installs them the next time it starts.
 - **Associate files with SSP**<br>
-  Associates files such as NAR (Nanika ARchive = package files for ghosts, shells, and other items) with SSP, so you can install them by double-clicking them while SSP is running.<br>
-  This option can usually be ON without causing any problems. Turn it OFF if you want to use SSP alongside other Ukagaka-compatible software, or if you do not want SSP to modify the registry. It is OFF by default.
+  Associates files such as NAR (Nanika ARchive, a package file for ghosts, shells, and more) with SSP, so you can install them by double-clicking them while SSP is running.<br>
+  This is generally safe to enable, but disable it if you also use another Nanika implementation or do not want the registry modified. It is disabled by default.
 - **Always show the uninstall menu**<br>
-  Normally, the menu is controlled by the ghost's settings. Turn this ON to always show a button for uninstalling the ghost.
-- **Always show the taskbar tray icon**<br>
-  If this is unchecked, the taskbar tray icon is shown only when the ghost is minimized.<br>
-  Unless you have a problem such as limited system resources, it is recommended to leave this ON.
-- **Show the README after installation**<br>
-  Displays the ghost's documentation when installation is complete.
+  The menu is normally controlled by the ghost, but enabling this always displays the button for uninstalling the ghost.
+- **Always show the system tray icon**<br>
+  When unchecked, the system tray icon appears only when the ghost is minimized.<br>
+  It is generally best to keep this enabled unless you have a problem such as limited system resources.
+- **Show README on installation**<br>
+  Displays the ghost's instructions when installation is complete.
 - **Register hotkeys**<br>
-  Sets whether to register hotkeys starting with Ctrl-Shift that are always active.<br>
-  Disable this option if they conflict with other software.
-- **Show the transparent status window**<br>
+  Determines whether to register always-active hotkeys starting with Ctrl-Shift.<br>
+  Disable this if they conflict with other software.
+- **Show transparent status window**<br>
   Displays a MATERIA (Ukagaka)-style status window at startup.<br>
-  This feature originally started as an April Fools' joke in 2015.
-- **Scan for viruses \[Windows 10 and later\]**<br>
-  Scans new data for viruses before placing it during a network update or installation. If anything suspicious is detected, the installation or update immediately fails with an error.<br>
-  This feature is available only on Windows 10 and later.
+  This feature was originally an April Fools' joke in 2015.
+- **Perform virus checks \[Windows 10 or later\]**<br>
+  Checks for viruses before placing new data during a network update or installation. If a problem is found, the installation or update fails immediately.<br>
+  This feature is available only on Windows 10 or later.
 - **Enable developer features \[Use with caution!\]**<br>
   Enables features for ghost developers, such as removing certain locks and displaying errors.<br>
-  Using these features incorrectly may cause ghost features to malfunction or reveal internal information, resulting in serious spoilers.<br>
-  Keep this OFF in normal use.
+  Using these features inappropriately may cause ghosts to malfunction or reveal internal information, resulting in major spoilers.<br>
+  Normally, leave this disabled.
 
 ### Dark mode
 
-Displays dialogs and other items in dark mode (a dark-colored theme).
+Displays dialogs in dark mode (a dark-colored theme).
 
-- <strong>Automatic (OS setting)</strong>: Switches dark mode according to the OS settings. This option is usually fine.
+- <strong>Automatic (OS setting)</strong>: Switches dark mode according to the OS settings. This setting is normally suitable.
 - **Always dark**: Always displays and operates in dark mode.
 - **Always light**: Always displays and operates in normal mode.
 
-### Sensor/location access
+### Sensor and location data
 
-Sets whether SSP can use information from sensors built into your PC (mainly ambient light and acceleration sensors on laptops and tablets) and location information (such as GPS or Wi-Fi triangulation).<br>
-SSP does not leak this information, for example by sending it externally.
+Determines whether SSP may use data from PC sensors (mainly light sensors and accelerometers in laptops and tablets) and location data (such as GPS or WiFi triangulation).<br>
+SSP itself does not leak this information by sending it to external parties.
 
-- <strong>Enabled (OS setting)</strong>: Uses all sensors and location information according to the OS settings.
-- **Except location information**: Uses sensor information other than location information.
-- **Disable all**: Does not use any sensors or location information.
+- <strong>Enabled (OS setting)</strong>: Uses all sensor and location data according to the OS settings.
+- **Except location data**: Uses sensor data only, excluding location data.
+- **Disable all**: Does not use any sensor or location data.
 
 ### Tablet mode
 
-When tablet mode is enabled, the spacing in the right-click menu increases and SSP behaves in other ways suited to tablets.
+When tablet mode is enabled, the right-click menu items are spaced farther apart and other behavior is adapted for tablets.
 
-- <strong>Automatic (OS setting)</strong>: Switches tablet mode according to the OS settings. This option is usually fine.
+- <strong>Automatic (OS setting)</strong>: Switches tablet mode according to the OS settings. This setting is normally suitable.
 - **Always enabled**: Always displays and operates in tablet mode.
 - **Always disabled**: Always displays and operates in normal mode.
 
 ### User information
 
-Setting your name, preferred form of address, birthday, and gender may have benefits with ghosts that support this feature.
+If you set your name, preferred form of address, birthday, and gender, something nice might happen with ghosts that support this information.
 
-This information is used only to notify ghosts of your user information or to process scripts.
+This information is used only to provide user information to ghosts and process scripts.
 
 ## Buttons at the bottom
 
 - **Help**<br>
-  Opens the help page for the current page of the Preferences dialog (that is, this page).<br>
-  The “?” icon at the top right of the dialog does the same thing.
+  Opens the help for the current page of the Preferences dialog (that is, this page).<br>
+  The “?” in the upper-right corner of the dialog does the same.
 - **Close**<br>
   Closes the Preferences dialog.<br>
-  The “×” icon at the top right of the dialog does the same thing.
+  The “×” in the upper-right corner of the dialog does the same.

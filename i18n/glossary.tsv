@@ -12,7 +12,7 @@ SSP	SSP	SSP	SSP
 ヘッドライン	headline	線上新聞	在线新闻
 ネットワーク更新	network update	線上更新	在线更新
 本体設定	Preferences	偏好設定	首选项
-ゴーストごとの設定	Ghost preferences	各人格的設定	各人格的设置
+ゴーストごとの設定	Ghost preferences	人格設定	人格设置
 ゴースト切り替え	Change ghost	切換人格	切换人格
 着せ替え	Dressup	換裝	换装
 エクスプローラ	Explorer	資源管理器	资源管理器
@@ -56,3 +56,13 @@ Zip+Txt更新ファイル作成	Create zip+txt update package	建立 zip+txt 更
 機能メニュー（右クリックメニューの「機能」のこと）	Utilities menu	公用程式選單	实用工具菜单
 機能（右クリックメニューの項目名。エクスプローラなど、ほかのウインドウの「機能」メニューは除く）	Utilities	公用程式	实用工具
 メニューにない機能	Features not in the menu	選單中沒有的功能	菜单中没有的功能
+設定メニュー（右クリックメニューの「設定」のこと）	Options menu	選項選單	选项菜单
+設定（右クリックメニューの項目名。エクスプローラなど、ほかのウインドウの「設定」メニューは除く）	Options	選項	选项
+ウインドウモード - 切	Window mode - Off	視窗模式 - 關閉	窗口模式 - 关闭
+ウインドウモード - 全ゴースト	Window mode - All ghosts	視窗模式 - 所有人格共用	窗口模式 - 所有人格共用
+ウインドウモード - ゴーストごと	Window mode - Each ghost	視窗模式 - 每個人格獨立	窗口模式 - 每个人格独立
+プロキシサーバを有効にする	Enable proxy	啟用 Proxy	启用代理
+文字コード設定	Set default charset	設定預設字元編碼	设置默认字符编码
+[旧互換機能]	[Compatibility]	[相容性]	[兼容性]
+話すタイミングをゴースト任せ	Raise AI talk from SHIORI	由 SHIORI 決定對話時機	由 SHIORI 决定对话时机
+旧仕様サポート	Old specification support	舊規格支援	旧规格支持

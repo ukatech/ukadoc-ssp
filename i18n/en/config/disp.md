@@ -1,70 +1,70 @@
-# Settings: Display
+# Preferences: Display
 
-This page explains the “Display” page of the dialog opened by selecting “Preferences” in the “Settings” submenu of the right-click menu.
+This page explains the Display page of the Preferences dialog, which you can open from the Options submenu of the right-click menu.
 
 Use this page to configure display settings.
 
-## Item descriptions
+## Settings
 
-- **Do not change the cursor (takes effect from the next ghost load)**<br>
-  When ON, the mouse cursor will not change, even with balloons that include a mouse cursor.<br>
+- **Do not change the cursor (takes effect when the next ghost is loaded)**<br>
+  When ON, the cursor will not change, even when a balloon includes a mouse cursor.<br>
   Turn this ON if you do not want balloons to change the mouse cursor.
-- **Desktop bottom offset (normally, 0 is fine)**<br>
-  Specify how many pixels to offset from the bottom of the desktop.<br>
-  For example, you can use this setting to prevent the taskbar from being covered when “Automatically hide the taskbar” is enabled.
-- **Match menu width to background image**<br>
-  Normally, the menu is only as wide as its menu items. This setting matches its width to that of the menu image included with the ghost.<br>
+- **Desktop bottom offset (0 is normally fine)**<br>
+  Specifies how many pixels to offset the character from the bottom of the desktop.<br>
+  For example, you can use this to prevent the character from being hidden behind the taskbar when the taskbar is set to auto-hide.
+- **Fit menu width to background image**<br>
+  Normally, the menu width is determined by its items, but this setting matches it to the width of the menu image provided by the ghost.<br>
   This makes the entire ghost menu image visible.
 - **Show preview images when selecting menu items**<br>
-  When you select an item in the right-click menu, such as Change ghost, call, Change shell, or Change balloon, a preview image (thumbnail.png) is shown if one is available.<br>
-  In the \[—\] state, previews are shown only in menus. In the \[✓\] state, previews are also shown when you hover over items in Explorer.
-- **Menu vertical spacing (default: 2)**<br>
-  Set the spacing between rows in the right-click menu.<br>
-  The default spacing of 2 matches Windows menus, but you can change it as needed to make the menu easier to read.
+  Shows a preview image (thumbnail.png), if available, when selecting items in right-click menus such as those for changing or calling ghosts, or changing shells or balloons.<br>
+  In the \[—\] state, previews appear only in menus; in the \[✓\] state, they also appear when you hover the mouse over an item in Explorer.
+- **Vertical menu padding (default: 2)**<br>
+  Sets the padding for each row in the right-click menu.<br>
+  A value of 2 matches Windows menu spacing, but you can change it as needed to improve readability.
 - **Group some menus into submenus**<br>
-  If you have configured multiple folders to load in [Settings: Folders](folder.md), turn this ON to group menu items by folder.<br>
-  This applies to all menus for which you can configure folders, including ghosts and balloons.<br>
-  This is useful if you have installed many ghosts and want to organize how they are displayed.
-- **Maximum number of characters in ghost and balloon menus (5–255)**<br>
-  This setting can help if long names cause the menu to fill the screen. Names that exceed the number of characters specified here are truncated with "..." at the end.<br>
-  If your screen is small, set a lower limit.
-- **Maximum number of entries in the Recently Used menu (2–255)**<br>
-  The number of items to keep in the “Recently Used” history. Items launched or used before this number of most recent entries are removed.
-- **Show even during Flip3D (Vista or later)**<br>
-  Keep the character and balloon visible while switching windows with Flip3D. Use this if you want the character to stay visible at all times.
-- **Show character windows in the taskbar**<br>
-  Normally, windows displaying characters do not appear in the taskbar. However, you may want them to appear to use jump lists or previews in Windows 7 or later.<br>
+  If you have configured multiple folders in [Preferences: Folders](folder.md), turning this ON separates menus by folder.<br>
+  This applies to all menus for which folders can be configured, including ghosts and balloons.<br>
+  This is useful if you have many ghosts installed and want to display them in an organized way.
+- **Maximum characters in ghost and balloon menus (5-255)**<br>
+  This helps prevent menus from filling the screen when some ghosts have long names. Names longer than the specified number of characters are truncated and followed by "...".<br>
+  A lower value may be useful if you have a small screen.
+- **Maximum number of recent items to remember (2-255)**<br>
+  Sets the number of entries kept in the recent items history. Items launched or used before that limit are removed.
+- **Show during Flip3D (Vista or later)**<br>
+  Keeps characters and balloons visible while switching windows with Flip3D. Use this if you want characters to remain visible at all times.
+- **Show character windows on the taskbar**<br>
+  Character windows are not normally shown on the taskbar, but you may want to show them to use features such as jump lists and previews on Windows 7 and later.<br>
   Enable this option to use those features.
 - **Minimize when a full-screen app starts**<br>
-  Automatically minimize the ghost when you start an application that displays in full screen, such as a game.
-- **Show character windows on all virtual desktops (Windows 10 or later)**<br>
-  Show character windows on all virtual desktops, regardless of which virtual desktop is currently selected. This feature is available in Windows 10 or later.
-- **Bring other windows to the front when you click a character**<br>
-  Windows that are not associated with a specific character display, such as Explorer and log windows, will also be brought to the front when clicked.<br>
-  Windows can easily end up behind others and become hard to find, so this is normally best left ON.
-- **High-DPI support \[SSP must be restarted\]**<br>
-  Improves SSP display in high-DPI environments. You must restart SSP after changing this setting.
+  Automatically minimizes ghosts when you start a full-screen application, such as a game.
+- **Show character windows on all virtual desktops (Win10 or later)**<br>
+  Shows character windows on all virtual desktops, regardless of which virtual desktop is selected in Windows 10 or later.
+- **Bring non-character windows to the front when clicking a character**<br>
+  Windows that do not belong to a specific character display, such as Explorer and log windows, also come to the front when you click a character.<br>
+  Leave this ON in normal use, as windows can easily get lost behind other windows.
+- **High DPI support \[SSP restart required\]**<br>
+  Improves SSP's display in high DPI environments. You must restart SSP after changing this setting.
 - **Automatically move off-screen windows onto the screen**<br>
-  When the monitor resolution changes, a monitor is turned off, or the monitor configuration differs from the previous launch, the shell is automatically moved into the usable area of a monitor.<br>
-  Turning this setting off may resolve some issues in multi-monitor environments, but you will need to manually reset the position if the window moves off-screen.
+  Automatically moves shells within the bounds of available monitors when the monitor resolution changes, a monitor is turned off, or the monitor configuration differs from the previous launch.<br>
+  Turning this setting off may resolve various issues in multi-monitor environments, but you will need to reset positions manually if windows move off-screen.
 
 ### Translucent windows
 
-This setting enables the feature for creating translucent windows, also known as “Layered Window,” which was introduced in Windows 2000.<br>
+These settings use the Windows feature for translucent windows, also known as "Layered Window", introduced in Windows 2000.<br>
 It is enabled by default when available.
 
-- **Use cross-fading**<br>
-  Use fade-in and fade-out effects to gradually transition between character expressions or when showing or hiding balloons and other elements.
+- **Use crossfader**<br>
+  Uses fade-in and fade-out effects to gradually transition between character expressions or when showing and hiding balloons and other elements.
 - **Increase transparency while dragging**<br>
-  Make the character window more transparent while you drag it, so you can see what is underneath.
-- **(Transparency settings for the main window/balloons/Calendar)**<br>
-  Adjust the transparency of each window by moving its slider.
+  Reduces the opacity of character windows while dragging them so that you can see what is underneath more easily.
+- **(Character/balloon/Calendar transparency settings)**<br>
+  Move the sliders to adjust the transparency of each window.
 
 ## Buttons at the bottom
 
 - **Help**<br>
-  Opens the help page for the current page of the Preferences dialog (that is, this page).<br>
-  The “?” button in the upper-right corner of the dialog does the same thing.
+  Opens help for the current page of the Preferences dialog (that is, this page).<br>
+  The "?" button at the top right of the dialog does the same.
 - **Close**<br>
   Closes the Preferences dialog.<br>
-  The “×” button in the upper-right corner of the dialog does the same thing.
+  The "×" button at the top right of the dialog does the same.

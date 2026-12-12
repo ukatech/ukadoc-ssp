@@ -1,98 +1,98 @@
 # Settings: Folders
 
-This page explains the “Folders” page in the dialog opened by selecting “Preferences” in the “Settings” submenu of the right-click menu.
+This page describes the Folders page of the dialog opened by selecting Preferences from the Options submenu of the right-click menu.
 
-Use this page to configure the folders containing files such as ghosts and balloons.
+On this page, you can configure the folders containing files for ghosts, balloons, and other content.
 
 ## About folder settings
 
-Files for ghosts and other items are normally placed in specific locations under the folder containing the SSP program.<br>
-However, you can use these settings to place them wherever you like.
+Normally, files for ghosts and other content are placed in specific locations under the folder containing SSP.<br>
+However, these settings let you place them wherever you like.
 
-You can configure folders separately for ghosts, balloons, headlines, and plugins.<br>
-The settings work much the same way for all of them, so they are explained together below.
+You can configure folders for ghosts, balloons, headlines, and plugins separately.<br>
+The basic procedure is the same for each, so they are explained together below.
 
-Click the “Edit” button to open a [dialog](#フォルダ設定ダイアログ) where you can add, remove, edit, and reorder folders.
+Click Edit to [open a dialog where you can add, remove, edit, and reorder folders (see below for details)](#フォルダ設定ダイアログ).
 
-Click the “Reload” button to make SSP detect the folders again.<br>
-Editing folders triggers a reload automatically. Click this button if a folder has not been detected for some reason, or if you have changed its contents manually and want SSP to detect it again.
+Click Reload to rescan the folders.<br>
+Folders are reloaded automatically when you edit them, but click this if a folder is not recognized due to a problem, or if you have manually changed its contents and want SSP to rescan it.
 
 ## Folder settings dialog
 
 ![Folder settings dialog](../assets/screenshots/config/folder/1.png)<br>
-Registering a folder in the folder settings dialog allows SSP to load ghosts, balloons, and other items in that folder.<br>
-You can register folders using the [buttons](#ボタン), or add them by **dragging and dropping** them directly.
+By registering folders in the folder settings dialog, you can have SSP load the ghosts, balloons, and other content in those folders.<br>
+You can register folders using the [buttons](#ボタン), or add them directly by **dragging and dropping** them.
 
 ### List
 
-The list of folders to be loaded appears in the upper half of the dialog.<br>
-Select a folder to use the [buttons](#ボタン) or change its [individual folder settings](#フォルダ個別設定).<br>
-You can also **double-click** a folder or **click** its checkbox on the left to clear the check mark and temporarily exclude the folder from the list of folders to be loaded.
+The upper half of the dialog contains the list of folders to load.<br>
+Select a folder to use the [buttons](#ボタン) and [individual folder settings](#フォルダ個別設定) for it.<br>
+You can also **double-click** a folder or **click** the checkbox to its left to clear the check mark and temporarily exclude that folder from loading.
 
-You can also change a folder’s display name from its folder name by clicking the folder name again while it is selected.
+Click a selected folder's name again to change its display name from the folder's actual name.
 
 !!! tip "ヒント"
 
-    If the icon on the left of the list shows 【![Check mark shown when a ghost is running](../assets/screenshots/config/folder/2.png)】, it means a ghost or other item in that folder is currently running.<br>
-    While this icon is shown, you cannot exclude the folder from loading or change its path.
+    If the icon to the left of an item in the list is 【![Check mark indicating a running ghost](../assets/screenshots/config/folder/2.png)】, a ghost or other content in that folder is currently running.<br>
+    In this state, you cannot exclude the folder from loading or change its path.
 
 ### Buttons
 
 - **Add**<br>
-  Opens the folder selection dialog and adds the selected folder to the list of folders to be loaded.
+  Opens a folder selection dialog and adds the selected folder to the list of folders to load.
 - **Change**<br>
-  Opens the folder selection dialog so you can select a different folder and change the path of the selected folder.
+  Changes the selected folder's path by letting you choose another folder in a folder selection dialog.
 - **Edit**<br>
-  Opens an input box where you can enter a path directly to change the path of the selected folder.<br>
-  Normally, when you specify a folder using Add or Change, its path is stored as an absolute path if it points outside the folder containing ssp.exe. Use this option if you need to use a relative path for some reason.
-- **Delete**<br>
-  Removes the selected folder from the list of folders to be loaded.<br>
+  Opens an input box where you can change the selected folder's path by entering it directly.<br>
+  Normally, paths specified with Add or Change are saved as absolute paths if they point outside the folder containing ssp.exe. Use this option if, for some reason, you need a relative path.
+- **Remove**<br>
+  Removes the selected folder from the list of folders to load.<br>
   The folder itself is not deleted.
 - **▲・▼**<br>
-  Moves the selected folder within the list of folders to be loaded.<br>
-  In some operations, such as installation and ghost launching, the first enabled folder in the list takes priority, so the order matters.<br>
-  The order also determines how folders are displayed in menus.
+  Moves the selected folder up or down in the list of folders to load.<br>
+  Order matters because the first enabled folder takes priority for installation and some ghost launch operations.<br>
+  The order also determines how folders appear in menus.
 
 ### Individual folder settings
 
 !!! tip "ヒント"
 
-    These settings are for ghosts only.
+    These settings apply only to ghosts.
 
 - **Exclude from random switching**<br>
-  When checked, ghosts in this folder will not be selected as destinations for automatic ghost switching.<br>
-  They are also excluded from random switching commands run by ghosts, as well as from [random automatic switching configured in Preferences](ghost.md#ゴースト自動切換).
-- **Do not automatically check headlines, email, etc.**<br>
-  When checked, headlines, email, and other items are not checked automatically while a ghost in this folder is running.
-- **Do not switch automatically**<br>
-  When checked, ghosts in this folder will not be switched to another ghost by [automatic switching configured in Preferences](ghost.md#ゴースト自動切換).
+  When checked, ghosts in that folder will not be selected as targets for automatic ghost switching.<br>
+  They are excluded from both [random automatic switching in Preferences](ghost.md#ゴースト自動切換) and random switching commands issued by ghosts.
+- **Do not automatically check headlines, mail, etc.**<br>
+  When checked, headlines, mail, and similar items are not checked automatically while a ghost in that folder is running.
+- **Disable automatic switching**<br>
+  When checked, ghosts in that folder will not be switched to other ghosts by [automatic switching in Preferences](ghost.md#ゴースト自動切換).
 - **Do not update automatically at startup**<br>
-  When checked, ghosts in this folder will not be [updated automatically at startup](ghost.md#ネットワーク更新).
+  When checked, ghosts in that folder will not be [updated automatically at startup](ghost.md#ネットワーク更新).
 
 ## Other settings
 
-- **Select the folder to install to**<br>
-  When you install something and have configured multiple folders to be loaded, you can choose which folder to install it to.<br>
-  If only one folder is set to be loaded, the item is installed to that folder automatically, regardless of this setting.
-- **Select the folders to use at startup**<br>
-  You can enable or disable folders to be detected at startup, and add or remove folders to be loaded.<br>
-  This is useful if you have many items installed or keep development and testing folders separate, so you can switch between them as needed.
+- **Choose the installation folder**<br>
+  When installing new content with multiple folders configured for loading, lets you choose which folder to install it in.<br>
+  If only 1 folder is configured for loading, content is installed there automatically regardless of this setting.
+- **Choose folders to use at startup**<br>
+  Lets you enable or disable folders to be recognized at startup, and add or remove folders to load.<br>
+  This lets you switch folders as needed, for example if you have a large amount of content installed or use separate folders for development and testing.
 - **Temporary file location**<br>
-  Set where SSP creates temporary files, such as files used when extracting NARs and caches for headlines/RSS.<br>
-  Unless you have a specific reason, leave this at the default setting.<br>
-  Click the “Default” button to use the default setting (`SSP\temp\`).<br>
-  Click the “Browse...” button to open the folder selection dialog.
+  Sets where SSP creates temporary files for tasks such as extracting NAR files and caching headlines/RSS.<br>
+  You can leave this at the default unless you have a specific reason to change it.<br>
+  Click Default to restore the default setting (`SSP\temp\`).<br>
+  Click Browse... to open a folder selection dialog.
 - **NAR file download location**<br>
-  Set the folder where NAR files are downloaded and saved when you install a ghost or other item by dragging and dropping a URL onto SSP.<br>
-  Unless you have a specific reason, leave this at the default setting.<br>
-  Click the “Default” button to use the default setting (`SSP\nar\`).<br>
-  Click the “Browse...” button to open the folder selection dialog.
+  Sets the folder where SSP downloads and saves nar files when you install ghosts or other content by dragging and dropping a URL onto SSP.<br>
+  You can leave this at the default unless you have a specific reason to change it.<br>
+  Click Default to restore the default setting (`SSP\nar\`).<br>
+  Click Browse... to open a folder selection dialog.
 
 ## Buttons at the bottom
 
 - **Help**<br>
-  Opens the help page for the page currently displayed in the Preferences dialog (that is, this page).<br>
-  The “?” icon at the top right of the dialog does the same thing.
+  Opens help for the current page of the Preferences dialog (that is, this page).<br>
+  The “?” in the upper-right corner of the dialog does the same.
 - **Close**<br>
   Closes the Preferences dialog.<br>
-  The “×” icon at the top right of the dialog does the same thing.
+  The “×” in the upper-right corner of the dialog does the same.

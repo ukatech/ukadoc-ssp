@@ -1,85 +1,85 @@
-# Settings: Ghost preferences
+# Preferences: Ghost preferences
 
 !!! tip "ヒント"
 
-    The default settings for the options available here are configured in “[Ghost (2)](ghost2.md)” under Preferences. Ghost preferences take precedence over Preferences.
+    The default values for these settings are configured in [Ghost (2)](ghost2.md) in Preferences. Ghost preferences take precedence over Preferences.
 
-## Item descriptions
+## Settings
 
-Checkboxes shown as partially checked (■) are unset (= use the default settings).
+A partially checked checkbox (■) means the setting is not set and uses the default.
 
 - **Mute sounds**<br>
-  Stop all sounds controlled through SSP so that no sound is played.<br>
-  Note, however, that some ghosts can play sounds on their own, without using SSP, and those sounds cannot be controlled here.
-- **Always keep in front**<br>
-  Always keep the character at the front of the desktop, whether or not it is speaking.
-- **Ignore SERIKO Move (turn ON on low-powered machines)**<br>
-  Force features that keep the ghost moving, such as floating effects, to turn OFF.<br>
-  This can reduce the load if window movement is placing a significant load on your system.
-- **Enable balloon position correction**<br>
-  Set whether to correct the balloon position when you **drag** it.<br>
-  Disable this if you do not want the correction feature to operate.
+  Stops all sounds controlled through SSP and prevents them from playing.<br>
+  Note that some ghosts can play sounds on their own without using SSP; those sounds cannot be controlled by this setting.
+- **Always on top**<br>
+  Always displays the ghost in front of everything else on the desktop, whether or not it is talking.
+- **Ignore SERIKO Move (turn ON for less powerful machines)**<br>
+  Forces OFF features that keep the ghost moving continuously, such as floating effects.<br>
+  Enable this to reduce the load if window movement is particularly resource-intensive.
+- **Enable balloon position adjustment**<br>
+  Sets whether you can adjust the balloon position by **dragging** it.<br>
+  Disable this if you do not want to use position adjustment.
 
 ### Developer options
 
 !!! tip "ヒント"
 
-    This item is shown only when [developer options are enabled](ippan.md).
+    This section is only displayed when [developer options are enabled](ippan.md).
 
 - **Ignore undefined surfaces**<br>
-  Ignore miscellaneous image files, such as those used for animation, that are not defined as ghost expressions. Normally, you can leave this OFF.<br>
-  Enabling this can cause problems, especially with older ghosts.
-- **Show hidden elements**<br>
-  Show all items that are set to “not displayed in a way that users can interact with,” for spoiler prevention or internal use.<br>
-  The change may not take effect until you reload the ghost.<br>
-  We recommend using this for debugging only.
+  Ignores miscellaneous image files, such as those used for animation, that are not defined as ghost expressions. Normally, leaving this OFF is fine.<br>
+  Turning it ON can cause problems, especially with older ghosts.
+- **Show elements marked as hidden**<br>
+  Shows all elements configured not to be displayed for user interaction, such as those hidden to prevent spoilers or intended for internal use.<br>
+  You may need to reload the ghost for this to take effect.<br>
+  We recommend using this only for debugging.
 
-### Shell scale
+### Shell scaling
 
-Settings related to the character display scale.
+These settings relate to the character's display scale.
 
-- **Scale balloons too**<br>
-  Scale balloons in conjunction with the character.
+- **Scale balloon together**<br>
+  Scales the balloon by the same factor as the character.
 - **Interpolation when scaling (slow)**<br>
-  Set whether to use interpolation to improve the appearance when scaling up or down.<br>
-  When ON, this makes scaling relatively slow, but improves the appearance.
+  Sets whether to use interpolation to improve the appearance of scaled images.<br>
+  When ON, scaling is relatively slow but looks better.
 - **Balloon interpolation (somewhat slow)**<br>
-  Set whether to use interpolation to improve the appearance when scaling balloons up or down.<br>
-  When ON, this makes scaling relatively slow, but turning it OFF may make text difficult to read.
+  Sets whether to use interpolation to improve the appearance of scaled balloons.<br>
+  When ON, scaling is relatively slow, but turning it OFF may make text difficult to read.
 
 ### Free character movement
 
-Set whether the character can be moved freely by **dragging** it.
+This setting determines whether you can **drag** the character to any position.
 
-- **Always allow free movement**<br>
-  Always allow free movement.
-- **Use ghost settings**<br>
-  Follow the settings configured by the ghost.
-- **Always restrict movement**<br>
-  Make the character snap to the bottom of the screen.
+- **Always move freely**<br>
+  Always allows free movement.
+- **Ghost setting**<br>
+  Uses the ghost's setting.
+- **Always restrict**<br>
+  Keeps the character attached to the bottom of the screen.
 
-### Bring to front when speaking
+### Bring to front when talking
 
-Set whether the character comes to the front when speaking while behind other windows.
+This setting determines whether the ghost comes to the front when it talks while behind other windows.
 
 - **Bring to front**<br>
-  Bring the character to the front.
+  Brings the ghost to the front.
 - **Except during updates**<br>
-  Bring the character to the front, except when speaking during an update.
+  Brings the ghost to the front, except for talk during updates.
 - **Do not bring to front**<br>
-  Do not bring the character to the front (that is, do not make it come to the front).
-- **Move behind other windows when finished speaking**<br>
-  When checked, the character moves behind other windows after it finishes speaking.
+  Does not bring the ghost to the front (more precisely, it does not force it to the front).
+- **Send to back after talking**<br>
+  When checked, sends the ghost behind other windows after it finishes talking.
 
 ## Buttons at the bottom
 
 - **Default settings**<br>
-  Opens the “[Ghost (2)](ghost2.md)” page of the Preferences dialog.<br>
-  The settings on the Ghost (2) page are the defaults for ghost-specific settings (used when no setting is specified).
+  Opens the [Ghost (2)](ghost2.md) page of the Preferences dialog.<br>
+  The settings in Ghost (2) are the defaults for Ghost preferences and are used when a setting is not set.
 - **Reset(&R)**<br>
-  Reset all settings to their defaults.<br>
-  You can configure the default settings in “[Ghost (2)](ghost2.md)” under Preferences.
+  Resets all settings to their defaults.<br>
+  You can configure the defaults in [Ghost (2)](ghost2.md) in Preferences.
 - **Apply(&A)**<br>
-  Save the current settings.
+  Saves the current settings.
 - **OK**<br>
-  Save the current settings and close the dialog.
+  Saves the current settings and closes the dialog.

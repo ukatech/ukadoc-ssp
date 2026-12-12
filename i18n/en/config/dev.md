@@ -1,53 +1,53 @@
-# Settings: Development/Other
+# Settings: Development / Other
 
-This page explains the “Development/Other” page in the dialog opened by selecting “Preferences” from the “Settings” submenu of the right-click menu.
+This page explains the "Development / Other" page of the dialog opened by selecting "Preferences" in the "Options" submenu of the right-click menu.
 
-This page lets you configure development and other detailed settings.
+Use this page to configure development and other miscellaneous settings.
 
 !!! tip "ヒント"
 
-    This setting is only displayed if you turn ON “Enable developer features” in the “[General](ippan.md)” settings.
+    These settings are not displayed unless "Enable developer features" is ON in the "[General](ippan.md)" settings.
 
-These settings are needed for development and other special cases, but for all other purposes, the default settings are fine.<br>
-<strong>Do not change these settings unless you have a specific reason to do so.</strong>
+These settings may need to be changed for development or other special circumstances, but the defaults are suitable in all other cases.<br>
+<strong>Do not change these settings unless necessary.</strong>
 
-## Explanation of each item
+## Settings
 
 - **Change FMO name**<br>
-  Changes the name of the FMO that lists the currently running ghosts.<br>
-  Usually, the default name, Sakura, is fine.
+  Changes the name of the FMO that lists currently running ghosts.<br>
+  Normally, the default name Sakura is fine.
 - **Create update files or NARs when a folder is dropped**<br>
-  Determines what happens when you drag and drop a folder onto a ghost.<br>
-  During development, turning this ON lets you choose whether to notify the ghost or run a development command.
+  Determines what happens when a folder is dragged and dropped onto a ghost.<br>
+  When this is ON during development, you can choose whether to notify the ghost or run a development command.
 - **Keep old files during network updates**<br>
-  Saves files created temporarily during a network update instead of deleting them.<br>
-  You can use this to investigate problems that occurred during a network update.
-- **Do not update files with the read-only attribute**<br>
-  If a file targeted for a network update has the read-only attribute, it is left unchanged.
-- **Hide when a surface does not exist**<br>
-  If a surface specified in a script does not exist, the ghost window is hidden (normally, the default surface is displayed).<br>
-  This can be used to check for problems in a ghost's scripts.
-- **Make it appear that Materia is running**<br>
-  Creates the mutex "sakura" and behaves as if Materia is running.<br>
-  Software designed to work only with Materia may then work.
-- **Prevent Vanish (uninstallation)**<br>
-  Prevents Vanish (uninstallation) from being run under any circumstances.<br>
-  You can use this to prevent accidental Vanish operations during ghost development, for example.　
-- **Unlock multiple-instance lock**<br>
-  Normally, only one instance of SSP can run on a machine. Unlock this setting if you want to run multiple instances, for example, to separate development from other use.<br>
-  However, SSP itself is not designed to run multiple instances, so some problems may occur.<br>
-  Also, if NAR files are associated with SSP, you will not be able to open and install NAR files (drag and drop is still available).
+  Keeps files temporarily created during network updates instead of deleting them.<br>
+  This can be used to investigate problems that occurred during a network update.
+- **Do not update read-only files**<br>
+  If a file subject to network updates has the read-only attribute, it is left unchanged.
+- **Hide when the surface does not exist**<br>
+  Hides the ghost's window when a surface specified by a script does not exist (normally, the default surface is displayed).<br>
+  This can be used to investigate problems in a ghost's scripts.
+- **Pretend Materia is running**<br>
+  Creates the mutex "sakura" and behaves as though Materia is running.<br>
+  This may allow software designed to run only with Materia to work.
+- **Prevent Vanish (uninstall)**<br>
+  Prevents Vanish (uninstall) from being executed under any circumstances.<br>
+  This can be used to prevent accidentally executing Vanish while developing a ghost.
+- **Disable multiple-instance lock**<br>
+  Normally, only one instance of SSP can run on a machine. Disable this lock if you want to run multiple instances, for example, to separate development from other uses.<br>
+  However, SSP itself is not designed for multiple instances, so some problems may occur.<br>
+  Also, if NAR files are associated with SSP, you will no longer be able to install them by opening them (drag and drop remains available).
 - **Use version control tools for updates when available**<br>
-  If a version control tool is used to manage a ghost, launches it and performs an “Update” operation instead of a regular network update.
-- **Notify when an error at or above level \[XXX\] occurs**<br>
-  When an error at or above the selected level occurs, a balloon notification appears from the task tray icon.<br>
-  Ghost authors are recommended to enable notifications for NOTICE during development, or at least for WARNING and above.<br>
-  For the meaning of notification levels, see the “[Script log](../dev/scriptlog.md#エラーログ)” page.
-- **Use the exception handler**<br>
-  If you are helping with debugging or developing a ghost, turn this OFF to allow SSP to “crash properly” in cases such as memory access violations.<br>
-  If SSP crashes very frequently, turning this ON may help somewhat, but it is not recommended during development.
+  If a version control tool is used to manage a ghost, launches it to perform an update instead of a normal network update.
+- **Notify about errors at level \[XXX\] or higher**<br>
+  Displays a balloon from the system tray icon when an error at or above the selected level occurs.<br>
+  Ghost developers are advised to enable notifications for NOTICE or at least WARNING and above during development.<br>
+  For the meaning of notification levels, see the "[Script log](../dev/scriptlog.md#エラーログ)" page.
+- **Use exception handler**<br>
+  If you are helping with debugging or developing a ghost, turning this OFF ensures that SSP "crashes properly" on memory access violations and similar errors.<br>
+  Turning it ON may help somewhat if SSP crashes frequently, but it is not recommended during development.
 - **Include test versions in automatic updates**<br>
-  Expands the scope of update checks to include test versions. You can automatically get test versions of upcoming major releases, for example.
+  Includes test versions when checking for updates. This lets you automatically obtain test versions of the next major release, for example.
 
 ### Update definition files
 
@@ -55,27 +55,27 @@ Choose whether to output updates2.dau, updates.txt, or both.
 
 - **Always use UTF-8 encoding**<br>
   Always outputs filenames in UTF-8 when they contain multibyte characters.<br>
-  This resolves garbled text at the source, and recent versions of SSP automatically detect the character encoding, so there should be no problems. However, compatibility issues may occur in older environments.
+  This resolves character corruption at its source, and recent versions of SSP automatically detect the encoding, but compatibility issues may arise in older environments.
 - **Cache file hash calculations**<br>
-  Reuses, where possible, hash calculation results from older update definition files.<br>
-  This may make generating update definitions somewhat faster when there are many files, but reduces reliability.
+  Reuses hash calculation results from old update definition files where possible.<br>
+  This may speed up update definition generation somewhat when there are many files, but reduces reliability.
 
-### NAR creation location
+### NAR output location
 
 Set the path where the NAR creation feature outputs NAR files.
 
 - **Specify each time**<br>
   Specify the destination and filename each time.
 - **Same as folder**<br>
-  Creates the NAR in the same location as the folder of the ghost being packaged.
+  Creates the NAR in the same location as the ghost's folder.
 - **Specified folder**<br>
-  Always creates the NAR in the specified folder.
+  Always creates the NAR inside the specified folder.
 
 ## Buttons at the bottom
 
 - **Help**<br>
-  Opens the help page for the currently selected page in the Preferences dialog (that is, this page).<br>
-  The “?” mark at the top right of the dialog does the same thing.
+  Opens help for the current page of the Preferences dialog (that is, this page).<br>
+  The "?" mark in the upper-right corner of the dialog does the same.
 - **Close**<br>
   Closes the Preferences dialog.<br>
-  The “×” mark at the top right of the dialog does the same thing.
+  The "×" mark in the upper-right corner of the dialog does the same.
