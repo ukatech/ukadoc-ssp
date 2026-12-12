@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 306 190" width="306" height="190" font-family="'Yu Gothic UI','Meiryo UI','Segoe UI',sans-serif" role="img" aria-label="宛先の追加/編集ダイアログの模式図">
+<title>宛先の追加/編集ダイアログの模式図</title>
+<rect x="0.5" y="0.5" width="305" height="189" fill="#f0f0f0" stroke="#5a5a5a" stroke-width="1"/>
+<rect x="1" y="1" width="304" height="30" fill="#ffffff"/>
+<text x="10" y="20" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">宛先の追加/編集 : 追加</text>
+<text x="288" y="20" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="middle">✕</text>
+<circle cx="13.0" cy="50.375" r="6" fill="#fff" stroke="#333"/>
+<circle cx="13.0" cy="50.375" r="3" fill="#333"/>
+<text x="25.0" y="55.375" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">アドレス指定</text>
+<text x="49.0" y="84.25" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="end">名前:</text>
+<text x="202.0" y="82.625" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="end">グループ名:</text>
+<text x="49.0" y="113.5" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="end">アドレス:</text>
+<text x="230.5" y="142.75" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="end">ポート番号:</text>
+<rect x="53.5" y="68.375" width="90.0" height="22.75" fill="#ffffff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="58.5" y="84.25" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">ユーザーE</text>
+<rect x="205.0" y="68.375" width="90.0" height="22.75" fill="#ffffff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="210.0" y="84.25" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">開発チーム</text>
+<rect x="53.5" y="97.625" width="241.5" height="22.75" fill="#ffffff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="58.5" y="113.5" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">192.0.2.15</text>
+<rect x="235.0" y="125.25" width="60.0" height="22.75" fill="#ffffff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="240.0" y="141.125" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">2425</text>
+<rect x="136.0" y="152.875" width="75.0" height="22.75" fill="#e1e1e1" stroke="#0078d4" stroke-width="1.5" rx="2"/>
+<text x="173.5" y="168.75" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="middle">追加</text>
+<rect x="218.5" y="152.875" width="75.0" height="22.75" fill="#e1e1e1" stroke="#adadad" stroke-width="1" rx="2"/>
+<text x="256.0" y="168.75" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="middle">キャンセル</text>
+</svg>
