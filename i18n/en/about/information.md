@@ -1,44 +1,105 @@
-# Information
+# Information menu
 
-![Information submenu](../assets/screenshots/about/information/0.png)<br>
-This page explains the items in the “Information” submenu of the [right-click menu](../howto/rclick.md).
+The submenu opened from "Information" in the right-click menu is called the Information menu.<br>
+It brings together items for learning about SSP and your ghosts, including the SSP version and help, the current ghost's readme and terms of use, and usage statistics.
 
-The item names may vary depending on the ghost, but their positions do not.<br>
-If you find them confusing, you can turn off the display of ghost-defined menu items in Preferences under “[Ghost (1)](../config/ghost.md).”
+![Diagram of the Information submenu](../assets/screenshots/about/information/menu.svg){ width="250" }
 
-## Item descriptions
+The Information menu is only available in the [right-click menu](../howto/rclick.md) on the Sakura side (main character). It does not appear in the menu on the Unyuu side (sub-character).<br>
+Even if the shell is off-screen, you can open the same menu by **right-clicking** the ghost's icon in the system tray.
+
+## List of items
+
+The items are listed in their menu order.
+
+| Item | Description |
+|---|---|
+| [About SSP](#sspについて) | Displays the SSP version and operating environment. |
+| [About this ghost](#キャラクタについて) | Displays the readmes for the ghost, shell, and balloon. |
+| [Terms of this ghost](#キャラクタの利用条件) | Displays the ghost's terms of use. |
+| [Help](#説明書) | Opens SSP help. |
+| [AI graph](#aiグラフ) | Displays the ghost's internal state in a radar chart. |
+| [Ghost usage statistics](#使用頻度表示) | Displays ghost usage time and launch counts. |
+| [Output system information](#システム情報を書出) | Exports operating environment information to a text file. |
+
+## Item names and availability
+
+### Item names changed by ghosts
+
+The names of items in the Information menu may vary depending on the ghost (their positions do not change).<br>
+Ghosts can change item names using SHIORI resources (such as `readmebutton.caption`; the name of the menu itself is `inforootbutton.caption`) or make items unavailable.
+
+If you find this confusing, turn on "Do not use ghost-defined menus" under "[Ghost (1)](../config/ghost.md)" in Preferences. This ignores the ghost's settings and displays the menu with the default item names and availability.
+
+### When items are unavailable
+
+Items in the Information menu can be selected regardless of the ghost's state (temporary launch, minimized, or restricted mode).<br>
+However, depending on the circumstances, the following items may be unavailable or may open nothing when selected.
+
+- **Terms of this ghost**<br>
+  If there is no terms of use file in the ghost's folder, this item is grayed out and unavailable.
+- **About this ghost**<br>
+  If none of the ghost, shell, or balloon has a readme, nothing opens when you select this item.
+
+## Item details
 
 ### About SSP
 
-Displays information such as the SSP version, operating environment, and development environment.<br>
-This may also be useful when you need to copy and submit information, such as when reporting a bug.
+Displays information such as the SSP version, operating environment, and development environment in a text-only window. The SSP URL is at the bottom left of the window.<br>
+This may be useful when you need to copy and submit information, such as when reporting a bug.
 
-### About the character
+### About this ghost
 
 ![Emily/phase4.5 readme.txt](../assets/screenshots/about/information/2.png)<br>
-Opens the readme for the ghost you are using.<br>
-You can also switch the selection at the bottom left to view the readme for the shell or balloon you are using.
+Opens the current ghost's readme.<br>
+You can also switch at the bottom left to view the readmes for the current shell and balloon.
 
-### Manual
+- No tab is created for an item whose readme cannot be found.
+- In each folder, SSP looks for the file specified by `readme` in `descript.txt`. If it is not found, SSP looks for files named `readme.md`, `readme.rtf`, `readme.txt`, `お読みください.txt`, and so on.
+- Supported formats are Markdown, RTF, and text files. HTML cannot be displayed.
 
-Opens the SSP help (the page you’re reading now).
+### Terms of this ghost
+
+Displays the current ghost's terms of use.<br>
+SSP looks for files with the following names in the ghost's folder. If more than one exists, files higher in the list take priority.
+
+1. `terms.md`
+2. `terms.markdown`
+3. `terms.rtf`
+4. `terms.txt`
+
+- The display format is determined by the file extension. Images in Markdown are displayed relative to the ghost's folder.
+- For ghosts without a terms of use file, this item is grayed out and unavailable.
+
+### Help
+
+Opens SSP help (the page you are reading now).
 
 ### AI graph
 
-![AI graph for Traffic☆Train](../assets/screenshots/about/information/3.png)<br>
-Displays information set for each ghost as a radar chart (the image shows the chart for Traffic☆Train).<br>
-Nothing is displayed if no information has been set.
+![Traffic☆Train AI graph](../assets/screenshots/about/information/3.png)<br>
+Displays information set by each ghost as a radar chart (the image shows an example from Traffic☆Train).<br>
+Nothing is displayed if this information is not set.
 
-### Usage statistics
+- The displayed values are returned by the ghost through SHIORI resources (`getaistate` and `getaistateex`). In addition to the values, the ghost can return axis names, additional values to highlight, and maximum values.
+- Ghosts that use `getaistateex` can display multiple graphs.
+- If the window is already open, it is brought to the front instead of opening a new one.
 
-![Usage statistics](../assets/screenshots/about/information/4.png)<br>
-Opens the “Usage graph.”<br>
-Displays a list of ghosts you have used in the past, showing their usage time and number of launches, as well as a pie chart showing their usage proportions.<br>
-You can also check the number of ghosts installed and the number of ghosts you have launched.<br>
-If the history spans multiple pages, use the button at the top right to turn the pages.<br>
-You can also save a screenshot of the Usage graph in PNG or WebP (lossless) format using the button next to the × at the top left.
+### Ghost usage statistics
 
-### Submit system information
+![Ghost usage information](../assets/screenshots/about/information/4.png)<br>
+Opens the usage graph.<br>
+It displays a history of ghost usage times and launch counts, as well as a pie chart of usage proportions.<br>
+You can also check the number of installed ghosts and the number of ghosts you have launched.<br>
+If the history spans multiple pages, you can navigate between them using the buttons at the top right.<br>
+You can also save a screenshot of the usage graph in PNG or WebP (lossless) format using the button next to the × at the top left.
 
-Writes a dump file of the system while it is running.<br>
-Submitting it together with a bug report may be helpful.
+### Output system information
+
+Exports information about the running system to a text file.<br>
+Selecting this item opens a dialog for choosing where to save the file. The default file name is `SYSTEMINFO.txt`.<br>
+It may be helpful to submit this file along with a bug report.
+
+- The exported information includes the SSP version, OS, UAC status, current time, memory, CPU, drives, monitors, environment variables, lists of running processes and modules, and SSP settings.
+- Among the SSP settings, the user name, preferred name, birthday, gender, and proxy user name and password are not exported.
+- Environment variables and folder names may contain personal information. Check the contents before submitting the file to someone else.

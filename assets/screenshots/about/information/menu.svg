@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 224" width="250" height="224" font-family="'Yu Gothic UI','Meiryo UI','Segoe UI',sans-serif" role="img" aria-label="情報サブメニューの模式図">
+<title>情報サブメニューの模式図</title>
+<rect x="0.5" y="0.5" width="249" height="223" fill="#f0f0f0" stroke="#5a5a5a" stroke-width="1"/>
+<g font-size="12" fill="#1a1a1a" text-anchor="start">
+<text x="14" y="23">SSPについて(<tspan text-decoration="underline">A</tspan>)</text>
+<text x="14" y="45">キャラクタについて(<tspan text-decoration="underline">G</tspan>)</text>
+<text x="14" y="67">キャラクタの利用条件(<tspan text-decoration="underline">T</tspan>)</text>
+<text x="14" y="89">説明書(<tspan text-decoration="underline">H</tspan>)</text>
+<line x1="6" y1="100.500000" x2="244" y2="100.500000" stroke="#a0a0a0" stroke-width="1"/>
+<text x="14" y="121">AIグラフ(<tspan text-decoration="underline">I</tspan>)</text>
+<text x="14" y="143">使用頻度表示(<tspan text-decoration="underline">R</tspan>)</text>
+<text x="14" y="165">システム情報を書出(<tspan text-decoration="underline">S</tspan>)</text>
+</g>
+<g font-size="11" fill="#555555">
+<text x="10" y="200">「キャラクタの利用条件」は、ゴーストに</text>
+<text x="10" y="215">利用条件のファイルがないと選べません。</text>
+</g>
+</svg>

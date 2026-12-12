@@ -66,3 +66,12 @@ Zip+Txt更新ファイル作成	Create zip+txt update package	建立 zip+txt 更
 [旧互換機能]	[Compatibility]	[相容性]	[兼容性]
 話すタイミングをゴースト任せ	Raise AI talk from SHIORI	由 SHIORI 決定對話時機	由 SHIORI 决定对话时机
 旧仕様サポート	Old specification support	舊規格支援	旧规格支持
+情報メニュー（右クリックメニューの「情報」のこと）	Information menu	資訊選單	信息菜单
+情報（右クリックメニューの項目名。ほかのウインドウの「情報」は除く）	Information	資訊	信息
+SSPについて	About SSP	關於 SSP	关于 SSP
+キャラクタについて	About this ghost	關於此人格	关于此人格
+キャラクタの利用条件	Terms of this ghost	此人格的使用條款	此人格的使用条款
+説明書（情報メニューの項目名）	Help	說明	帮助
+AIグラフ	AI graph	AI 圖表	AI 图表
+使用頻度表示	Ghost usage statistics	人格使用統計	人格使用统计
+システム情報を書出	Output system information	輸出系統資訊	输出系统信息

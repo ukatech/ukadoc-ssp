@@ -1,111 +1,111 @@
 # Basic usage: Playing with ghosts
 
-What a ghost does and what it can do depends entirely on that ghost.<br>
-That said, you may not know what to do at first, so here we’ll introduce some features that many ghosts have in common.
+What a ghost does and what it can do are essentially up to the ghost itself.<br>
+That said, you may not know where to start, so here are a few features common to many ghosts.
 
 ## Talking
 
-If you start a ghost and leave it running, most ghosts will talk on their own.<br>
-Ghosts are generally made up of a pair—the “main character” and their “partner”—so it might be more accurate to say that they perform comedy routines.
+If you leave them running, most ghosts will talk on their own.<br>
+A ghost typically consists of two characters, the main character and their partner, so it might be more accurate to say they banter.
 
 !!! tip "ヒント"
 
-    There are ghosts with one character or three or more characters, too. For example, the ghost “Emily/Phase4.5” features three characters who banter with one another.<br>
-    ![Three characters in Emily/Phase4.5](../assets/screenshots/howto/use/0.png){ width="400" }
+    Some ghosts have only １ character, while others have ３ or more. For example, the ghost “Emily/Phase4.5” features ３ characters bantering with each other.<br>
+    ![The 3 characters of Emily/Phase4.5](../assets/screenshots/howto/use/0.png){ width="400" }
 
-## Interacting with the cursor
+## Touching with the cursor
 
-You can enjoy watching a ghost, but it should also react in various ways when you use the cursor to pet, poke, pull, or hit it.<br>
-Try different things and see how it reacts.
+You can enjoy simply watching, but if you use the cursor to stroke, poke, pull, or hit a character, they should respond in various ways.<br>
+Try different things and see how they react.
 
-However, the places you can interact with and the reactions you get vary from ghost to ghost, and sometimes from shell to shell.<br>
-There are also interactions we can’t cover here. They’re part of what gives each ghost its own unique personality.
+Keep in mind that where you can touch a character and how they respond depends on the ghost, and sometimes even on the shell.<br>
+There are also interactions that cannot all be covered here. These form the diverse “personalities” of ghosts.
 
 !!! tip "ヒント"
 
-    The cursor may change shape over places you can interact with.<br>
-    ![Interactive areas and the cursor](../assets/screenshots/howto/use/1.png)
+    The cursor may change shape over areas you can touch.<br>
+    ![Touchable area and cursor](../assets/screenshots/howto/use/1.png)
 
 ### Moving the cursor
 
-**Move the cursor up, down, left, or right** over specific parts of a character to pet or touch them.<br>
-For example, moving the cursor near the head lets you pet many ghosts.<br>
-(Some ghosts are less responsive, but that’s part of their personality.)<br>
-![Petting by moving the cursor](../assets/screenshots/howto/use/4.png)
+**Move the cursor up, down, left, or right** over certain parts of a character to touch or stroke them.<br>
+For example, you can stroke the heads of many ghosts by moving the cursor around their heads.<br>
+(Some ghosts may be slow to respond, but that is part of their personality.)<br>
+![Stroking by moving the cursor](../assets/screenshots/howto/use/4.png)
 
 ### Dragging
 
-You can move characters and balloons (speech bubbles) by **dragging** them (including the partner).<br>
-Some characters may complain if you overlap them with their partner...<br>
+You can **drag** characters and balloons (speech bubbles) to move them, including the partner.<br>
+Some characters may complain if you place them on top of their partner...<br>
 ![Moving a character by dragging](../assets/screenshots/howto/use/2.png)
 
-While dragging, characters snap into place at the edge of the monitor or between characters (they automatically adjust their positions to line up neatly). Press the Ctrl key to disable snapping, if you don’t want it.
+While moving them, they snap to the edges of the screen and to other characters (their positions are adjusted automatically to align neatly). Hold down the Ctrl key to disable snapping if you do not need it.
 
 ### Mouse wheel
 
-**Turn the mouse wheel** to trigger actions such as pulling or flipping something.<br>
-However, since this feature was introduced relatively recently, ghosts may interpret it in many different ways, such as using it to change how often they talk. The response may also vary depending on where you use it.<br>
-![A playful gust of wind from the mouse wheel](../assets/screenshots/howto/use/3.png)
+**Scrolling the mouse wheel** may trigger actions such as pulling or lifting something up.<br>
+However, partly because this is a relatively recent feature, its meaning varies widely between ghosts and locations; it might instead change how often they talk.<br>
+![A gust of wind from the mouse wheel](../assets/screenshots/howto/use/3.png)
 
 ### Double-clicking
 
-**Double-click** to trigger actions such as poking, hitting, or grabbing.<br>
-They may even react as if they’re hurt, depending on where you click.<br>
-![Don’t be rough](../assets/screenshots/howto/use/8.png)
+**Double-click** to perform actions such as poking, hitting, or grabbing.<br>
+Depending on where you click, the character may react as if it hurts.<br>
+![Don't be rough](../assets/screenshots/howto/use/8.png)
 
-Also, when you **double-click** a blank area (where the cursor doesn’t change), most ghosts display their own menu in the balloon.<br>
-We’ll explain this menu next.
+Most ghosts also display their own menu in a balloon when you **double-click** a neutral area (where the cursor does not change).<br>
+This menu is explained in the next section.
 
 ## Menu
 
 ![Ghost menu](../assets/screenshots/howto/use/5.png){ width="400" }<br>
-For most ghosts, **double-clicking** a blank area opens a menu.<br>
-You can use this menu to run or configure features unique to that ghost.
+Most ghosts open a menu when you **double-click** a neutral area.<br>
+You can use this menu to run ghost-specific features and change settings.
 
 !!! tip "ヒント"
 
-    Even when ghosts have the same feature, they often use different names for its menu item.
+    The names of menu items vary between ghosts, even for the same feature.
 
-### Listen to the ghost
+### Listen
 
 Ask the ghost to say something.<br>
-In the ghost “Emily/Phase4.5,” this item is called “Say something.”
+In the ghost “Emily/Phase4.5”, this item is called “Say something”.
 
 ### Talk to the ghost
 
-A box opens where you can enter a word to talk to the ghost.<br>
-It may not understand anything too complicated, but it will probably respond to a greeting.<br>
-The ghost “Emily/Phase4.5” doesn’t have this item.<br>
+This opens a box where you can enter simple words to talk to the ghost.<br>
+It may not understand anything too complicated, but it should at least be able to greet you.<br>
+The ghost “Emily/Phase4.5” does not have this item.<br>
 ![Communicate box](../assets/screenshots/howto/use/6.png)
 
-### Talking frequency
+### Talk frequency
 
 Set how often the ghost talks.<br>
-In the ghost “Emily/Phase4.5,” this item appears when you select “Ask Emily.”
+In the ghost “Emily/Phase4.5”, this item appears when you select “Ask Emily”.
 
-## Key input
+## Keyboard input
 
-After focusing a ghost (click it once to bring it to the foreground), you may get a response by pressing certain keys.<br>
-These keys often work like shortcuts for specific features.
+Some ghosts may respond when you focus them (click them once to bring them to the front) and press certain keys.<br>
+These keys often act as shortcuts for specific features.
 
-For example, in the ghost “Emily/Phase4.5,” pressing the t key makes it start talking right away.<br>
+For example, in the ghost “Emily/Phase4.5”, pressing the t key makes it start talking immediately.<br>
 This may be easier than selecting “Say something” from the menu.
 
 !!! tip "ヒント"
 
-    Key input often won’t work unless your input mode is set to half-width characters.<br>
-    If it doesn’t work, check that you haven’t switched to full-width mode.
+    Keyboard input often works only when the input mode is set to half-width characters.<br>
+    If it does not work, check whether you are in full-width mode.
 
 ## Ghost-specific interactions
 
-To start with, try out the different interactions introduced above.
+To begin with, try the various interactions introduced so far.
 
-However, as mentioned at the beginning of this page, what a ghost can do varies from ghost to ghost.<br>
-Some ghosts may not support the interactions described here, while many others can do much more.<br>
-Check the ghost’s readme for information about its specific interactions.
+However, as mentioned at the start of this page, what you can do varies from ghost to ghost.<br>
+Some ghosts cannot do everything described here, while many others can do much more.<br>
+Ghost-specific interactions may be described in the ghost's readme, so take a look.
 
 !!! tip "ヒント"
 
-    You can open the readme for the ghost you currently have running by opening the right-click menu, selecting the fifth item from the bottom (Information), and then clicking the second item from the top in the submenu.<br>
-    Note that menu item names may vary between ghosts (for details, see the “[Right-click menu](rclick.md)” page).<br>
+    To open the readme for the ghost currently on your desktop, right-click it, select the ５th item from the bottom of the menu (Information), and then click the ２nd item from the top of the submenu.<br>
+    Menu item names may vary depending on the ghost (see the [Right-click menu](rclick.md) page for details).<br>
     ![Ghost readme](../assets/screenshots/howto/use/7.png)
