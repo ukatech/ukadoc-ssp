@@ -7,6 +7,6 @@ nav:
   - 連結集: about/links.md
   - 常見問題: about/faq.md
   - 用語說明: about/reference.md
-  - SSP 的基本資訊: about/ssp.md
+  - SSP 基本資訊: about/ssp.md
   - SSPH（SSP Helper）: about/ssph.md
   - 開發者說明: dev
