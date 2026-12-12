@@ -10,7 +10,7 @@ SSPでは、よく使われる機能にショートカットキーが割り当�
 | カレンダー | Ctrl - D |
 | 開発用パレット | <strong>【開発】</strong>Ctrl - Shift - D (Development) |
 | エクスプローラ | Ctrl - E (Explorer) |
-| エクスプローラ等での検索 | Ctrl - F (Find) |
+| エクスプローラでの絞り込み | Ctrl - F (Find) |
 | 最小化 | Ctrl - I / Ctrl - Shift - Return\[フォーカス無し可\] |
 | バルーンを閉じる | Ctrl - Shift - Delete\[フォーカス無し可\] |
 | 一時起動ゴーストを保持 | Ctrl - K (Keep) |

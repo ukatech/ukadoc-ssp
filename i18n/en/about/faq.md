@@ -1,105 +1,106 @@
-# Frequently Asked Questions
+# Frequently asked questions
 
-This page lists information known at the time this help was written about questions that are commonly asked about SSP.<br>
-Check here before asking a question.
+Here are answers to common questions about SSP, based on information available when this help was written.<br>
+Please check them before asking a question.
 
-- [Questions about how to use SSP](#操作方法などの質問)
-- [Questions about problems and unexpected behavior](#不具合あやしい動作についての質問)
+- [Questions about usage](#操作方法などの質問)
+- [Questions about problems and unusual behavior](#不具合あやしい動作についての質問)
 - [Other questions](#その他の質問)
 
-## Questions about how to use SSP
+## Questions about usage
 
-### Q: My balloon or shell has moved off-screen, and I can't get it back.
+### Q: A balloon or shell has gone off-screen, and I can't bring it back.
 
-**A1:** You can restore its position using “Reset shell position” or “Reset balloon position” in [Keyboard shortcuts](../functions/shortcut.md).<br>
-You can also use these features from the [Functions menu](../functions/index.md) in the right-click menu. (Even if the shell is off-screen, you can open the menu by right-clicking the ghost icon in the task tray.)<br>
-However, this method won't work if the position is already wrong when SSP starts for the first time.<br>
-In that case, contact the ghost author.
+**A1:** You can bring it back using the “Reset shell position” or “Reset balloon position” [keyboard shortcut](../functions/shortcut.md).<br>
+You can also use these functions from the [Functions menu](../functions/index.md) in the right-click menu. Even if the shell is off-screen, you can open the menu by right-clicking the ghost's icon in the system tray.<br>
+However, this method cannot be used if the position is already incorrect when the ghost is first launched.<br>
+In that case, contact the ghost's author.
 
-### Q: I have so many ghosts (and balloons) that it's hard to find them in the menus. Is there a way to make this easier?
+### Q: I have so many ghosts (or balloons) that it's hard to find them in the menu. What can I do?
 
-**A1:** Are you using [folders](../config/folder.md)?<br>
-When you organize items into folders, the menus are divided into submenus for each folder, which should make them easier to find.<br>
-![Example of the ghost menu with items organized into folders](../assets/screenshots/config/folder/3.png)
+**A1:** Have you tried [organizing them into folders](../config/folder.md)?<br>
+This also divides the menu into submenus for each folder, making things easier to find.<br>
+![Example of a ghost menu organized by folder](../assets/screenshots/config/folder/3.png)
 
-**A2:** Use [Explorer](../functions/explorer/index.md).<br>
-You can sort items by author or installation date, and there's also a search function, so it should be easy to find what you're looking for.<br>
-Explorer is also useful when you've organized items into folders, since you can sort the folders as well.
+**A2:** Try using [Explorer](../functions/explorer/index.md).<br>
+You can sort the list by author name or installation date, among other options, and filter it using a search term, making it easier to find what you want. If you register frequently used items as Favorites, you can filter the list using “♥ only”.<br>
+Folders are also useful in Explorer, since you can sort by folder.
 
-**A3:** If you use the item you're looking for often, it may be listed under “Recently used” in the [right-click menu](../howto/rclick.md).<br>
-You can change the maximum number of items to remember in “[Display](../config/disp.md)” in Preferences.
+**A3:** If you use what you're looking for frequently, it may be under “Recently used” in the [right-click menu](../howto/rclick.md).<br>
+You can change the maximum number of items remembered under “[Display](../config/disp.md)” in Preferences.
 
-### Q: I want to run a network update for several ghosts at once.
+### Q: I want to run network updates for multiple ghosts at once.
 
 **A1:** You can do this in [Explorer](../functions/explorer/index.md).<br>
-With the list selected, press Ctrl + A to select all ghosts, then right-click and choose “Network update.”
+To update all ghosts with available updates at once, right-click and select “Smart update with RSS”.<br>
+To choose which ghosts to update, select multiple ghosts using Ctrl + click or a similar method, then right-click and select “network update”. This option is unavailable if a running ghost is selected, so deselect any running ghosts first.
 
-### Q: I want to set the scaling ratio for all ghosts and balloons in SSP at once.
+### Q: I want to set a common scaling rate for ghosts and balloons across SSP at once.
 
-**A1:** You can do this in [Ghost (2)](../config/ghost2.md).<br>
-Click the shared scaling button and set the ratio. When you close the settings window, it will be applied to all ghosts that don't have an individual scaling ratio set.
+**A1:** You can do this under [Ghost (2)](../config/ghost2.md).<br>
+Click the common scaling settings button and configure the settings. When you close the settings window, they will apply to all ghosts that do not have individual scaling rates set.
 
-## Questions about problems and unexpected behavior
+## Questions about problems and unusual behavior
 
-### Q: How do I report a bug? Who should I contact, and how?
+### Q: How do I report a bug? Who should I report it to, and how?
 
-**A1:** Read “How to report a bug (for Ukagaka)” in the [Links](links.md#その他) section.
+**A1:** Please read “How to report bugs (in Ukagaka)” in the [links](links.md#その他).
 
-### Q: When I run a network update, it always says that something doesn't match at the MD5 check or something like that.
+### Q: Whenever I run a network update, it says something doesn't match at the MD5 check.
 
-**A1:** If you have a utility that modifies network traffic, temporarily disable it.<br>
-Examples include antivirus software and firewall software.
+**A1:** If you have utilities that modify network traffic installed, temporarily disable them.<br>
+These include antivirus and firewall software.
 
-**A2:** Try updating your network drivers (specialized software for using wireless or wired LAN).
+**A2:** Try updating your network drivers (special software that enables wireless or wired LAN connections).
 
-**A3:** Contact the ghost author.<br>
-If the ghost reports the name of the file that caused the MD5 mismatch, including that information may help.
+**A3:** Contact the ghost's author.<br>
+If the ghost reports the name of the file with the md5 mismatch, including that information may help.
 
-### Q: My ghost has stopped talking. I've checked the settings in its own menu, and nothing seems to be set to stop it from talking.
+### Q: My ghost has stopped talking. I checked its ghost-specific menu settings, but it doesn't appear to be set to stay silent.
 
-**A1:** Some ghosts may stop talking when they extend beyond the edge of the screen.<br>
-Even when it doesn't look like the ghost extends beyond the screen, part of the character window may be outside the screen because the area that isn't displayed (transparent) is still included. Try placing the ghost with a little extra room around it.
+**A1:** Some ghosts stop talking if they extend beyond the edge of the screen.<br>
+Even if the ghost doesn't appear to be off-screen, an invisible (transparent) part of its character window may extend beyond the edge, so try positioning it with some room to spare.
 
-### Q: The ghost's expressions and other things look wrong (especially when changing a ghost-specific mode), or it says obviously incorrect things.
+### Q: My ghost's expressions become strange (especially when changing ghost-specific modes), or it says things that are clearly wrong.
 
 **A1:** Check whether [Settings: Legacy specification support](../config/index.md) is turned ON.
 
-### Q: SSP keeps showing errors. It seems to keep working when I use it, but what should I do?
+### Q: SSP keeps displaying errors. It seems to work if I continue using it, but what should I do?
 
-**A1:** It's safe to ignore the errors if you're just using SSP; they won't cause problems.<br>
-The ghost author may appreciate it if you report the error details.
+**A1:** If you're just using SSP, you can safely ignore them; they should not cause problems.<br>
+The ghost's author may appreciate a detailed report of the errors.
 
-### Q: SSP suddenly crashes.
+### Q: SSP crashes suddenly.
 
-**A1:** Some users have reported greater stability when they turn off the [crossfade feature](../config/disp.md).
+**A1:** Some users have reported improved stability after turning off the [crossfade function](../config/disp.md).
 
-**A2:** Try turning ON [Use the exception handler](../config/dev.md). However, this isn't recommended while developing ghosts, since it can make errors harder to notice.
+**A2:** Try turning on [Use exception handler](../config/dev.md). However, this is not recommended while developing a ghost, because it can hide errors.
 
 **A3:** A file named STACKTRC.TXT may have been created in the same folder as ssp.exe.<br>
-If so, please report it to the [SSP BUGTRAQ ToDo](ssp.md).<br>
-The file contains all the environment information, but it will be easier to fix the problem if you also provide as much detail as possible, such as which ghost was running and what settings you changed from their default values.<br>
-For details, see the earlier question, “[How do I report a bug?](#q-バグ報告の仕方を教えてください誰にどう報告すればよいですか)”.
+If so, please report it to [SSP BUGTRAQ's ToDo](ssp.md).<br>
+Although the file contains all the environment information, including as much detail as possible, such as which ghosts were running and what settings you changed from their defaults, makes the problem easier to fix.<br>
+For details, also see the earlier question “[How do I report a bug?](#q-バグ報告の仕方を教えてください誰にどう報告すればよいですか)”.
 
-**A3:** Even if STACKTRC.TXT wasn't created, please report the issue to ToDo if SSP crashes frequently.<br>
-When you do, provide as much detail as possible about your environment, the steps that make the problem easy to reproduce, and how often it occurs.
+**A3:** Even if STACKTRC.TXT was not created, please report frequent crashes to ToDo.<br>
+In that case, too, include as much detail as possible about your environment, actions that make the problem easy to reproduce, and how often it occurs.
 
-### Q: SSP won't start after I switched to a very buggy ghost.
+### Q: SSP stopped starting after I switched to a very buggy ghost.
 
-**A1:** The settings file is data → profile → app.dat in the folder containing ssp.exe.<br>
-Delete it, or delete any lines in it that look relevant (lines beginning with something like “Ghost”), to return to the default ghost.<br>
-You can also do the same thing by moving the relevant ghost somewhere outside the ghost folder so SSP can't find it.<br>
-SSP also includes a feature that automatically performs these actions if it stops during startup.
+**A1:** The configuration file is data → profile → app.dat, relative to the folder containing ssp.exe.<br>
+Delete it, or delete the relevant lines inside it (lines beginning with “Ghost” followed by something else), to return to the default ghost.<br>
+You can also do the same by moving the affected ghost out of the ghost folder so that SSP cannot find it.<br>
+SSP also includes a function that automatically performs these operations if it stops during startup.
 
-**A2:** Try deleting realize.txt in data → profile in the folder containing ssp.exe, as well as the profile folders created inside each ghost.<br>
-Alternatively, you can extract SSP to a different location to create a clean copy, then move only the ghost, balloon, and other folders over.
+**A2:** Try deleting realize.txt in data → profile, relative to the folder containing ssp.exe, as well as the profile folder created inside each ghost.<br>
+Alternatively, you can extract SSP to another location for a clean installation, then move only the ghost and balloon folders and similar content to it.
 
 ## Other questions
 
 ### Q: What does SSP stand for?
 
-**A1:** It originally stood for Sakura Script Player, but it no longer stands for anything.<br>
-This may come as a surprise, but it doesn't stand for Shima-Shima-Panchu.
+**A1:** It originally stood for Sakura Script Player, but it is now considered not to stand for anything.<br>
+It may surprise you, but it does not stand for Shima-Shima-Panchu.
 
-### Q: I want to talk with someone about ghosts!
+### Q: I want to talk about ghosts with someone!
 
-**A1:** You may find people on “Kairanban” in the [Links](links.md) section, or on Twitter.
+**A1:** You may find people on the “Bulletin board” in the [links](links.md), or on Twitter.

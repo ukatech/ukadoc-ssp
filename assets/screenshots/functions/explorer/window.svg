@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 376" width="780" height="376" font-family="'Yu Gothic UI','Meiryo UI','Segoe UI',sans-serif" role="img" aria-label="エクスプローラの画面構成の模式図">
+<title>エクスプローラの画面構成の模式図</title>
+<rect x="0.5" y="0.5" width="779" height="373" fill="#f0f0f0" stroke="#5a5a5a" stroke-width="1"/>
+<rect x="1" y="1" width="778" height="30" fill="#ffffff"/>
+<rect x="9" y="9" width="14" height="14" fill="#e0457b" rx="3"/>
+<text x="31" y="21" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">エクスプローラ - あかね</text>
+<text x="696" y="21" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="middle">─</text>
+<text x="730" y="21" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="middle">□</text>
+<text x="764" y="21" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="middle">✕</text>
+<rect x="1" y="31" width="778" height="24" fill="#ffffff"/>
+<text x="10" y="48" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">ファイル(F)</text>
+<text x="101" y="48" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">編集(E)</text>
+<text x="168" y="48" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">種類(T)</text>
+<text x="235" y="48" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">機能(U)</text>
+<text x="302" y="48" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">設定(C)</text>
+<text x="369" y="48" font-size="12" fill="#9a9a9a" font-weight="normal" text-anchor="start">[ゴースト]</text>
+<rect x="38" y="60" width="734" height="262" fill="#ffffff" stroke="#828790" stroke-width="1"/>
+<rect x="39" y="61" width="732" height="22" fill="#f3f3f3"/>
+<text x="66" y="76" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">名前</text>
+<line x1="241" y1="64" x2="241" y2="80" stroke="#d5d5d5" stroke-width="1"/>
+<text x="246" y="76" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">作者名</text>
+<line x1="341" y1="64" x2="341" y2="80" stroke="#d5d5d5" stroke-width="1"/>
+<text x="346" y="76" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">パス</text>
+<line x1="491" y1="64" x2="491" y2="80" stroke="#d5d5d5" stroke-width="1"/>
+<text x="496" y="76" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">グループ</text>
+<line x1="571" y1="64" x2="571" y2="80" stroke="#d5d5d5" stroke-width="1"/>
+<text x="576" y="76" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">\0名</text>
+<line x1="671" y1="64" x2="671" y2="80" stroke="#d5d5d5" stroke-width="1"/>
+<text x="676" y="76" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">\1名</text>
+<line x1="771" y1="64" x2="771" y2="80" stroke="#d5d5d5" stroke-width="1"/>
+<path d="M 212 72 l 4 -5 l 4 5 z" fill="#8a8a8a"/>
+<rect x="39" y="84" width="732" height="20" fill="#cce8ff" stroke="#99d1ff" stroke-width="1"/>
+<path d="M 50.0 99.0 C 44.0 95.0 44.5 89.5 47.2 89.5 C 49.0 89.5 50.0 91.0 50.0 91.6 Z" fill="#e03131"/>
+<path d="M 50.0 99.0 C 56.0 95.0 55.5 89.5 52.8 89.5 C 51.0 89.5 50.0 91.0 50.0 91.6 Z" fill="#e03131"/>
+<rect x="60" y="87" width="14" height="14" fill="#4c9be8" rx="2"/>
+<text x="80" y="99" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">ゴースト名A</text>
+<text x="246" y="99" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">作者A</text>
+<text x="346" y="99" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">ghost\ghost_a</text>
+<text x="496" y="99" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">標準</text>
+<text x="576" y="99" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">あかね</text>
+<text x="676" y="99" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">うにゅう</text>
+<path d="M 50.0 121.0 C 44.0 117.0 44.5 111.5 47.2 111.5 C 49.0 111.5 50.0 113.0 50.0 113.6 Z" fill="none" stroke="#9a9a9a" stroke-width="1"/>
+<path d="M 50.0 121.0 C 56.0 117.0 55.5 111.5 52.8 111.5 C 51.0 111.5 50.0 113.0 50.0 113.6 Z" fill="none" stroke="#9a9a9a" stroke-width="1"/>
+<rect x="60" y="109" width="14" height="14" fill="#4c9be8" rx="2"/>
+<text x="80" y="121" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">ゴースト名B</text>
+<text x="246" y="121" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">作者B</text>
+<text x="346" y="121" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">ghost\ghost_b</text>
+<text x="496" y="121" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">標準</text>
+<text x="576" y="121" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">さくら</text>
+<text x="676" y="121" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">けろ</text>
+<path d="M 50.0 143.0 C 44.0 139.0 44.5 133.5 47.2 133.5 C 49.0 133.5 50.0 135.0 50.0 135.6 Z" fill="#e03131"/>
+<path d="M 50.0 143.0 C 56.0 139.0 55.5 133.5 52.8 133.5 C 51.0 133.5 50.0 135.0 50.0 135.6 Z" fill="#e03131"/>
+<rect x="60" y="131" width="14" height="14" fill="#2f9e44" rx="2"/>
+<circle cx="72" cy="142" r="4" fill="#f08c00" stroke="#fff" stroke-width="1"/>
+<text x="80" y="143" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">ゴースト名C</text>
+<text x="246" y="143" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">作者C</text>
+<text x="346" y="143" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">ghost2\ghost_c</text>
+<text x="496" y="143" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">追加</text>
+<text x="576" y="143" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">ミナ</text>
+<text x="676" y="143" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">ポチ</text>
+<path d="M 50.0 165.0 C 44.0 161.0 44.5 155.5 47.2 155.5 C 49.0 155.5 50.0 157.0 50.0 157.6 Z" fill="none" stroke="#9a9a9a" stroke-width="1"/>
+<path d="M 50.0 165.0 C 56.0 161.0 55.5 155.5 52.8 155.5 C 51.0 155.5 50.0 157.0 50.0 157.6 Z" fill="none" stroke="#9a9a9a" stroke-width="1"/>
+<rect x="60" y="153" width="14" height="14" fill="#2f9e44" rx="2"/>
+<text x="80" y="165" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">ゴースト名D</text>
+<text x="246" y="165" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">作者D</text>
+<text x="346" y="165" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">ghost2\ghost_d</text>
+<text x="496" y="165" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">追加</text>
+<text x="576" y="165" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">ゆう</text>
+<text x="676" y="165" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">-</text>
+<path d="M 50.0 187.0 C 44.0 183.0 44.5 177.5 47.2 177.5 C 49.0 177.5 50.0 179.0 50.0 179.6 Z" fill="none" stroke="#9a9a9a" stroke-width="1"/>
+<path d="M 50.0 187.0 C 56.0 183.0 55.5 177.5 52.8 177.5 C 51.0 177.5 50.0 179.0 50.0 179.6 Z" fill="none" stroke="#9a9a9a" stroke-width="1"/>
+<rect x="60" y="175" width="14" height="14" fill="#4c9be8" rx="2"/>
+<text x="80" y="187" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">ゴースト名E</text>
+<text x="246" y="187" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">-</text>
+<text x="346" y="187" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">ghost\ghost_e</text>
+<text x="496" y="187" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">標準</text>
+<text x="576" y="187" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">ことり</text>
+<text x="676" y="187" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">-</text>
+<rect x="38" y="332" width="64" height="22" fill="#f0f0f0"/>
+<rect x="40" y="337" width="12" height="12" fill="#ffffff" stroke="#6e6e6e" stroke-width="1"/>
+<path d="M 62.0 348.0 C 56.0 344.0 56.5 338.5 59.2 338.5 C 61.0 338.5 62.0 340.0 62.0 340.6 Z" fill="#e03131"/>
+<path d="M 62.0 348.0 C 68.0 344.0 67.5 338.5 64.8 338.5 C 63.0 338.5 62.0 340.0 62.0 340.6 Z" fill="#e03131"/>
+<text x="70" y="348" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">のみ</text>
+<rect x="114" y="332" width="410" height="22" fill="#ffffff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="122" y="348" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">あかね 標準</text>
+<line x1="180" y1="337" x2="180" y2="349" stroke="#1a1a1a" stroke-width="1"/>
+<circle cx="508" cy="342" r="5" fill="none" stroke="#b8b8b8" stroke-width="1.5"/>
+<line x1="512" y1="346" x2="517" y2="351" stroke="#b8b8b8" stroke-width="1.5"/>
+<rect x="558" y="332" width="100" height="22" fill="#e1e1e1" stroke="#adadad" stroke-width="1" rx="2"/>
+<text x="608" y="347.5" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="middle">閉じる(C)</text>
+<rect x="670" y="332" width="102" height="22" fill="#e1e1e1" stroke="#0078d4" stroke-width="1.5" rx="2"/>
+<text x="721" y="347.5" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="middle">切り替え(X)</text>
+<circle cx="19" cy="72" r="10" fill="#d9480f" stroke="#fff" stroke-width="1.5"/>
+<text x="19" y="76.5" font-size="12" fill="#fff" font-weight="bold" text-anchor="middle">1</text>
+<line x1="29" y1="72" x2="38" y2="72" stroke="#d9480f" stroke-width="1.5"/>
+<circle cx="19" cy="122" r="10" fill="#d9480f" stroke="#fff" stroke-width="1.5"/>
+<text x="19" y="126.5" font-size="12" fill="#fff" font-weight="bold" text-anchor="middle">2</text>
+<line x1="29" y1="122" x2="46" y2="122" stroke="#d9480f" stroke-width="1.5"/>
+<circle cx="19" cy="166" r="10" fill="#d9480f" stroke="#fff" stroke-width="1.5"/>
+<text x="19" y="170.5" font-size="12" fill="#fff" font-weight="bold" text-anchor="middle">3</text>
+<line x1="29" y1="166" x2="38" y2="166" stroke="#d9480f" stroke-width="1.5"/>
+<circle cx="19" cy="343" r="10" fill="#d9480f" stroke="#fff" stroke-width="1.5"/>
+<text x="19" y="347.5" font-size="12" fill="#fff" font-weight="bold" text-anchor="middle">4</text>
+<line x1="29" y1="343" x2="38" y2="343" stroke="#d9480f" stroke-width="1.5"/>
+<circle cx="760" cy="43" r="10" fill="#d9480f" stroke="#fff" stroke-width="1.5"/>
+<text x="760" y="47.5" font-size="12" fill="#fff" font-weight="bold" text-anchor="middle">7</text>
+<circle cx="368" cy="324" r="10" fill="#d9480f" stroke="#fff" stroke-width="1.5"/>
+<text x="368" y="328.5" font-size="12" fill="#fff" font-weight="bold" text-anchor="middle">5</text>
+<circle cx="768" cy="324" r="10" fill="#d9480f" stroke="#fff" stroke-width="1.5"/>
+<text x="768" y="328.5" font-size="12" fill="#fff" font-weight="bold" text-anchor="middle">6</text>
+</svg>
