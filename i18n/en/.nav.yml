@@ -1,12 +1,12 @@
 nav:
   - index.md
   - Basic usage: howto
-  - Features: functions
+  - Features menu: functions
   - Settings: config
   - Information: about/information.md
   - Links: about/links.md
   - Frequently asked questions: about/faq.md
   - Glossary: about/reference.md
-  - About SSP: about/ssp.md
+  - Basic information about SSP: about/ssp.md
   - SSPH (SSP Helper): about/ssph.md
-  - Developer help: dev
+  - Help for developers: dev

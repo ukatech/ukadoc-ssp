@@ -1,7 +1,7 @@
 nav:
   - index.md
   - 基本的な使い方: howto
-  - 機能: functions
+  - 機能メニュー: functions
   - 設定: config
   - 情報: about/information.md
   - リンク集: about/links.md

@@ -7,7 +7,7 @@
 
 - **右クリックメニュー →「機能」→「エクスプローラ」**<br>
   ショートカットキーは **Ctrl - E** です。<br>
-  ⇒「[機能](../index.md)」のページも参照してください。
+  ⇒「[機能メニュー](../index.md)」のページも参照してください。
 - **SakuraScript**<br>
   種類を決めて開けます。`\![open,ghostexplorer]`（ゴースト）、`\![open,shellexplorer]`（シェル）、`\![open,balloonexplorer]`（バルーン）、`\![open,headlinesensorexplorer]`（ヘッドライン）、`\![open,pluginexplorer]`（プラグイン）、`\![open,calendarskinexplorer]`（カレンダースキン）、`\![open,calendarpluginexplorer]`（スケジュールセンサ）があります。
 - **SSPの起動時**<br>
