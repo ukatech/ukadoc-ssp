@@ -1,7 +1,7 @@
 nav:
   - index.md
   - 基本用法: howto
-  - 功能菜单: functions
+  - 实用工具菜单: functions
   - 设置: config
   - 信息: about/information.md
   - 链接集: about/links.md

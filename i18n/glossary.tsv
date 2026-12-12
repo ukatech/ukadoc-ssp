@@ -53,5 +53,6 @@ Zip+Txt更新ファイル作成	Create zip+txt update package	建立 zip+txt 更
 全画面表示	Full screen	全螢幕	全屏
 ウインドウ枠を表示する	Show window frame	顯示視窗框線	显示窗口边框
 スクリーンショット	Screenshot	螢幕擷取	截图
-機能メニュー	Features menu	功能選單	功能菜单
+機能メニュー（右クリックメニューの「機能」のこと）	Utilities menu	公用程式選單	实用工具菜单
+機能（右クリックメニューの項目名。エクスプローラなど、ほかのウインドウの「機能」メニューは除く）	Utilities	公用程式	实用工具
 メニューにない機能	Features not in the menu	選單中沒有的功能	菜单中没有的功能

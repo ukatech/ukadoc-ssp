@@ -1,54 +1,54 @@
 # Basic usage: Updating SSP
 
-You may need to update SSP when an issue is found or a new feature is added.
+You may need to update SSP when a problem is discovered, new features are added, or for other reasons.
 
 ## Updating from the right-click menu
 
-To check whether an update is available, select “Check for SSP updates” from “Features” in the right-click menu.<br>
+You can check for SSP updates by clicking "Check for SSP updates" under "Utilities" in the right-click menu.<br>
 ![Dialog shown when an update is found](../assets/screenshots/howto/verup/dialog-sspupdatecheck.png)<br>
-If an update is available, a dialog will ask whether you want to download it. Select “Yes” to start the update.
+If an update is available, a dialog asks whether to download it. Click "Yes" to start the update.
 
 !!! tip "ヒント"
 
-    Once the download is complete, *all ghosts will close automatically* and SSP will restart, so be aware.
+    Note that *all ghosts will close automatically* and restart when the download is complete.
 
-### Automatically checking for SSP updates
+### Checking for SSP updates automatically
 
-You can set SSP to check for updates automatically at regular intervals in “General” under “Preferences.”
+You can configure SSP to check for updates automatically at regular intervals under "General" in Preferences.
 
-⇒　For details, see the [“General”](../config/ippan.md) page.
+⇒ See the [General](../config/ippan.md) page for details.
 
 ## Updating manually
 
 To download and install an update manually, follow these steps.
 
-### 1, Download the patch file
+### 1,Download the differential file
 
 Update files are available from [SSP BUGTRAQ](http://ssp.shillest.net/).<br>
-The latest version and some older versions of SSP are also available (as of 2014, they are shown prominently on the left side of the page).<br>
-If both a full set and a diff (patch file) are available, you can use either to update. The diff file is smaller.
+In addition to the latest version, some older versions of SSP are also available (as of 2014, they are prominently displayed on the left side of the page).<br>
+If both fullset (the full package) and diff (the differential file) are available, you can use either to update, but the differential file will be smaller.
 
-SSP BUGTRAQ also usually offers [some older versions](../about/links.md), in addition to the latest version.<br>
-Use these if you want to update to a specific version rather than the latest one, or if you want to downgrade (you can still apply a diff in either case).
+SSP BUGTRAQ also usually offers [some older versions](../about/links.md) in addition to the latest version.<br>
+Use these if you want to update to a specific version rather than the latest, or downgrade (you can use the differential file in those cases too).
 
-### 2, Close the current version of “SSP”
+### 2,Exit the current version of SSP
 
-If SSP is still running, the files may fail to overwrite.
+If SSP is still running, the files cannot be overwritten successfully.
 
-### 3, Extract and overwrite with the new version
+### 3,Extract and overwrite with the new version
 
-As when you installed “SSP,” run the EXE file to extract it.<br>
-In general, it’s fine to extract the files into the same folder as the current version and overwrite them.
+Run the EXE file to extract it, just as you did when installing SSP.<br>
+In most cases, you can extract it to the same folder as the current version and overwrite the existing files.
 
-## If an error occurs during the update
+## If an error occurs during an update
 
-If an error occurs, either the download failed or the files could not be overwritten.<br>
-Use the message to determine which occurred.<br>
-If the message says something like “The archive is corrupted,” the download failed. Try downloading it again.
+If an error occurs, either the download or the file overwrite has failed.<br>
+Check the message to determine which one applies.<br>
+A message such as "The archive is corrupted" means the download failed. Download it again.
 
 !!! tip "ヒント"
 
-    If the download keeps failing after several attempts, try using a dedicated download application instead of a web browser.
+    If the download fails after several attempts, you might try using a dedicated download application instead of a web browser.
 
-If it’s another kind of error, there could be several causes.<br>
-The “[Frequently asked questions](../about/faq.md)” page also lists some troubleshooting steps, so take a look.
+There are several possible causes for other errors.<br>
+See the [FAQ](../about/faq.md) page for some possible solutions.
