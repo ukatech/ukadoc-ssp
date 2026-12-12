@@ -106,6 +106,7 @@ PAGES = {
     'config-im': 'config/im.md',
     'config-i18n': 'config/i18n.md',
     'config-streamingtool': 'config/streamingtool.md',
+    'config-advanced': 'config/advanced.md',
     'config-dev': 'config/dev.md',
     'information': 'about/information.md',
     'links': 'about/links.md',

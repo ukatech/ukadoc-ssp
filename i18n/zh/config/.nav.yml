@@ -16,4 +16,5 @@ nav:
     - 即时通讯: im.md
     - 国际化: i18n.md
     - 流媒体工具: streamingtool.md
+    - 高级设置: advanced.md
     - 开发/其他: dev.md

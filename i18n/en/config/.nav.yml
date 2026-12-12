@@ -16,4 +16,5 @@ nav:
     - IM: im.md
     - Internationalization: i18n.md
     - Streaming: streamingtool.md
+    - Advanced settings: advanced.md
     - Development/Other: dev.md

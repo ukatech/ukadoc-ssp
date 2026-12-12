@@ -16,4 +16,5 @@ nav:
     - IM: im.md
     - 國際化: i18n.md
     - 串流: streamingtool.md
+    - 進階設定: advanced.md
     - 開發/其他: dev.md
