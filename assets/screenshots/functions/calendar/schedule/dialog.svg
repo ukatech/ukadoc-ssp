@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 636 536" width="636" height="536" font-family="'Yu Gothic UI','Meiryo UI','Segoe UI',sans-serif" role="img" aria-label="スケジュール編集ダイアログの模式図">
+<title>スケジュール編集ダイアログの模式図</title>
+<rect x="0.5" y="0.5" width="605" height="535" fill="#f0f0f0" stroke="#5a5a5a" stroke-width="1"/>
+<rect x="1" y="1" width="604" height="30" fill="#ffffff"/>
+<text x="10" y="20" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">[2026/12/14] スケジュール</text>
+<text x="588" y="20" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="middle">✕</text>
+<rect x="5.5" y="42.875" width="154.5" height="482.125" fill="none" stroke="#c0c0c0" stroke-width="1" rx="2"/>
+<rect x="13.5" y="34.875" width="128" height="16" fill="#f0f0f0"/>
+<text x="17.5" y="46.875" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">2026/12/14</text>
+<rect x="13.0" y="57.0" width="136.5" height="424.125" fill="#fff" stroke="#828790" stroke-width="1"/>
+<rect x="15.0" y="60.0" width="132.5" height="20" fill="#cce8ff" stroke="#99d1ff" stroke-width="1"/>
+<rect x="19.0" y="64.0" width="12" height="12" fill="#6b8cc7" rx="2"/>
+<text x="25.0" y="74.0" font-size="10" fill="#fff" font-weight="normal" text-anchor="middle">↻</text>
+<text x="37.0" y="75.0" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">09:30 定例会議</text>
+<rect x="19.0" y="86.0" width="12" height="12" fill="#6b8cc7" rx="2"/>
+<text x="37.0" y="97.0" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">--:-- 資料の提出</text>
+<rect x="19.0" y="108.0" width="12" height="12" fill="#9a9a9a" rx="2"/>
+<text x="25.0" y="118.0" font-size="7" fill="#fff" font-weight="normal" text-anchor="middle">■</text>
+<text x="37.0" y="119.0" font-size="12" fill="#8a8a8a" font-weight="normal" text-anchor="start">19:00 配信イベント</text>
+<rect x="13.0" y="490.875" width="60.0" height="22.75" fill="#e1e1e1" stroke="#adadad" stroke-width="1" rx="2"/>
+<text x="43.0" y="506.75" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="middle">新規</text>
+<rect x="88.0" y="490.875" width="60.0" height="22.75" fill="#e1e1e1" stroke="#adadad" stroke-width="1" rx="2"/>
+<text x="118.0" y="506.75" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="middle">削除</text>
+<rect x="170.5" y="42.875" width="429.0" height="124.625" fill="none" stroke="#c0c0c0" stroke-width="1" rx="2"/>
+<rect x="178.5" y="34.875" width="56" height="16" fill="#f0f0f0"/>
+<text x="182.5" y="46.875" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">必須項目</text>
+<text x="182.5" y="71.875" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">タイトル:</text>
+<rect x="245.5" y="55.375" width="346.5" height="22.75" fill="#ffffff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="250.5" y="71.25" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">定例会議</text>
+<text x="182.5" y="107.625" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">開始</text>
+<rect x="245.5" y="92.75" width="102.0" height="22.75" fill="#ffffff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="250.5" y="108.625" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">2026/12/14</text>
+<text x="335.5" y="108.125" font-size="10" fill="#555" font-weight="normal" text-anchor="middle">▾</text>
+<rect x="359.5" y="92.75" width="90.0" height="22.75" fill="#ffffff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="364.5" y="108.625" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">9 : 30</text>
+<rect x="435.5" y="93.75" width="13" height="20.75" fill="#e8e8e8" stroke="#a0a0a0" stroke-width="1"/>
+<text x="442.0" y="101.75" font-size="8" fill="#1a1a1a" font-weight="normal" text-anchor="middle">▴</text>
+<text x="442.0" y="111.5" font-size="8" fill="#1a1a1a" font-weight="normal" text-anchor="middle">▾</text>
+<rect x="461.5" y="97.625" width="13" height="13" fill="#fff" stroke="#333" stroke-width="1"/>
+<path d="M464.0 104.625 l3 3 l6 -7" fill="none" stroke="#333" stroke-width="1.6"/>
+<text x="479.5" y="108.625" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">開始時刻有効</text>
+<text x="182.5" y="141.75" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">終了</text>
+<rect x="245.5" y="126.875" width="102.0" height="22.75" fill="#ffffff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="250.5" y="142.75" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">2026/12/14</text>
+<text x="335.5" y="142.25" font-size="10" fill="#555" font-weight="normal" text-anchor="middle">▾</text>
+<rect x="359.5" y="126.875" width="90.0" height="22.75" fill="#ffffff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="364.5" y="142.75" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">10 : 30</text>
+<rect x="435.5" y="127.875" width="13" height="20.75" fill="#e8e8e8" stroke="#a0a0a0" stroke-width="1"/>
+<text x="442.0" y="135.875" font-size="8" fill="#1a1a1a" font-weight="normal" text-anchor="middle">▴</text>
+<text x="442.0" y="145.625" font-size="8" fill="#1a1a1a" font-weight="normal" text-anchor="middle">▾</text>
+<rect x="461.5" y="131.75" width="13" height="13" fill="#fff" stroke="#333" stroke-width="1"/>
+<path d="M464.0 138.75 l3 3 l6 -7" fill="none" stroke="#333" stroke-width="1.6"/>
+<text x="479.5" y="142.75" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">終了 日時 有効</text>
+<rect x="170.5" y="182.625" width="429.0" height="313.125" fill="none" stroke="#c0c0c0" stroke-width="1" rx="2"/>
+<rect x="178.5" y="174.625" width="92" height="16" fill="#f0f0f0"/>
+<text x="182.5" y="186.625" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">オプション項目</text>
+<text x="182.5" y="214.875" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">種類:</text>
+<rect x="245.5" y="200.0" width="129.0" height="22.75" fill="#ffffff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="250.5" y="215.875" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">会議</text>
+<text x="362.5" y="215.375" font-size="10" fill="#555" font-weight="normal" text-anchor="middle">▾</text>
+<text x="182.5" y="245.75" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">通知音声</text>
+<rect x="245.5" y="230.875" width="289.5" height="22.75" fill="#ffffff" stroke="#7a7a7a" stroke-width="1"/>
+<rect x="541.0" y="229.25" width="51.0" height="22.75" fill="#e1e1e1" stroke="#adadad" stroke-width="1" rx="2"/>
+<text x="566.5" y="245.125" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="middle">参照...</text>
+<text x="182.5" y="271.75" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">詳細</text>
+<rect x="181.0" y="281.25" width="411.0" height="58.5" fill="#ffffff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="186.0" y="298.25" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">第2会議室</text>
+<rect x="182.5" y="356.5" width="409.5" height="40.125" fill="none" stroke="#c0c0c0" stroke-width="1" rx="2"/>
+<rect x="190.5" y="348.5" width="56" height="16" fill="#f0f0f0"/>
+<text x="194.5" y="360.5" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">繰り返し</text>
+<circle cx="199.0" cy="376.625" r="6" fill="#fff" stroke="#333"/>
+<text x="211.0" y="381.625" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">なし(N)</text>
+<circle cx="278.5" cy="376.625" r="6" fill="#fff" stroke="#333"/>
+<circle cx="278.5" cy="376.625" r="3" fill="#333"/>
+<text x="290.5" y="381.625" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">毎週(W)</text>
+<circle cx="358.0" cy="376.625" r="6" fill="#fff" stroke="#333"/>
+<text x="370.0" y="381.625" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">毎月(M)</text>
+<circle cx="437.5" cy="376.625" r="6" fill="#fff" stroke="#333"/>
+<text x="449.5" y="381.625" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">毎年(Y)</text>
+<text x="182.5" y="416.375" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">SakuraScript</text>
+<rect x="181.0" y="427.5" width="411.0" height="58.5" fill="#ffffff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="186.0" y="444.5" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="start">\0\s[0]そろそろ会議の時間です。\e</text>
+<rect x="520.0" y="502.25" width="79.5" height="22.75" fill="#e1e1e1" stroke="#0078d4" stroke-width="1.5" rx="2"/>
+<text x="559.75" y="518.125" font-size="12" fill="#1a1a1a" font-weight="normal" text-anchor="middle">閉じる</text>
+<circle cx="621.0" cy="66.75" r="10" fill="#d9480f" stroke="#fff" stroke-width="1.5"/>
+<text x="621.0" y="71.25" font-size="12" fill="#fff" font-weight="bold" text-anchor="middle">2</text>
+<circle cx="621.0" cy="109.0" r="10" fill="#d9480f" stroke="#fff" stroke-width="1.5"/>
+<text x="621.0" y="113.5" font-size="12" fill="#fff" font-weight="bold" text-anchor="middle">3</text>
+<circle cx="621.0" cy="209.75" r="10" fill="#d9480f" stroke="#fff" stroke-width="1.5"/>
+<text x="621.0" y="214.25" font-size="12" fill="#fff" font-weight="bold" text-anchor="middle">4</text>
+<circle cx="621.0" cy="291.0" r="10" fill="#d9480f" stroke="#fff" stroke-width="1.5"/>
+<text x="621.0" y="295.5" font-size="12" fill="#fff" font-weight="bold" text-anchor="middle">5</text>
+<circle cx="621.0" cy="372.25" r="10" fill="#d9480f" stroke="#fff" stroke-width="1.5"/>
+<text x="621.0" y="376.75" font-size="12" fill="#fff" font-weight="bold" text-anchor="middle">6</text>
+<circle cx="621.0" cy="437.25" r="10" fill="#d9480f" stroke="#fff" stroke-width="1.5"/>
+<text x="621.0" y="441.75" font-size="12" fill="#fff" font-weight="bold" text-anchor="middle">7</text>
+<circle cx="621.0" cy="513.625" r="10" fill="#d9480f" stroke="#fff" stroke-width="1.5"/>
+<text x="621.0" y="518.125" font-size="12" fill="#fff" font-weight="bold" text-anchor="middle">8</text>
+<circle cx="135.5" cy="71.0" r="10" fill="#d9480f" stroke="#fff" stroke-width="1.5"/>
+<text x="135.5" y="75.5" font-size="12" fill="#fff" font-weight="bold" text-anchor="middle">1</text>
+</svg>
