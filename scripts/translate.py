@@ -268,6 +268,32 @@ def line_hint(src_prose, out_prose):
     return hint
 
 
+def diff_hint(name, a, b):
+    """リストの項目（リンク先・コードスパンなど）が食い違うとき、原文にだけある・訳文にだけある項目を、訳し直しの手掛かりとして返す"""
+    ca, cb = Counter(a), Counter(b)
+    only_src = list((ca - cb).elements())[:4]
+    only_out = list((cb - ca).elements())[:4]
+    hint = ''
+    if only_src:
+        hint += ' 原文にあって訳文に無い: ' + ' / '.join(f'「{x[:80]}」' for x in only_src)
+    if only_out:
+        hint += ' 訳文にあって原文に無い: ' + ' / '.join(f'「{x[:80]}」' for x in only_out)
+    if name == 'links' and (only_src or only_out):
+        hint += '。リンク先（パス・#見出し）は、日本語の見出しの部分も含めて、一字も変えずに写すこと（訳さない・綴りを直さない）'
+    return hint
+
+
+def block_hint(blocks_a, blocks_b):
+    """コードブロックが食い違うとき、最初に違う行を返す（コードブロックの中の日本語のコメントやセリフも訳さない）"""
+    for x, y in zip(blocks_a, blocks_b):
+        if x != y:
+            for la, lb in zip(x, y):
+                if la != lb:
+                    return f' 最初に違う行: 原文「{la.strip()[:80]}」 訳文「{lb.strip()[:80]}」。コードブロックの中は、日本語のコメントやセリフも含めて一字も訳さないこと'
+            return f' ブロックの行数が違う（原文 {len(x)}、訳文 {len(y)}）'
+    return f' コードブロックの数が違う（原文 {len(blocks_a)}、訳文 {len(blocks_b)}）'
+
+
 def check_md(src, out, key, check_language=True, lang=None):
     """訳文 out が、原文 src と同じ構造か。違う点を文字列のリストで返す（空なら通った）"""
     a, b = md_facts(src), md_facts(out)
@@ -280,7 +306,7 @@ def check_md(src, out, key, check_language=True, lang=None):
             if ta.startswith('Q:') and not tb.startswith('Q:'):
                 errors.append(f'見出し「{ta[:30]}」の先頭の「Q:」は訳さずそのまま残すこと（訳文は「{tb[:30]}」）')
     if a['blocks'] != b['blocks']:
-        errors.append('コードブロック（言語指定・中身・数）が原文と違う。コードブロックは一字も変えないこと')
+        errors.append('コードブロック（言語指定・中身・数）が原文と違う。コードブロックは一字も変えないこと。' + block_hint(a['blocks'], b['blocks']))
     for name in ('inline', 'links', 'linktexts', 'admon', 'fixed', 'banner', 'alabels', 'tags', 'attrs', 'bullets', 'pipes', 'lines', 'emph', 'brackets'):
         if name == 'linktexts':
             # 日本語を含まないリンクの文字（SSP、OnBoot など）は、訳文のリンクの文字にもそのまま残る（別の語句にリンクを付け替えない）
@@ -310,6 +336,8 @@ def check_md(src, out, key, check_language=True, lang=None):
             detail = f'（原文 {show(a[name])}、訳文 {show(b[name])}）'
             if name == 'lines':
                 detail += line_hint(a['prose'], b['prose'])
+            elif name in ('inline', 'links', 'linktexts', 'tags', 'attrs'):
+                detail += diff_hint(name, a[name], b[name])
             errors.append(f'{labels[name]}が原文と違う{detail}')
     if check_language and not errors:
         if not a['heads'] and not any(JAPANESE.search(l) for l in a['prose']):
