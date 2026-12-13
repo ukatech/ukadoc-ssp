@@ -13,7 +13,7 @@
 パレットはゴーストごとに開きます。ウインドウの題には、ゴーストの名前が付きます。<br>
 パレットを開いたままSSPを終了すると、次にそのゴーストを起動したときも開きます。
 
-このパレットの設定の多くは、ゴーストごとに記憶されます。「[現在時刻の仮想的変更](#現在時刻の仮想的変更)」だけは、SSP全体の設定です。
+このパレットの設定の多くは、ゴーストごとに記憶されます。「[サーフィステスト](#サーフィステスト)」のチェックや並びの設定と、「[現在時刻の仮想的変更](#現在時刻の仮想的変更)」は、SSP全体の設定です。
 
 ## チェックボックス
 
@@ -165,7 +165,8 @@ SENDボックスが開かれ、SakuraScriptを入力することで直接実行�
 - **Surface**<br>
   認識しているサーフィスの一覧です。ここでサーフィスを選ぶと、WNDで選んでいるスコープの表示がそのサーフィスに切り替わります。<br>
   リストの上でSurfaceの横にある数字は、（surfaces.txtで定義があるサーフィスの数/定義のない画像だけのサーフィスを含めた総数）です。<br>
-  定義のない画像だけのサーフィスには、末尾に `*` が付きます。本体設定「[開発/その他](../config/dev.md)」の「サーフィスが存在しない時に非表示とする」がオンのときは、定義のないサーフィスは並びません。<br>
+  `surfaces.txt` に定義がなく、画像だけがあるサーフィスには、末尾に `*` が付きます。<br>
+  シェルに `surfacetable.txt`（サーフィスの名前や分類を書く、開発支援用のファイル）があるときは、そこに書いた名前も一緒に表示されます。`surfacetable.txt` に `option,DisableNoDefineSurfaces` があると、`surfaces.txt` にも `surfacetable.txt` にも定義がないサーフィスは並びません。くわしくは、UKADOCの「[surfacetable.txt](https://ukatech.shillest.net/ukadoc-spec/descript_shell_surfacetable.html)」をご覧ください。<br>
   「Script」がオンのときは、サーフィスの別名（エイリアス）も、`別名 [ALIAS->番号,…]` の形で並びます。
 - **ID**<br>
   選んでいるサーフィスに定義されているアニメーションのIDです。選ぶと、そのサーフィスの表示中に、そのIDのアニメーションが実行されます。表示は、`ID:別名(種類)` の形です。種類は、`ONCE` `ALWY` `BIND` `TALK` `STARTTALK` `ENDTALK` `YENE` `RAND` `PRDC` で、複数のときは頭文字のカンマ区切りです。<br>
@@ -241,7 +242,7 @@ surfaceIDごとに、element、collision、animationのノード（枝）が分�
 開発中にファイルの書き変えや、追加・削除などを行った場合に利用してください。
 
 - **BALLOON**<br>
-  バルーンを読み込み直します。SHIORIが読み込まれているときだけ選べます。
+  バルーンを読み込み直します。
 - **SHIORI**<br>
   SHIORIを読み込み直します。SHIORIが読み込まれているときだけ選べます。
 - **MAKOTO**<br>
@@ -279,7 +280,7 @@ surfaceIDごとに、element、collision、animationのノード（枝）が分�
   **Normal**では、更新ファイルが発見されて正常に更新が終了した場合の動作をします。<br>
   **None**では、更新ファイルが発見できなかった場合の動作をします。<br>
   **Error**では、更新がエラーによって中断した（md5不一致）場合の動作をします。<br>
-  **Normal w/balloon**は、[本体設定によっては](../config/ghost.md)更新時に同時に行われる、シェル・バルーンの更新確認の動作をします。
+  **Normal w/balloon**は、ゴーストの更新と同時に、バルーンの更新も正常に終わった場合の動作をします。[本体設定によっては](../config/ghost.md)、ゴーストの更新のときに、バルーンの更新も一緒に行われます。
 - **delete.txt Check**<br>
   ゴーストのフォルダの `delete.txt` に従って、削除の対象になるファイルを調べます。実際には何も削除しません。結果は、更新ログに出ます。<br>
   `delete.txt` の書き方は、UKADOCの「[delete.txt](https://ukatech.shillest.net/ukadoc-spec/descript_install.html#delete.txt)」にあります。
@@ -299,7 +300,7 @@ surfaceIDごとに、element、collision、animationのノード（枝）が分�
   - **左上0,0の画像データを破棄する**<br>
     さくらスクリプト `\![execute,dumpsurface]` の「ゼロ位置切り出し」と同じ指定です。
 
-  書き出される内容と指定の意味は、`\![execute,dumpsurface]` と同じです。UKADOCの「[`\![execute,dumpsurface,ディレクトリ,スコープID,サーフェスリスト]`](https://ukatech.shillest.net/ukadoc-spec/list_sakura_script.html#_!_execute,dumpsurface,ディレクトリ,スコープID,サーフェスリスト_)」をご覧ください。
+  書き出される内容と指定の意味は、`\![execute,dumpsurface]` と同じです。UKADOCの「[`\![execute,dumpsurface,ディレクトリ,スコープID,サーフェスリスト]`](https://ukatech.shillest.net/ukadoc-spec/list_sakura_script.html#bang-execute-dumpsurface-ID-prefix-ID-ID)」をご覧ください。
 - **Send Shiori Request**<br>
   SHIORIに、リクエストの全文を直接送るウインドウ「Send SHIORI Request...」を開きます。
 
