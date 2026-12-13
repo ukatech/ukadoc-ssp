@@ -8,6 +8,7 @@ nav:
     - Folders: folder.md
     - Display: disp.md
     - Speech/Balloons: talk.md
+    - Save data: saveshare.md
     - Speech recognition/synthesis: dictation.md
     - Connection (1): conn1.md
     - Connection (2): conn2.md

@@ -98,6 +98,7 @@ PAGES = {
     'config-folder': 'config/folder.md',
     'config-disp': 'config/disp.md',
     'config-talk': 'config/talk.md',
+    'config-saveshare': 'config/saveshare.md',
     'config-dictation': 'config/dictation.md',
     'config-conn1': 'config/conn1.md',
     'config-conn2': 'config/conn2.md',
