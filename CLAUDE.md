@@ -36,7 +36,7 @@
 - SSP のメニューの階層は `機能→音声認識` のように「→」で書く
 - さくらスクリプトやファイルパス、ファイル名のうち `_` や `*` を含むものは、コードスパンで囲む（`\0` `\![bind]` `initial_install.nar` `SSP\temp\` など）。コードスパンの外の `_名前_` は斜体になってしまうので、`prepare_site.py` が警告する
 - 表は GitHub の表の書式で書く。セルの中の改行は `<br>`、`|` は `\|`。表の中のコードスパンの `|` も GitHub 向けに `\|` と書く（`prepare_site.py` がサイト用に `|` へ戻す）
-- 用語（ゴースト・シェル・バルーン・ネットワーク更新・ヘッドライン・SHIORI・MAKOTO・SERIKO・MAYUNA・SSTP・サーフィス・伺か・ベースウェア・SakuraScript・さくら側/うにゅう側）は、原稿ではリンクにせず素の文字で書く。サイトでは `prepare_site.py` が `about/reference.md` の見出しへのリンクにする（見出し・コード・既存のリンク・URL の中は除く。旧 SSP ヘルプの nwordlinks と同じ）
+- 用語（ゴースト・シェル・バルーン・NARファイル・ネットワーク更新・ヘッドライン・プラグイン・タスクトレイ・さくら側/うにゅう側・SHIORI・MAKOTO・SAORI・SERIKO・MAYUNA・SakuraScript・サーフィス・SSTP・伺か・ベースウェア）は、原稿ではリンクにせず素の文字で書く。サイトでは `prepare_site.py` が `about/reference.md` の見出しへのリンクにする（見出し・コード・既存のリンク・URL の中は除く。旧 SSP ヘルプの nwordlinks と同じ）
 
 ## ページを追加・改名したとき
 

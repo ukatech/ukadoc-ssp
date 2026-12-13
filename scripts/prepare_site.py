@@ -262,13 +262,12 @@ def read_glossary():
 
 
 def word_pattern(word):
-    """用語の正規表現。翻訳版の英語の用語は、語の途中（shell と shellscript など）に当たらないよう、語の切れ目を要求する"""
+    """用語の正規表現。英数字で始まる・終わる用語は、語の途中（shell と shellscript、SAORI と CSAORI など）に当たらないよう、語の切れ目を要求する"""
     pat = re.escape(word)
-    if LANG:
-        if word[:1].isascii() and word[:1].isalnum():
-            pat = r'(?<![A-Za-z0-9])' + pat
-        if word[-1:].isascii() and word[-1:].isalnum():
-            pat += r'(?![A-Za-z0-9])'
+    if word[:1].isascii() and word[:1].isalnum():
+        pat = r'(?<![A-Za-z0-9])' + pat
+    if word[-1:].isascii() and word[-1:].isalnum():
+        pat += r'(?![A-Za-z0-9])'
     return pat
 
 
