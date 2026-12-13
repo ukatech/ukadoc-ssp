@@ -5,11 +5,14 @@ Please also read the “readme.txt” included with SSP.
 ## System requirements
 
 - **OS:**<br>
-  Windows 2000 or later, or an equivalent Wine-compatible environment
+  Windows 2000 or later, or an equivalent Wine compatibility environment.<br>
+  SSP BUGTRAQ specifies “any version other than Wine 10 (Wine 11 has been tested).” With Wine 10.0 or later and Wayland, system limitations may prevent windows from being moved. If this happens, try dragging them with the mouse while holding down the Alt key. Unchecking the two options related to “window decorations” in winecfg can make this easier.
 - **CPU:**<br>
-  Sufficient to run the above operating systems
+  Sufficient to run one of the operating systems above
 - **Memory:**<br>
-  About 128MB available (recommended)
+  Approximately 128MB available (recommended)
+
+On platforms other than Windows, use baseware for the respective platform. Baseware for Mac, Linux, and Android is listed in the [links](links.md#ssp以外のベースウェア).
 
 ## Copyright and disclaimer
 
@@ -19,36 +22,37 @@ The contents of this help are available under the [Creative Commons Attribution 
 SSP is freeware.<br>
 Please use it freely.
 
-However, C.Ponapalt, DOIchan!, and the other development members accept no responsibility for any damages resulting from the use of SSP. The development members are also under no obligation to fix defects in SSP.<br>
+However, neither C.Ponapalt, DOIchan!, nor any other development team member is liable for any damages resulting from the use of SSP. The development team is also under no obligation to fix defects in SSP.<br>
 Please enjoy it at your own risk.
 
-Note: Despite the formal wording above, suggestions and bug reports are always welcome.<br>
-It is not so much that we have no obligation to address everything, but that we cannot promise we will be able to.
+That said, despite the rather dramatic wording, suggestions and bug reports are always welcome.<br>
+The team is not obligated to address everything—or rather, may not always be able to.
 
-We would appreciate a quick notice if you redistribute SSP, such as by including it on a magazine CDROM.
+If you redistribute SSP, for example on a magazine CDROM, a brief notice would be appreciated.
 
 ## Contact
 
 ### SSP BUGTRAQ
 
-[![SSP BUGTRAQ](../assets/banners/bugtraqbanner.png)](http://ssp.shillest.net/)
+[![SSP BUGTRAQ](../assets/banners/bugtraqbanner.png)](https://ssp.shillest.net/)
 
-<http://ssp.shillest.net/>
+<https://ssp.shillest.net/>
 
-This page handles all SSP bug information (in other words, it is official).<br>
-The latest version of SSP is available here.
+This site handles all SSP bug information (in other words, it is official).<br>
+It provides the latest download and installation instructions, update history, an archive of older versions, and guidance on reporting bugs and making requests.
 
-### ToDo (feedback)
+### ToDo (Feedback)
 
-<http://ssp.shillest.net/bts/?project=ssp&action=top>
+<https://bts.shillest.net/>
 
-This is SSP’s bug reporting system. Please send feature requests here as well.
+This is SSP's bug reporting system. You can also send requests here.<br>
+For guidance on writing reports, see the article [How to report bugs (for Ukagaka)](links.md#その他) in the links.
 
-If you are familiar with GitHub, you may also submit an [Issue](https://github.com/ukatech/ukadoc-ssp/issues) or [Pull Request](https://github.com/ukatech/ukadoc-ssp/pulls) to this help’s GitHub repository ([ukatech/ukadoc-ssp](https://github.com/ukatech/ukadoc-ssp)).<br>
-This is an easy way to report errors in the help or suggest corrections.
+If you are familiar with GitHub, you may also submit an [Issue](https://github.com/ukatech/ukadoc-ssp/issues) or [Pull Request](https://github.com/ukatech/ukadoc-ssp/pulls) to this help's GitHub repository ([ukatech/ukadoc-ssp](https://github.com/ukatech/ukadoc-ssp)).<br>
+This is an easy way to report errors or suggest corrections to the help.
 
-### Past archive downloads
+### Past archives
 
-<http://ssp.shillest.net/archive.html>
+<https://ssp.shillest.net/archive.html>
 
 This is a permanent URL that also hosts the latest SSP archive.

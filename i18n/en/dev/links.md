@@ -1,164 +1,188 @@
 # Developer Help: Development Links
 
-This is a collection of links to information, programs, assets, tools, and other resources useful for creating Ukagaka/SSP-related content.
+This is a collection of links to information, programs, assets, tools, and other resources useful for creating Ukagaka/SSP content.
 
-To avoid redundancy, we have not listed them here again, but when publishing your content and promoting it afterward, you can help it reach users by making use of the sites in the other [link collection](../about/links.md). That way, everyone wins.
+To avoid duplication, the sites in the other [link collection](../about/links.md) are not listed here again. When publishing and promoting your content, consider using those sites to help users discover it—everyone benefits.
 
 - [Specifications and references](#仕様書リファレンス)
 - [SHIORI](#shiori)
-- [Parts, programs, and tool downloads](#素材プログラムツール配布元)
-- [Other](#その他)
+- [Parts, programs, and tools](#素材プログラムツール配布元)
+- [Other resources](#その他)
 
 ## Specifications and references
 
 | バナー | Site | Description |
 |---|---|---|
-| [![UKAODC](../assets/banners/ukadoc_banner1.png)](http://ssp.shillest.net/ukadoc/manual/index.html) | **UKADOC**<br><http://ssp.shillest.net/ukadoc/manual/index.html> | The official collection of SSP specifications.<br>It includes references for Sakura Script and SHIORI events. |
-| [![SDN on the web.](../assets/banners/sdn.png)](http://www.boreas.dti.ne.jp/~sdn/saori.html) | **SAORI/1.0 (on SDN on the web)**<br><http://www.boreas.dti.ne.jp/~sdn/saori.html> | The specification for SAORI, a SHIORI extension module.<br>This material is intended for engineers and SAORI developers, so for information about actually using a SAORI from a ghost, refer to that SAORI's documentation.<br>For help finding SAORIs, “Saorin,” mentioned [below](#素材プログラムツール配布元), may be useful. |
-| [![no banner](../assets/banners/nobanner.png)](http://www.ooyashima.net/db/) | **Oyashima.NET**<br><http://www.ooyashima.net/db/> | An unofficial collection of Ukagaka specifications.<br>Although unofficial, it contains a wealth of clearly presented information, so you may find it useful to read alongside other materials. |
-| [![SAKURA SCRIPT WIKI](../assets/banners/sakurascriptwiki.png)](http://www36.atwiki.jp/sakurascript/pages/1.html) | **Sakura Script Wiki**<br><http://www36.atwiki.jp/SakuraScript/pages/1.html> | A wiki covering Sakura Script.<br>It offers many explanations that go into greater detail than ukadoc, including examples, so make use of it as well. |
-| [![UKATEC](../assets/banners/ukatec.png)](http://wikiwiki.jp/ukatec/) | **UKATEC**<br><http://wikiwiki.jp/ukatec/> | A wiki collecting information on creating Ukagaka-related content.<br>It brings together links and articles with information for creators of all kinds of things, not just ghosts, but also shells, balloons, and more. |
-| [![Dadebe Wiki](../assets/banners/specwiki.png)](http://emily.shillest.net/specwiki/) | **Dadebe Developers' Tips Wiki**<br><http://emily.shillest.net/specwiki/> | Commonly known as Dadebe, this is a place where developers and engineers can freely share all kinds of notes.<br>It contains both current notes and traces of old (and partly abandoned) materials and discussions, so be sure to check when each item was written. |
-| [![Ukagaka](../assets/banners/usadasakura.png)](http://usada.sakura.vg/) | **Usada Sakura**<br><http://usada.sakura.vg/> | The distribution site for the original Ukagaka.<br>Updates stopped a long time ago, but you can still refer to it when you need to look up old specifications during development. |
+| [![UKAODC](../assets/banners/ukadoc_banner1.png)](https://ukatech.shillest.net/ukadoc-spec/) | **UKADOC**<br><https://ukatech.shillest.net/ukadoc-spec/> | SSP's official collection of specifications.<br>It includes references for Sakura Script and SHIORI events.<br>The YAYA, Satori, and Kawari documentation, as well as UKADOC and SSP Help, are also available through an MCP server for searching Ukagaka technical documentation (<https://ssp.shillest.net/ukadoc/mcp>). You can use it with AI agents, for example. |
+| [![SDN on the web.](../assets/banners/sdn.png)](http://www.boreas.dti.ne.jp/~sdn/saori.html) | **SAORI/1.0 (on SDN on the web)**<br><http://www.boreas.dti.ne.jp/~sdn/saori.html> | The specification for SAORI, an extension module for SHIORI.<br>It is intended for engineers and SAORI developers, so refer to each SAORI's documentation for details on using it from a ghost. |
+| [![No image](../assets/banners/nobanner.png)](https://www.ooyashima.net/db/) | **Ooyashima.NET**<br><https://www.ooyashima.net/db/> | An unofficial collection of Ukagaka specifications.<br>Although unofficial, it offers extensive, easy-to-understand information that can be useful alongside other resources. |
+| [![SAKURA SCRIPT WIKI](../assets/banners/sakurascriptwiki.png)](https://w.atwiki.jp/sakurascript/pages/1.html) | **Sakura Script Wiki**<br><https://w.atwiki.jp/sakurascript/pages/1.html> | A wiki covering Sakura Script.<br>It includes many explanations that go beyond UKADOC, including usage examples, so use both resources together. |
+| [![UKATEC](../assets/banners/ukatec.png)](https://wikiwiki.jp/ukatec/) | **UKATEC**<br><https://wikiwiki.jp/ukatec/> | A wiki collecting information on creating Ukagaka content.<br>It brings together articles and links to resources for creators of ghosts, shells, balloons, and many other things. |
+| [![Dadeve Wiki](../assets/banners/specwiki.png)](https://emily.shillest.net/specwiki/) | **Dadeveloper's Tips Wiki**<br><https://emily.shillest.net/specwiki/> | Commonly known as Dadeve, this is a place where developers and engineers can freely share notes.<br>It contains a mixture of current notes and older, partly abandoned materials and discussions, so pay attention to when each item was written. |
+| [![No image](../assets/banners/nobanner.png)](http://crow.aqrs.jp/reference/all/) | **CROW and SSP Reference**<br><http://crow.aqrs.jp/reference/all/> | A reference for CROW and SSP. |
+| [![Ukagaka](../assets/banners/usadasakura.png)](https://usada.sakura.vg/) | **Usada Sakura**<br><https://usada.sakura.vg/> | The distribution site for the original Ukagaka.<br>It has not been updated in a long time, but you can refer to it if you need to look up older specifications during development. |
 
 ## SHIORI
 
-This section covers a few SHIORI implementations, based on our own judgment and preferences (with some consideration given to factors such as whether they were still being developed and how widely they were used as of 2014).<br>
-There are many others, especially SHIORIs based on general-purpose programming languages, so look around if you're interested.
+This section presents a subjective selection of SHIORI implementations, although factors such as ongoing development and popularity have been considered.<br>
+There are many others, especially those based on general-purpose languages, so look around if you are interested.
 
 ### Satori
 
-Satori is currently the most widely used SHIORI.<br>
-Its dictionary notation uses full-width symbols and is designed to make writing talks easy. Its thoughtful design also takes care of complicated processing behind the scenes. These qualities have made it popular with people who have never programmed before, especially those who want to create ghosts centered on random talk.<br>
-There is also a wealth of documentation written by volunteers, as well as useful ghost-creation tools and template ghosts, making Satori a SHIORI with a well-supported development environment.
+Satori is a widely used SHIORI.<br>
+Its dictionary notation uses full-width symbols and is designed to make writing talk easy, while its thoughtful design automatically handles difficult processing. This makes it popular with people who have no programming experience and, above all, those who want to create ghosts centered on random talk.<br>
+It also benefits from community-written documentation, useful ghost creation tools, and template ghosts, making it a well-supported SHIORI.
 
-On the other hand, because processing happens automatically behind the scenes, it can be opaque, making it harder to understand the original functions and roles of SHIORI and SSP. This can make more advanced development a stumbling block for beginners.<br>
-In addition, Satori is not well suited to fast, complex processing, and it has various specific weaknesses—for example, the “function argument separator problem,” caused by its inability to distinguish syntax symbols from ordinary text. Overall, it has limitations when it comes to “difficult or complicated” tasks.
+On the other hand, because processing happens internally and automatically, it can be difficult to see what is happening. This can hinder understanding of the native features and roles of SHIORI and SSP, making more advanced development challenging for beginners.<br>
+It is also not well suited to performing complex processing quickly, and it has inherent weaknesses such as the "function argument delimiter problem," caused by its inability to distinguish syntax symbols from ordinary text. Overall, it can be a poor fit for difficult or complicated tasks.
 
-Satori is the first SHIORI we recommend to beginners with no programming experience. However, depending on what you want your ghost to do—for example, if you want to create a ghost with a mini-game—it is worth considering other SHIORI implementations such as YAYA or Kawari, even if they have a somewhat steeper learning curve at the start.
+Satori is often the first SHIORI recommended to beginners without programming experience. However, depending on your goals—for example, if you want to make a ghost with minigames—it is worth considering other SHIORI implementations such as YAYA or Kawari, even if they have a somewhat steeper initial learning curve.
 
 | バナー | Site | Description |
 |---|---|---|
-| [![Maintenance Team](../assets/banners/maintenance.png)](http://ms.shillest.net/satoriya.xhtml) | **Satori / Maintenance Team Custom (by the Maintenance Team)**<br><http://ms.shillest.net/satoriya.xhtml> | This is where Satori is currently maintained and distributed. The Maintenance Team took over maintenance after the original developers ended development. |
-| [![Satori Wiki](../assets/banners/satorib.png)](http://soliton.sub.jp/satori/) | **Satori Wiki**<br><http://soliton.sub.jp/satori/> | A wiki covering explanations and tips for Satori. Although unofficial, it effectively serves as Satori's manual.<br>It contains a wealth of information, even compared with wikis for other SHIORI implementations, making it one reason Satori is easy to recommend to beginners choosing a SHIORI. |
-| [![Satorist](../assets/banners/satolist.png)](http://wikiwiki.jp/satolist/) | **Satorist Wiki**<br><http://wikiwiki.jp/satolist/> | The online manual for Satorist, a Satori ghost editor.<br>It is more than just a text editor: with various tools useful for development built in, it is something like an integrated development environment.<br>If you're starting to create a ghost with Satori, why not give it a try? |
-| [![no banner](../assets/banners/nobanner.png)](http://www.geocities.jp/poskoma/) | **Electric Unyuu / Summer at the Ruined House**<br><http://www.geocities.jp/poskoma/> | This is the original site for publishing and distributing Satori. |
+| [![Maintenance team](../assets/banners/maintenance.png)](https://github.com/ukatech/satoriya-shiori/releases/latest) | **Latest Satori release (GitHub)**<br><https://github.com/ukatech/satoriya-shiori/releases/latest> | The distribution site for Satori. After development by the original author ended, the Ukagaka Tech Team took over maintenance. |
+| [![No image](../assets/banners/nobanner.png)](https://ukatech.shillest.net/satori-docs/) | **Satori Manual**<br><https://ukatech.shillest.net/satori-docs/> | Documentation for Satori's syntax, built-in functions, system variables, and more. |
+| [![No image](../assets/banners/nobanner.png)](https://github.com/ukatech/POST_and_KOMAINU_V2) | **Post and Komainu (template ghost)**<br><https://github.com/ukatech/POST_and_KOMAINU_V2> | A template ghost for getting started with creating ghosts in Satori. |
+| [![Satori Wiki](../assets/banners/satorib.png)](https://soliton.sub.jp/satori/) | **Satori Wiki**<br><https://soliton.sub.jp/satori/> | A wiki with explanations and tips about Satori. Although unofficial, it effectively serves as a user-oriented manual for Satori.<br>It offers a wealth of information compared with wikis for other SHIORI implementations, and is one reason Satori is easy to recommend to beginners. |
+| [![Satolist](../assets/banners/satolist.png)](https://wikiwiki.jp/satolist/) | **Satolist Wiki**<br><https://wikiwiki.jp/satolist/> | The online manual for Satolist, a Satori ghost editor.<br>More than a text editor, it includes various tools useful for development, making it closer to an integrated development environment. |
+| [![No image](../assets/banners/nobanner.png)](https://github.com/kanadelab/Satolist2) | **Satolist2**<br><https://github.com/kanadelab/Satolist2> | The second edition of Satolist, a Satori ghost editor.<br>If you are starting to create a ghost with Satori, consider giving it a try. |
 
 ### Aya/YAYA
 
-Aya (あや) is a SHIORI with C-like syntax.<br>
-After development of Aya ended, YAYA (やや) continued its development unofficially while inheriting Aya's basic syntax and features.
+Aya is a SHIORI with C-like syntax.<br>
+After development of Aya ended, YAYA was developed unofficially as a continuation, inheriting its basic syntax and features.
 
-It has basic control structures for branching and loops, and compared with Satori, it can be said to be a SHIORI that is intuitive for people with programming experience to use.<br>
-It also provides built-in functions for text and file operations, basic mathematical calculations, and string processing with regular expressions, making it suitable for ghosts that need to implement somewhat complex features.
+With basic control structures for branching and loops, it is a SHIORI that people with programming experience may find more intuitive to use than Satori.<br>
+It also has built-in functions for text and file operations, basic mathematical calculations, and string processing with regular expressions, making it suitable for ghosts that need moderately complex features.
 
-However, its arrays are one-dimensional (although there are ways to emulate other kinds), and associative arrays are not implemented.<br>
-It also has no features such as classes, so you cannot write object-oriented code, and it is not as powerful or flexible as SHIORI implementations based on general-purpose languages.<br>
-In addition, despite its C-like syntax, it has various quirks of its own, so some parts may take time to get used to.
+However, arrays are one-dimensional (although there are ways to simulate multidimensional arrays), and associative arrays are not implemented.<br>
+There are no classes or similar mechanisms, so object-oriented programming is not possible, and it lacks the power and flexibility of SHIORI based on general-purpose languages.<br>
+Despite its C-like syntax, it also has various quirks that may take some getting used to.
 
-One characteristic is that Aya and YAYA themselves are designed simply as general-purpose language DLLs.<br>
-All support for communication protocols such as SHIORI, as well as the provision of basic ghost features, is left to the dictionary (included with the template ghost).<br>
-As a result, by replacing the system dictionary, Aya and YAYA can serve not only as SHIORI, but also as other Ukagaka subsystems centered around DLLs, such as SAORI and PLUGIN.
+One notable feature is that Aya and YAYA themselves are designed as general-purpose language DLLs.<br>
+Support for communication protocols such as SHIORI and the provision of basic ghost functionality are left entirely to the dictionaries (included with template ghosts).<br>
+By replacing the system dictionary, Aya and YAYA can serve not only as SHIORI but also as other DLL-based Ukagaka subsystems, such as SAORI and PLUGIN.
 
 | バナー | Site | Description |
 |---|---|---|
-| [![Maintenance Team](../assets/banners/maintenance.png)](http://ms.shillest.net/yaya.xhtml) | **YAYA/Yet Another AYA (on the Maintenance Team site)**<br><http://ms.shillest.net/yaya.xhtml> | This site maintains and distributes YAYA, the unofficial successor to Aya.<br>It is still supported and includes some features added to Aya, so we recommend using it if you are just getting started. |
-| [![Maintenance Team](../assets/banners/maintenance.png)](http://ms.shillest.net/yayame.xhtml) | **Hello YAYA World (on the Maintenance Team site)**<br><http://ms.shillest.net/yayame.xhtml> | This is a template ghost for YAYA.<br>It includes the system dictionary required to use YAYA as a SHIORI, as well as a template dictionary that provides additional features, so download it first if you are starting to create a ghost with YAYA. |
-| [![Aya House](../assets/banners/ayaya.png)](http://emily.shillest.net/ayaya/) | **Aya House**<br><http://emily.shillest.net/ayaya/> | This is a wiki compiling information about Aya and YAYA.<br>It also serves as a de facto reference manual, with YAYA's developer actively contributing edits.<br>It also distributes system dictionaries for using YAYA as SAORI/MAKOTO/PLUGIN. |
-| [![no banner](../assets/banners/nobanner.png)](http://umeici.onjn.jp/) | **umeici.onjn.jp**<br><http://umeici.onjn.jp/> | This is the original distribution site for Aya.<br>It also distributes Tama, a debugger for Aya. It seems to work with YAYA as well. |
+| [![Maintenance Team](../assets/banners/maintenance.png)](https://github.com/YAYA-shiori/yaya-shiori/releases/latest) | **Latest YAYA release (GitHub)**<br><https://github.com/YAYA-shiori/yaya-shiori/releases/latest> | Download YAYA, the unofficial successor to Aya.<br>It is still supported and has some additional features over Aya, so we recommend using it if you are starting out. |
+| [![Ayaya](../assets/banners/ayaya.png)](https://yaya-shiori.github.io/yaya-docs/) | **YAYA manual**<br><https://yaya-shiori.github.io/yaya-docs/> | Documentation for YAYA's syntax, built-in functions, and practical tips. |
+| [![No image](../assets/banners/nobanner.png)](https://github.com/YAYA-shiori/konnoyayame) | **Konno Yayame (template ghost)**<br><https://github.com/YAYA-shiori/konnoyayame> | A template ghost for YAYA.<br>It includes the system dictionary required to use YAYA as a SHIORI, as well as template dictionaries that provide additional features. If you are starting to create a ghost with YAYA, try downloading it first. |
+| [![No image](../assets/banners/nobanner.png)](https://github.com/YAYA-shiori/ayalilith) | **Konno Lilith (template ghost)**<br><https://github.com/YAYA-shiori/ayalilith> | Another template ghost for YAYA. |
+| [![No image](../assets/banners/nobanner.png)](http://umeici.onjn.jp/) | **umeici.onjn.jp**<br><http://umeici.onjn.jp/> | The distribution site for the original Aya.<br>It also distributes Tama, a debugger for Aya that appears to work with YAYA as well. |
 
 ### Kawari
 
-Kawari (かわり) is a SHIORI characterized by dictionaries that can have a hierarchical structure and easy-to-write, multi-level entry calls, which make it possible to create Dokoitsu-style random talk easily and powerfully.<br>
-It also has ample features for writing and debugging programs, and can handle complex tasks reliably.<br>
-It can also be used as SAORI, so it may be able to make up for shortcomings in Satori and other systems.
+Kawari is a SHIORI designed to generate Dokodemo Issyo-style random talk easily and effectively, using dictionaries that can have a hierarchical structure and multistage entry calls that are easy to write.<br>
+It also has ample programming and debugging features, allowing it to handle complex tasks.<br>
+It can also be used as a SAORI to supplement features missing from Satori and other SHIORI.
 
-However, because it is highly versatile, you can—and must—write processing from the very foundations of the system, so it is usually used through "middleware" that handles this for you.
+However, its high versatility means that you can—and must—write the processing from the core of the system, so it is normally used with "middleware" that handles this for you.
 
-It has also been ported to many environments, and ghosts generally run without problems even outside Windows.<br>
-It can be said to be a SHIORI that supports the Ukagaka community.
+Kawari has been ported to many environments, so ghosts generally run without problems on platforms other than Windows.<br>
+It can be considered a SHIORI that helps support the Ukagaka ecosystem.
 
 | バナー | Site | Description |
 |---|---|---|
-| [![Kawari](../assets/banners/kawari.png)](http://kawari.sourceforge.net/) | **Programmable Semi-AI Kawari**<br><http://kawari.github.io/> | This is the site for publishing and distributing Kawari.<br>Reference manuals and other resources are also available here. |
-| [![no banner](../assets/banners/nobanner.png)](http://www.h3.dion.ne.jp/~konecofa/nagoyaka/index.html) | **Nagoyaka.**<br><http://www.h3.dion.ne.jp/~konecofa/nagoyaka/index.html> | This site offers a wide range of resources, including introductory lessons, explanatory articles, and templates for Kawari.<br>It also hosts "Saori no Kawari," a file set for using Kawari as SAORI.<br>If you want to learn about Kawari in general, start by reading the official manual and this site. |
-| [![SpecWiki](../assets/banners/specwiki.png)](http://emily.shillest.net/specwiki/index.php?%E3%82%89%E3%81%8F%E3%81%A0%E5%B1%8B%2F%E9%87%8C%E3%80%85%E3%81%8B%E3%82%89%E8%8F%AF%E5%92%8C%E6%A2%A8%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%82%AC%E3%82%A4%E3%83%89%E3%83%BB%E3%83%9F%E3%83%89%E3%83%AB%E3%82%A6%E3%82%A7%E3%82%A2%E4%BD%BF%E3%82%8F%E3%81%AA%E3%81%84%E7%B7%A8) | **Guide to Migrating from Satori to Kawari: Without Middleware (on SpecWiki)**<br><http://emily.shillest.net/specwiki/index.php?%E3%82%89%E3%81%8F%E3%81%A0%E5%B1%8B%2F%E9%87%8C%E3%80%85%E3%81%8B%E3%82%89%E8%8F%AF%E5%92%8C%E6%A2%A8%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%82%AC%E3%82%A4%E3%83%89%E3%83%BB%E3%83%9F%E3%83%89%E3%83%AB%E3%82%A6%E3%82%A7%E3%82%A2%E4%BD%BF%E3%82%8F%E3%81%AA%E3%81%84%E7%B7%A8> | This article explains "middleware," a characteristic feature of Kawari: what it is and what happens when you try to create a Kawari ghost without using it.<br>It should be very helpful if you want to deepen your understanding of Kawari's design or try creating middleware.<br>As the title suggests, it is technically part of a series of articles about migrating from Satori, but you can read it almost entirely on its own. |
-| [![no banner](../assets/banners/nobanner.png)](http://sourceforge.jp/projects/keeps/) | **OpenKEEPS**<br><http://sourceforge.jp/projects/keeps/> |  |
-| [![no banner](../assets/banners/nobanner.png)](http://www.h3.dion.ne.jp/~konecofa/nagoyaka/download/menu.html) | **Kawari no Kaori (on Nagoyaka)**<br><http://www.h3.dion.ne.jp/~konecofa/nagoyaka/download/menu.html> |  |
-| [![no banner](../assets/banners/nobanner.png)](http://rimuhamate.sakura.ne.jp/KarinDocument/index.html) | **Kawari Template "Karin" (on Rimuhamate)**<br><http://rimuhamate.sakura.ne.jp/KarinDocument/index.html> |  |
-| [![no banner](../assets/banners/nobanner.png)](http://paripari.if.land.to/) | **Kawari Template "Paripari" (on osm)**<br><http://paripari.if.land.to/> |  |
-| [![The Gift](../assets/banners/gift.png)](http://priest.so.land.to/ghost/wish.html) | **Wish ~ Kawari Template (on The Gift)**<br><http://priest.so.land.to/ghost/wish.html> |  |
-| [![K.H mix 1st Edition](../assets/banners/K.Hmix.png)](http://khmix.sakura.ne.jp/ghost.shtml) | **Kawari Sample Ghost "GOA Lilith" (on K.Hmix 1st Edition)**<br><http://khmix.sakura.ne.jp/ghost.shtml> | The above are representative Kawari middleware (templates).<br>We'll leave the details of each one's features to the linked sites... |
+| [![Kawari](../assets/banners/kawari.png)](https://kawari.github.io/) | **Programmable quasi-AI Kawari**<br><https://kawari.github.io/> | The official Kawari site.<br>The reference manual and other resources are also available here. |
+| [![No image](../assets/banners/nobanner.png)](https://github.com/ukatech/kawari/releases/latest) | **Latest Kawari release (GitHub)**<br><https://github.com/ukatech/kawari/releases/latest> | Download the version of Kawari maintained by the Ukagaka Tech Team. |
+| [![No image](../assets/banners/nobanner.png)](https://ukatech.shillest.net/kawari-docs/) | **Kawari manual**<br><https://ukatech.shillest.net/kawari-docs/> | Documentation for dictionary syntax, KIS (inline script) commands, the SHIORI/SAORI interfaces, and more. |
+| [![Dadabe Wiki](../assets/banners/specwiki.png)](https://emily.shillest.net/specwiki/index.php?%E3%82%89%E3%81%8F%E3%81%A0%E5%B1%8B%2F%E9%87%8C%E3%80%85%E3%81%8B%E3%82%89%E8%8F%AF%E5%92%8C%E6%A2%A8%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%82%AC%E3%82%A4%E3%83%89%E3%83%BB%E3%83%9F%E3%83%89%E3%83%AB%E3%82%A6%E3%82%A7%E3%82%A2%E4%BD%BF%E3%82%8F%E3%81%AA%E3%81%84%E7%B7%A8) | **Guide to migrating from Satori to Kawari: without middleware (on Dadabe Wiki)**<br><https://emily.shillest.net/specwiki/index.php?%E3%82%89%E3%81%8F%E3%81%A0%E5%B1%8B%2F%E9%87%8C%E3%80%85%E3%81%8B%E3%82%89%E8%8F%AF%E5%92%8C%E6%A2%A8%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%82%AC%E3%82%A4%E3%83%89%E3%83%BB%E3%83%9F%E3%83%89%E3%83%AB%E3%82%A6%E3%82%A7%E3%82%A2%E4%BD%BF%E3%82%8F%E3%81%AA%E3%81%84%E7%B7%A8> | This article explains the middleware associated with Kawari, including what it is and what happens when you try to create a Kawari ghost without it.<br>It is very useful if you want to understand Kawari's design better or try creating middleware.<br>As the title suggests, it is part of a migration guide from Satori, but it can mostly be read on its own. |
+| [![K.Hmix 1st Edition](../assets/banners/K.Hmix.png)](https://khmix.sakura.ne.jp/ghost.shtml) | **Kawari sample ghost "GOA Lilith" (on K.Hmix 1st Edition)**<br><https://khmix.sakura.ne.jp/ghost.shtml> | A sample ghost that uses Kawari middleware (a template). |
 
 ### Akari
 
-Akari is a SHIORI with a highly distinctive set of built-in functions.<br>
-Specifically, it comes with features such as FTP communications, sending and receiving email, serial communications, database operations using SQLite, and multithreaded processing.<br>
-Its dictionary syntax is even closer to C than YAYA, which aims for C-like statements.<br>
-It also supports associative arrays (dictionary types) and multidimensional arrays, making it capable of handling somewhat complex processing and implementing advanced features.
+Akari is a SHIORI with a distinctive set of built-in functions.<br>
+Out of the box, it supports FTP communication, sending and receiving email, serial communication, SQLite database operations, multithreading, and more.<br>
+Its dictionary syntax is even closer to C syntax than that of Aya and YAYA, which describe their syntax as C-like.<br>
+It also supports associative arrays (dictionaries) and multidimensional arrays, making it suitable for implementing fairly complex processing and advanced features.
 
-You can also write talks using Satori-like syntax by using the system dictionary implemented in the sample ghost.<br>
-However, its support is not as extensive as that of the original Satori or the various middleware packages for YAYA and Kawari. If you want to extend it yourself, you will need to tackle its C-like syntax directly, which may be somewhat difficult if you have no prior programming experience.<br>
-Because of this specialized design, only a limited number of ghosts may be able to realize its full potential, but it is a SHIORI with a unique character unlike any other.
+Using the system dictionary included in the sample ghost, you can also write talk using a syntax similar to Satori's.<br>
+However, its support is not as extensive as that of Satori itself or the various YAYA and Kawari middleware packages. If you want to extend it yourself, you will need to tackle its C-like syntax directly, which may be somewhat difficult for complete programming beginners.<br>
+This specialized design may limit the number of ghosts that can make full use of its potential, but Akari is a SHIORI with unique strengths.
 
-You can also use it as a SAORI if you prepare a dictionary for constructing headers.<br>
-It also has a mechanism for being called as an extension DLL by the general-purpose-language SHIORI “tkytk,” described below, allowing you to use Akari’s unique features from tkytk.
+You can also use it as a SAORI if you provide a dictionary to construct the headers.<br>
+It also has a mechanism that allows it to be called as an extension DLL from tkytk, the general-purpose-language-based SHIORI described below, so that tkytk can use Akari's distinctive features.
 
 | バナー | Site | Description |
 |---|---|---|
-| [![no banner](../assets/banners/yaten.png)](http://le.silk.to/?p=dll) | **Yaten Tōka**<br><http://le.silk.to/?p=dll> | This is the development and distribution site for Akari.<br>In addition to the official reference, you can also find sample ghosts and testers here. |
+| [![No image](../assets/banners/yaten.png)](http://le.silk.to/?p=dll) | **Yaten Touka**<br><http://le.silk.to/?p=dll> | The developer and distributor of Akari.<br>The official reference, a sample ghost, and a tester are also available here. |
 
 ### MiyoJS
 
-Miyo (美代, pronounced Miyo) is a SHIORI built around the concept of “a SHIORI that is easy for programmers to use.” MiyoJS is its JavaScript implementation.<br>
-By adopting the existing JavaScript language and other general-purpose technologies, separating “processing” from “data,” and providing minimal SHIORI functionality that can be extended with plugins, it supports the creation of easy-to-maintain ghosts.<br>
-It is primarily dictionary- and data-oriented, so you can easily create ghosts with simple behavior using only dictionary entries.<br>
-You can also extend it clearly and easily when you want to do something more complex.<br>
-As it is a relatively new SHIORI, some (extension) features are missing, but it is expected to improve gradually.
+Miyo is a SHIORI designed around the concept of being easy for programmers to use. MiyoJS is its JavaScript implementation.<br>
+It supports the creation of maintainable ghosts by using JavaScript and other general-purpose technologies, separating processing from data, and providing minimal core SHIORI functionality with plugin-based extensions.<br>
+It is primarily dictionary- and data-oriented, so ghosts with simple behavior can be made easily using only dictionary entries.<br>
+You can also extend it in a clear and manageable way when you want to do more complex things.
 
 | バナー | Site | Description |
 |---|---|---|
-| [![MiyoJS](../assets/banners/miyojs.png)](https://github.com/Narazaka/miyojs/blob/master/Readme.ja.md) | **MiyoJS - SHIORI subsystem “Miyo” for JavaScript**<br><https://github.com/Narazaka/miyojs/blob/master/Readme.ja.md> | This is the development and distribution site for MiyoJS (and Miyo in general).<br>You can also find sample ghosts and official documentation here. |
+| [![MiyoJS](../assets/banners/miyojs.png)](https://github.com/Narazaka/miyojs/blob/master/Readme.ja.md) | **MiyoJS - Miyo SHIORI subsystem for JavaScript**<br><https://github.com/Narazaka/miyojs/blob/master/Readme.ja.md> | The developer and distributor of MiyoJS and Miyo in general.<br>Sample ghosts and official documentation are also available here. |
 
 ### tkytk
 
-tkytk (Tsukiyotake) is a general-purpose-language SHIORI implemented in the Lua scripting language.<br>
-In general, you need to write not only the dictionary but also some of the SHIORI protocol handling in Lua (which also means you can design it freely).<br>
-You will also need to refer to the Lua documentation available online.<br>
-However, examples of the basic features needed for a ghost are available in the sample ghost published by the original developer and in “Steam Nishiki,” a ghost actually made with tkytk, so you can use them as a reference.
+tkytk is a general-purpose-language-based SHIORI implemented in the Lua scripting language.<br>
+You generally need to write not only the dictionaries but also some of the SHIORI protocol handling in Lua. This also means you are free to design them as you like.<br>
+For documentation, you will need to refer to available Lua resources.<br>
+However, for basic ghost functionality, you can refer to examples in the sample ghost published by the developer and in the ghost "Steam Nishiki," which was made with tkytk.
 
-As with any general-purpose-language SHIORI, not just tkytk, it may be difficult for people with no prior experience to get started.<br>
-However, those with relevant experience should find many aspects of it easier to work with.<br>
-Alternatively, you could try it as an opportunity to learn a programming language (Lua, in the case of tkytk).
+This applies not only to tkytk but to all general-purpose-language-based SHIORI: they may present many difficulties for beginners.<br>
+However, people with relevant experience will likely find them easier to work with in many ways.<br>
+You could also take this opportunity to try one out while learning a programming language, such as Lua for tkytk.
 
 | バナー | Site | Description |
 |---|---|---|
-| [![no banner](../assets/banners/nobanner.png)](http://kinoko.pw/ukagaka/tkytk.html) | **Kinoko Power**<br><http://kinoko.pw/> | This is the development and distribution site for tkytk.<br>You can also find sample ghosts here. |
+| [![No image](../assets/banners/nobanner.png)](https://kinoko.pw/ukagaka/tkytk.html) | **Kinoko Power**<br><https://kinoko.pw/> | The developer and distributor of tkytk.<br>A sample ghost is also available here. |
+
+### aosora, Pasta, Minato, and powershiori
+
+In addition to those listed above, there are other, more recent SHIORI. They are also introduced on the Ukagaka Tech Team website.
+
+- **aosora**<br>
+  A SHIORI for Ukagaka ghosts. A demo ghost and a VSCode extension are also available.
+- **Pasta**<br>
+  A SHIORI that converts dictionaries written in the Japanese-language Pasta DSL to Lua and runs them. It is also a dialogue scripting engine for desktop mascots and scenario-based games.
+- **Minato**<br>
+  A SHIORI written in Rust. You can write dialogue and logic in the same block in `.mnt` files. It is in beta, and major specification changes may occur.
+- **powershiori**<br>
+  A SHIORI/3.0 SHIORI written in pure PowerShell. It is compiled into a native DLL using ps12exe, and dictionaries can be written directly in PowerShell in `.dic.ps1` files.
+
+| バナー | Site | Description |
+|---|---|---|
+| [![No image](../assets/banners/nobanner.png)](https://github.com/kanadelab/aosora-shiori/wiki) | **aosora Wiki**<br><https://github.com/kanadelab/aosora-shiori/wiki> | Documentation for aosora. The repository is at <https://github.com/kanadelab/aosora-shiori>. |
+| [![No image](../assets/banners/nobanner.png)](https://ekicyou.github.io/pasta/) | **pasta Manual**<br><https://ekicyou.github.io/pasta/> | Documentation for Pasta. The repository is at <https://github.com/ekicyou/pasta>. |
+| [![No image](../assets/banners/nobanner.png)](https://mizuki-yura.github.io/minato/) | **Minato Documentation**<br><https://mizuki-yura.github.io/minato/> | Documentation for Minato. The repository is at <https://github.com/mizuki-yura/minato>. |
+| [![No image](../assets/banners/nobanner.png)](https://github.com/ukatech/powershiori) | **powershiori**<br><https://github.com/ukatech/powershiori> | The powershiori repository. |
 
 ### Misaka
 
-Misaka was designed by the creator of the original Ukagaka (MATERIA).<br>
-It has a design philosophy similar to Satori’s: ghosts can quickly provide the features they generally need without requiring you to write the system yourself.<br>
-It does not do as much as Satori, but its well-balanced selection of features makes it a relatively easy-to-understand SHIORI.
+Misaka is a SHIORI designed by the author of the original Ukagaka (MATERIA).<br>
+Its design philosophy is similar to Satori's: it provides common ghost features without requiring you to implement the underlying system yourself.<br>
+It does not do quite as much for you as Satori, but its balanced selection of features makes it relatively easy to understand.
 
-Although development has ended, which is a drawback compared with Satori and similar SHIORI for anyone starting ghost development now, there are no major issues with its operation.
+For someone starting ghost development today, the fact that development has ended is a disadvantage compared with Satori and others, but it still works without major problems.<br>
+The distribution site could not be reached, so no link is provided.
 
-| バナー | Site | Description |
-|---|---|---|
-| [![Misaka](../assets/banners/misaka.png)](http://lovelove.rabi-en-rose.net/index_misaka.php) | **Misaka (inside Menya)**<br><http://lovelove.rabi-en-rose.net/index_misaka.php> | This is the development and distribution site for Misaka. |
-
-## Sources for materials, programs, and tools
+## Resources, Programs, and Tools
 
 | バナー | Site | Description |
 |---|---|---|
-| [![freeshell wiki](../assets/banners/freeshellwiki.png)](http://wikiwiki.jp/feeshell/) | **freeshell wiki**<br><http://wikiwiki.jp/feeshell/> | A wiki compiling free shells.<br>If you are looking for free shell materials, visit this site. |
-| [![The Maintenance Shop](../assets/banners/maintenance.png)](http://ms.shillest.net/) | **The Maintenance Shop**<br><http://ms.shillest.net/> | The official site of the Bugtra Research Lab. It has a variety of resources.<br>It offers popular SHIORI such as Satori and YAYA, tools and materials useful for public distribution, and, of course, ghosts. |
-| [![no banner](../assets/banners/nobanner.png)](http://priest.so.land.to/nisesakura/saorin.html) | **Saorin**<br><http://priest.so.land.to/nisesakura/saorin.html> | A site compiling SAORI resources.<br>It serves as a supplement to “Saokore,” which is no longer updated. |
+| [![freeshell wiki](../assets/banners/freeshellwiki.png)](https://wikiwiki.jp/feeshell/) | **freeshell wiki**<br><https://wikiwiki.jp/feeshell/> | A wiki listing free shells.<br>Visit this site if you are looking for shell assets you can use for free. |
+| [![The Maintenance Shop](../assets/banners/maintenance.png)](https://ukatech.shillest.net/) | **Ukagaka Tech Team**<br><https://ukatech.shillest.net/> | The site of a team that develops and maintains SHIORI and tools used with Ukagaka baseware.<br>Downloads and information from its predecessor, "The Maintenance Shop" (<http://ms.shillest.net/>), are being moved here gradually. |
+| [![No image](../assets/banners/nobanner.png)](https://github.com/ukatech/ghostdist) | **GhostDist**<br><https://github.com/ukatech/ghostdist> | A Windows tool that automates generating network update files for ghosts, creating NAR archives, and uploading them via FTP. |
+| [![No image](../assets/banners/nobanner.png)](https://github.com/ukatech/SSPBundleTool) | **SSPBundleTool**<br><https://github.com/ukatech/SSPBundleTool> | A Windows tool that bundles `initial_install.nar` with the self-extracting version of SSP to create an SSP package that includes a ghost. |
+| [![No image](../assets/banners/nobanner.png)](https://ukatech.shillest.net/jsstp-lib/) | **jsstp-lib**<br><https://ukatech.shillest.net/jsstp-lib/> | A JavaScript library for communicating with ghosts via SSTP from web pages or Node.js. |
+| [![No image](../assets/banners/nobanner.png)](https://ukatech.shillest.net/metainfo-standard/) | **metainfo-standard**<br><https://ukatech.shillest.net/metainfo-standard/> | A common standard for describing ghost information, such as preview images and links. |
+| [![No image](../assets/banners/nobanner.png)](https://github.com/ukatech/csaori) | **CSAORI**<br><https://github.com/ukatech/csaori> | A basic library for creating SAORI and plugins in C++. |
+| [![No image](../assets/banners/nobanner.png)](https://github.com/YAYA-shiori/tama) | **Tama**<br><https://github.com/YAYA-shiori/tama> | A debugging and console tool for YAYA. |
+| [![No image](../assets/banners/nobanner.png)](https://github.com/YAYA-shiori/yaya-as-saori) | **YAYA as SAORI**<br><https://github.com/YAYA-shiori/yaya-as-saori> | A module for calling YAYA as a SAORI. |
+| [![No image](../assets/banners/nobanner.png)](https://github.com/ukatech/ssp-i18n) | **ssp-i18n**<br><https://github.com/ukatech/ssp-i18n> | Multilingual resources for SSP. It manages language packs for English, Chinese (Simplified/Traditional), and Korean. |
+| [![No image](../assets/banners/nobanner.png)](https://github.com/ukatech/ukagaka-developer) | **ukagaka-developer**<br><https://github.com/ukatech/ukagaka-developer> | A skill for creating and fixing YAYA and Satori ghosts with AI, testing them in SSP, and distributing them. It can be installed as a plugin in Claude Code. |
 
 ## Other
 
 | バナー | Site | Description |
 |---|---|---|
-| [![no banner](../assets/banners/nobanner.png)](http://ukadev.shillest.net/) | **Ukagaka Development Information Search**<br><http://ukadev.shillest.net/> | This search form lets you search multiple sites that cover Ukagaka development information all at once.<br>When you need to look something up, try searching here in addition to using a regular search engine. You may have an easier time finding what you need. |
-| [![no banner](../assets/banners/nobanner.png)](http://ghosttown.mikage.jp/cgi-bin/check/gd_checker.cgi) | **Name Collision Checker**<br><http://ghosttown.mikage.jp/cgi-bin/check/gd_checker.cgi> | If a ghost's name or folder name clashes with another ghost's, it can cause problems (such as communicating with the wrong ghost).<br>This tool searches its database for the text you enter and lets you know if it duplicates an existing entry.<br>However, the database is outdated and does not include recent ghosts. Even if nothing is detected here, you should still check carefully. |
-| [![no banner](../assets/banners/specwiki.png)](http://emily.shillest.net/specwiki/index.php?%E7%A5%9E%E5%A4%9C%E3%81%BF%E3%82%85%E3%82%93%2F%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%88%E9%85%8D%E5%B8%83%E3%81%99%E3%82%8B%E3%81%AA%E3%82%89) | **If You’re Distributing a Ghost (on the Dada Dev Wiki)**<br><http://emily.shillest.net/specwiki/index.php?%E7%A5%9E%E5%A4%9C%E3%81%BF%E3%82%85%E3%82%93%2F%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%88%E9%85%8D%E5%B8%83%E3%81%99%E3%82%8B%E3%81%AA%E3%82%89> | This article summarizes free web hosting services.<br>One of the great features of ghosts as creative works is their network update functionality.<br>Free web hosting is a very important way to get the servers needed to make this possible.<br>However, depending on the service, it may not be suitable for distributing content such as ghosts, so you need to do some research.<br>This article should be a great help.<br>If you know of information that is not included here, please consider sharing it there to help others. |
+| [![No image](../assets/banners/nobanner.png)](http://ukadev.shillest.net/) | **Ukagaka Development Information Search**<br><http://ukadev.shillest.net/> | A search form that searches multiple sites containing Ukagaka development information at once.<br>When looking something up, try searching here in addition to using a regular search engine to make it easier to find. |
+| [![No image](../assets/banners/nobanner.png)](http://ghosttown.mikage.jp/cgi-bin/check/gd_checker.cgi) | **Duplicate Name Checker**<br><http://ghosttown.mikage.jp/cgi-bin/check/gd_checker.cgi> | If a ghost's name or folder name duplicates another ghost's, it can cause problems, such as sending ghost-to-ghost communication to the wrong ghost.<br>This tool searches a database for the text you enter and tells you if it matches an existing entry.<br>However, the database is based on old sources and does not include recent ghosts. Even if no match is found here, you should still check carefully. |
+| [![If You Are Distributing a Ghost](../assets/banners/specwiki.png)](https://emily.shillest.net/specwiki/index.php?%E7%A5%9E%E5%A4%9C%E3%81%BF%E3%82%85%E3%82%93%2F%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%88%E9%85%8D%E5%B8%83%E3%81%99%E3%82%8B%E3%81%AA%E3%82%89) | **If You Are Distributing a Ghost (on Dadave Wiki)**<br><https://emily.shillest.net/specwiki/index.php?%E7%A5%9E%E5%A4%9C%E3%81%BF%E3%82%85%E3%82%93%2F%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%88%E9%85%8D%E5%B8%83%E3%81%99%E3%82%8B%E3%81%AA%E3%82%89> | An article summarizing free web hosting services.<br>One of the great features of ghosts is network update.<br>Free web hosting is an important way to obtain the server needed to provide this feature.<br>However, some services may not be suitable for distributing content such as ghosts, so you need to investigate their terms and features.<br>This article can be a great help with that.<br>If you know of information not included here, sharing it will also help many people. |

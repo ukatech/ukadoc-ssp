@@ -1,20 +1,23 @@
 # SSPの基本情報
 
-sspに付属の「readme.txt」も併せてお読みください。
+SSPに付属の「readme.txt」も併せてお読みください。
 
 ## 対応環境情報
 
 - **OS:**<br>
-  Windows 2000以降または上記相当のWine互換環境
+  Windows 2000以降、または上記相当のWine互換環境です。<br>
+  WineについてはSSP BUGTRAQの案内で「Wine 10以外（Wine 11は検証済み）」とされています。Wine 10.0以降とWaylandの組み合わせでは、システムの仕様上の制約から、ウインドウが移動できないことがあります。そのときはAltキーを押しながらマウスでドラッグしてみてください。winecfgで「ウインドウの装飾」に関するチェック2つを外すと、操作しやすくなります。
 - **CPU:**<br>
   以上のOSが動く十分なもの
 - **Memory:**<br>
   128MB程度の空き（推奨）
 
+Windows以外の環境ではそれぞれのベースウェアを使います。MacやLinux、Android向けのものは「[リンク集](links.md#ssp以外のベースウェア)」にあります。
+
 ## 著作権・免責表示
 
 SSP全般に関して、著作権はC.Ponapaltと元開発者のDOIchan!に帰属します。<br>
-このヘルプの内容は、[クリエイティブ・コモンズ 表示 4.0 国際（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/deed.ja)のもとでご利用ください。引用・転載・改変はご自由にどうぞ。その際は「原著作者のクレジット」として、当プロジェクト（UKADOC project）の名前、またはこのサイトへのリンクを示してください。
+このヘルプの内容は[クリエイティブ・コモンズ 表示 4.0 国際（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/deed.ja)のもとでご利用ください。引用・転載・改変はご自由にどうぞ。その際は「原著作者のクレジット」として、当プロジェクト（UKADOC project）の名前、またはこのサイトへのリンクを示してください。
 
 SSPはフリーウェアです。<br>
 自由に使用してください。
@@ -31,24 +34,25 @@ at your own risk（自己責任）でお楽しみくださいませ。
 
 ### SSP BUGTRAQ
 
-[![SSP BUGTRAQ](../assets/banners/bugtraqbanner.png)](http://ssp.shillest.net/)
+[![SSP BUGTRAQ](../assets/banners/bugtraqbanner.png)](https://ssp.shillest.net/)
 
-<http://ssp.shillest.net/>
+<https://ssp.shillest.net/>
 
 SSPのバグ情報を一手に取扱うページです（※つまり公式）。<br>
-最新の本体はこちら。
+最新版のダウンロードとインストール方法、更新履歴、旧バージョンのアーカイブ、バグ報告・要望の案内があります。
 
 ### ToDo（フィードバック）
 
-<http://ssp.shillest.net/bts/?project=ssp&action=top>
+<https://bts.shillest.net/>
 
-SSPのバグ報告システムです。要望などもこちらまで。
+SSPのバグ報告システムです。要望などもこちらまで。<br>
+報告の書き方はリンク集の「[バグ報告の仕方（伺かの場合）](links.md#その他)」の記事が参考になります。
 
-GitHubに慣れている方は、このヘルプのGitHubリポジトリ（[ukatech/ukadoc-ssp](https://github.com/ukatech/ukadoc-ssp)）に、[Issue](https://github.com/ukatech/ukadoc-ssp/issues)や[Pull Request](https://github.com/ukatech/ukadoc-ssp/pulls)を送っていただいても構いません。<br>
+GitHubに慣れている方はこのヘルプのGitHubリポジトリ（[ukatech/ukadoc-ssp](https://github.com/ukatech/ukadoc-ssp)）に、[Issue](https://github.com/ukatech/ukadoc-ssp/issues)や[Pull Request](https://github.com/ukatech/ukadoc-ssp/pulls)を送っていただいても構いません。<br>
 ヘルプの誤りの指摘や修正案は、こちらが手軽です。
 
 ### 過去のアーカイブ入手先
 
-<http://ssp.shillest.net/archive.html>
+<https://ssp.shillest.net/archive.html>
 
 最新版のSSPのアーカイブも置いてある固定urlです。

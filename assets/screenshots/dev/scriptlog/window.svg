@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 564 272" width="564" height="272" font-family="'Yu Gothic UI','Meiryo UI','Segoe UI',sans-serif" role="img" aria-label="ログ表示ウインドウの模式図">
+<title>ログ表示ウインドウの模式図</title>
+<rect x="0.5" y="0.5" width="563" height="271" fill="#f0f0f0" stroke="#5a5a5a" stroke-width="1"/>
+<rect x="8" y="8" width="548" height="190" fill="#ffffff" stroke="#7a7a7a" stroke-width="1"/>
+<rect x="9" y="9" width="546" height="20" fill="#e5e5e5"/>
+<text x="14" y="24" font-size="11" fill="#1a1a1a" text-anchor="start"></text>
+<text x="80" y="24" font-size="11" fill="#1a1a1a" text-anchor="start">ゴースト</text>
+<text x="190" y="24" font-size="11" fill="#1a1a1a" text-anchor="start">種類</text>
+<text x="262" y="24" font-size="11" fill="#1a1a1a" text-anchor="start"></text>
+<line x1="78" y1="9" x2="78" y2="29" stroke="#a0a0a0"/>
+<line x1="188" y1="9" x2="188" y2="29" stroke="#a0a0a0"/>
+<line x1="260" y1="9" x2="260" y2="29" stroke="#a0a0a0"/>
+<rect x="9" y="32" width="546" height="20" fill="#cde8ff"/>
+<text x="14" y="46" font-size="11" fill="#1a1a1a" text-anchor="start">12:34:56</text>
+<text x="84" y="46" font-size="11" fill="#1a1a1a" text-anchor="start">Emily</text>
+<text x="194" y="46" font-size="11" fill="#1a1a1a" text-anchor="start">Ghost()</text>
+<text x="264" y="46" font-size="11" fill="#1a1a1a" text-anchor="start">\0\s[0]こんにちは。\e</text>
+<text x="14" y="66" font-size="11" fill="#1a1a1a" text-anchor="start">12:34:41</text>
+<text x="84" y="66" font-size="11" fill="#1a1a1a" text-anchor="start">Emily</text>
+<text x="194" y="66" font-size="11" fill="#1a1a1a" text-anchor="start">SSTP(Local,Auth)</text>
+<text x="264" y="66" font-size="11" fill="#1a1a1a" text-anchor="start">\1\s[10]\0いらっしゃい。\e</text>
+<text x="14" y="86" font-size="11" fill="#1a1a1a" text-anchor="start">12:34:10</text>
+<text x="84" y="86" font-size="11" fill="#1a1a1a" text-anchor="start">Emily</text>
+<text x="194" y="86" font-size="11" fill="#1a1a1a" text-anchor="start">Ghost(Embed)</text>
+<text x="264" y="86" font-size="11" fill="#1a1a1a" text-anchor="start">\0\s[5]\e</text>
+<rect x="8" y="210" width="68" height="22" fill="#ffffff" stroke="#7a7a7a"/>
+<text x="14" y="225" font-size="11" fill="#1a1a1a" text-anchor="start">Script</text>
+<path d="M60 218 L66 224 L72 218" fill="none" stroke="#1a1a1a"/>
+<text x="86" y="225" font-size="11" fill="#1a1a1a" text-anchor="start">ログ行数：</text>
+<rect x="142" y="210" width="40" height="22" fill="#ffffff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="150" y="225" font-size="11" fill="#1a1a1a" text-anchor="start">50</text>
+<rect x="190" y="210" width="54" height="22" rx="2" fill="#e1e1e1" stroke="#7a7a7a" stroke-width="1"/>
+<text x="217.0" y="225.0" font-size="11" fill="#1a1a1a" text-anchor="middle">消去</text>
+<rect x="250" y="210" width="54" height="22" rx="2" fill="#e1e1e1" stroke="#7a7a7a" stroke-width="1"/>
+<text x="277.0" y="225.0" font-size="11" fill="#1a1a1a" text-anchor="middle">コピー</text>
+<rect x="310" y="210" width="60" height="22" rx="2" fill="#e1e1e1" stroke="#7a7a7a" stroke-width="1"/>
+<text x="340.0" y="225.0" font-size="11" fill="#1a1a1a" text-anchor="middle">保存...</text>
+<rect x="480" y="210" width="76" height="22" rx="2" fill="#e1e1e1" stroke="#7a7a7a" stroke-width="1"/>
+<text x="518.0" y="225.0" font-size="11" fill="#1a1a1a" text-anchor="middle">実行</text>
+<text x="10" y="258" font-size="11" fill="#555555" text-anchor="start">「実行」は、Scriptを選んでいるときだけ使えます。</text>
+</svg>

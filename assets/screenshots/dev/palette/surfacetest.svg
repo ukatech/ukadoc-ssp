@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 458 274" width="458" height="274" font-family="'Yu Gothic UI','Meiryo UI','Segoe UI',sans-serif" role="img" aria-label="サーフィステストの模式図">
+<title>サーフィステストの模式図</title>
+<rect x="0.5" y="0.5" width="457" height="273" fill="#f0f0f0" stroke="#5a5a5a" stroke-width="1"/>
+<text x="6" y="16" font-size="11" fill="#1a1a1a" text-anchor="start">WND</text>
+<text x="58" y="16" font-size="11" fill="#1a1a1a" text-anchor="start">Surface(有効数/総数)</text>
+<text x="190" y="16" font-size="11" fill="#1a1a1a" text-anchor="start">ID(総数,desc)</text>
+<text x="338" y="16" font-size="11" fill="#1a1a1a" text-anchor="start">COL(総数,asc)</text>
+<rect x="6" y="24" width="46" height="188" fill="#ffffff" stroke="#7a7a7a" stroke-width="1"/>
+<rect x="7" y="25" width="44" height="16" fill="#0078d7"/>
+<text x="12" y="38" font-size="11" fill="#ffffff" text-anchor="start">0(h)</text>
+<text x="12" y="54" font-size="11" fill="#1a1a1a" text-anchor="start">1(u)</text>
+<text x="12" y="70" font-size="11" fill="#1a1a1a" text-anchor="start">2</text>
+<text x="12" y="86" font-size="11" fill="#1a1a1a" text-anchor="start">3</text>
+<rect x="54" y="24" width="134" height="188" fill="#ffffff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="60" y="38" font-size="11" fill="#1a1a1a" text-anchor="start">0</text>
+<rect x="55" y="41" width="132" height="16" fill="#0078d7"/>
+<text x="60" y="54" font-size="11" fill="#ffffff" text-anchor="start">1</text>
+<text x="60" y="70" font-size="11" fill="#1a1a1a" text-anchor="start">2</text>
+<text x="60" y="86" font-size="11" fill="#1a1a1a" text-anchor="start">10</text>
+<text x="60" y="102" font-size="11" fill="#1a1a1a" text-anchor="start">11 [ALIAS-&gt;1,2]</text>
+<text x="60" y="118" font-size="11" fill="#1a1a1a" text-anchor="start">100*</text>
+<rect x="190" y="24" width="146" height="188" fill="#ffffff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="196" y="38" font-size="11" fill="#1a1a1a" text-anchor="start">2:alias(ALWY)</text>
+<text x="196" y="54" font-size="11" fill="#1a1a1a" text-anchor="start">1(RAND)</text>
+<text x="196" y="70" font-size="11" fill="#1a1a1a" text-anchor="start">0(ONCE)</text>
+<rect x="338" y="24" width="114" height="188" fill="#f0f0f0" stroke="#7a7a7a" stroke-width="1"/>
+<text x="344" y="38" font-size="11" fill="#1a1a1a" text-anchor="start">A0:head</text>
+<text x="344" y="54" font-size="11" fill="#1a1a1a" text-anchor="start">0:body</text>
+<rect x="6" y="220" width="30" height="26" rx="2" fill="#e1e1e1" stroke="#7a7a7a" stroke-width="1"/>
+<text x="21.0" y="237.0" font-size="12" fill="#1a1a1a" text-anchor="middle">▼</text>
+<text x="44" y="238" font-size="11" fill="#1a1a1a" text-anchor="start">1234 KB/56 Files.</text>
+<rect x="214" y="220" width="40" height="26" rx="2" fill="#e1e1e1" stroke="#7a7a7a" stroke-width="1"/>
+<text x="234.0" y="237.0" font-size="12" fill="#1a1a1a" text-anchor="middle">GO</text>
+<rect x="264" y="227" width="12" height="12" fill="#ffffff" stroke="#7a7a7a" stroke-width="1"/>
+<path d="M266.5 233.5 L269 236 L273.5 230" fill="none" stroke="#1a1a1a" stroke-width="1.6"/>
+<text x="283" y="237.5" font-size="11" fill="#1a1a1a" text-anchor="start">Sort</text>
+<rect x="318" y="227" width="12" height="12" fill="#ffffff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="337" y="237.5" font-size="11" fill="#1a1a1a" text-anchor="start">Copy</text>
+<rect x="376" y="227" width="12" height="12" fill="#ffffff" stroke="#7a7a7a" stroke-width="1"/>
+<path d="M378.5 233.5 L381 236 L385.5 230" fill="none" stroke="#1a1a1a" stroke-width="1.6"/>
+<text x="395" y="237.5" font-size="11" fill="#1a1a1a" text-anchor="start">Script</text>
+<text x="10" y="262" font-size="11" fill="#555555" text-anchor="start">「GO」は、メニューの「ID Multi Select」をオンにしたときだけ現れます。</text>
+</svg>

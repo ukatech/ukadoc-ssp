@@ -2,86 +2,87 @@
 
 ## Ghost
 
-Character data, or the part that makes up its pseudo-AI.<br>
-The ghost is the part that governs the character’s “personality,” enabling it to respond in various ways and have conversations—in other words, its “heart” or “soul.”<br>
-Of course, a “soul” alone cannot take shape, so the term usually refers to something packaged with a “shell” as a set, ready to use.<br>
-Depending on the context, the term can also be used in a vague, genre-like sense, much like “Ukagaka,” described below.
+A ghost is character data, or the part of that data that makes up its simulated AI.<br>
+The ghost governs a character's “personality”: it is the character's “heart” or “soul,” allowing it to respond and hold conversations.<br>
+However, a “soul” cannot take shape on its own, so the term usually refers to a package that includes a shell and is ready to use.<br>
+Depending on the context, the word can also refer loosely to the genre, much like “Ukagaka” below.
 
 ## Shell
 
-The data for a ghost’s standing illustration.<br>
-It is the visible part that governs how the character is displayed. While this is less true nowadays, historically there have been many male developers, so many shells depict women (\^\_^;). There are also shells depicting men, animals, and non-living things, as well as “Moeless” shells intended simply for use as information tools.<br>
-You can use multiple shells with a ghost and switch between them from the “Shell” menu.
+A shell is the data for a ghost's character graphics.<br>
+It governs the character's visual appearance. Historically, many shells have depicted women, but there are also men, animals, inanimate objects, and “Moeless” shells designed simply as information tools.<br>
+A ghost can have multiple shells, which you can switch between from the “Shell” menu.
 
 ## Balloon
 
-In short, a “speech bubble.” It is a small window for displaying a ghost’s conversations.<br>
-Like shells, balloons come in many different designs and are widely available for easy installation.
+A balloon is essentially a speech bubble: a small window that displays a ghost's dialogue.<br>
+Like shells, balloons are available in a wide variety of designs and are easy to install.
 
 ## Network update
 
-A feature that detects changes to files that make up a ghost or other content, one file at a time over the Internet, then downloads and overwrites only the updated files.<br>
-This saves users the trouble of repeatedly visiting distribution sites to check for updates, downloading a complete archive when one is available, and installing it over the existing content.<br>
-In addition to ghosts, SSP provides this feature for shells, balloons, headlines, and plugins.<br>
-You can update ghosts from the [right-click menu](../howto/rclick.md). Depending on your [Preferences](../config/ghost.md), you can also update shells and balloons from the right-click menu. You can update all of these, as well as other content, from [Explorer](../functions/explorer/index.md).
+Network update detects changes to the individual files that make up a ghost or other component over the Internet, downloading and overwriting only the updated files.<br>
+This saves users the trouble of repeatedly visiting distribution sites to check for updates, downloading entire archives, and installing them over existing files.<br>
+In addition to ghosts, SSP provides the same feature for shells, balloons, headlines, and plugins.<br>
+You can update ghosts from the [right-click menu](../howto/rclick.md). Depending on your [Preferences](../config/ghost.md), you can also update shells and balloons from the right-click menu. You can update all of these and other components from [Explorer](../functions/explorer/index.md).
 
 ## Headline
 
-A feature that automatically retrieves update information from specific sites and displays it as a list.<br>
-The headline feature can be extended with plugins. To make a plugin available, **drag** its package onto the currently displayed ghost, or extract it into the headline folder and restart SSP.<br>
-There is also a feature that automatically checks for headlines.
+This feature retrieves updates and other information from a particular site and displays them in a list.<br>
+The headline feature can be extended with plugins (headline sensors). To make SSP recognize one, **drop** its package onto the currently displayed ghost, or extract it into the headline folder and exit SSP once.<br>
+You can also have SSP check these headlines automatically at regular intervals, but this feature is initially off.
 
-## Sakura side/Uningyu side
+## Sakura side/Unyuu side
 
-In the days when characters were called “Fake XX,” and in the default ghost for “Nani ka,” the main character was called Sakura and the secondary character was called Unyuu. These terms are remnants of those names.<br>
-In “Emily,” SSP’s default ghost, the cat-eared woman is the “Sakura side,” and Teddy, the mysterious creature, is the “Unyuu side.”<br>
-The terms `\h` side/`\u` side, `\0` side/`\1` side, `\p0` side/`\p1` side, main character/secondary character, and main character/partner all mean the same thing.
+These names date back to the days when the software was called “偽○○” and to the default ghost of “何か”: the main character was named Sakura and the sub-character Unyuu.<br>
+In SSP's default ghost “Emily,” the woman with cat ears is on the “Sakura side,” while the mysterious creature Teddy is on the “Unyuu side.”<br>
+The `\h` side/`\u` side, `\0` side/`\1` side, `\p0` side/`\p1` side, main character/sub-character, and main character/partner are all names for the same distinction.
 
 ## SHIORI
 
-The name of a system used to create a “ghost.”<br>
-It is usually provided as a Windows DLL, but is designed to be operating-system independent.
+SHIORI is the name of the system used to build a ghost.<br>
+It is usually provided as a Windows DLL, but is designed to be OS-independent.
 
 ## MAKOTO
 
-A mechanism for replacing certain words in text received from a ghost or through SSTP communication.<br>
-It can be used to change the character’s way of speaking, such as by changing word endings.<br>
-It is also usually provided as a Windows DLL, but is designed to be operating-system independent.<br>
-Some implementations take this idea further and play music or provide special features.
+MAKOTO is a mechanism for replacing certain words in text from ghosts or SSTP communications.<br>
+It can be used for effects such as changing speech patterns by altering word endings.<br>
+It is also usually provided as a Windows DLL, but is designed to be OS-independent.<br>
+Some implementations extend the concept to play music or provide special features.
 
 ## SERIKO
 
-Shell animation.<br>
-In SSP and Ukagaka, this term may refer to the specifications for shell animation.
+SERIKO refers to shell animation.<br>
+In SSP and Ukagaka, the term sometimes refers to the specification for shell animation.
 
 ## MAYUNA
 
-The shell dress-up mechanism.<br>
-In SSP and Ukagaka, dress-up is implemented as a type of SERIKO (animation).
+MAYUNA is the mechanism for changing a shell's clothing and accessories.<br>
+In SSP and Ukagaka, Dressup is implemented as a type of SERIKO (animation).
 
 ## Sakura Script
 
-A string used by ghosts and SSTP, decorated with tags that represent commands for controlling a character’s expressions, opening specific URLs, and displaying text or images in a balloon.
+Sakura Script is a string used by ghosts, SSTP, and other components, decorated with tags that represent commands such as controlling a character's expression, opening a specific URL, or displaying text or images in a balloon.
 
 ## Surface
 
-Also called a “surface.”<br>
-A part or element that corresponds to a single “frame” in a shell or in content containing images, such as a balloon.<br>
-In shells, each surface corresponds to a character expression. Dress-up and animation are also represented by combining or sequencing surfaces.
+Also spelled “surfaces” in some contexts.<br>
+A surface is a part or element corresponding to a single “frame” of a shell or other content containing images, such as a balloon.<br>
+In a shell, each character expression has its own surface, and Dressup and animation are also represented by sequences or combinations of surfaces.
 
 ## SSTP
 
-Short for Sakura Script Transfer Protocol. It is a mechanism for sending and receiving Sakura Script over a network.<br>
-It seems to be called “poison radio waves,” too……(\^\_^;)
+SSTP stands for Sakura Script Transfer Protocol. It is a mechanism for exchanging Sakura Script over a network.<br>
+It is also sometimes called “poison radio waves.”
 
 ## Ukagaka
 
-Pronounced “Ukagaka.”<br>
-Originally, it was one type of application called a desktop mascot.<br>
-Today, however, the term is also used vaguely to refer to the genre or community surrounding character data called “ghosts,” including those that run only on compatible applications such as SSP.
+The name is pronounced “ukagaka.”<br>
+Originally, it was an application of the type known as a desktop mascot.<br>
+Today, it is also a loose name for the genre and community surrounding character data called “ghosts,” including those that run only on compatible applications such as SSP.
 
 ## Baseware
 
-A general term for the software “Ukagaka” and its compatible applications. SSP is one of these applications.<br>
-The term comes from the fact that this software provides the environment that ghosts run on.<br>
-As mentioned above, the term “Ukagaka” now has a broad and ambiguous meaning, so “MATERIA” is generally used when referring specifically to Ukagaka as baseware.
+Baseware is the collective term for Ukagaka as software and its compatible applications. SSP is one such application.<br>
+The name comes from the fact that this software provides the environment in which a ghost runs.<br>
+As noted above, “Ukagaka” now has a broad and ambiguous meaning, so when referring specifically to Ukagaka as baseware, it is generally called “MATERIA.”<br>
+Other baseware is listed in the [links](links.md#ssp以外のベースウェア).

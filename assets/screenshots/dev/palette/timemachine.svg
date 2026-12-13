@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 394 148" width="394" height="148" font-family="'Yu Gothic UI','Meiryo UI','Segoe UI',sans-serif" role="img" aria-label="現在時刻の仮想的変更の模式図">
+<title>現在時刻の仮想的変更の模式図</title>
+<rect x="0.5" y="0.5" width="393" height="147" fill="#f0f0f0" stroke="#5a5a5a" stroke-width="1"/>
+<text x="104" y="30" font-size="12" fill="#1a1a1a" text-anchor="end">変更先時刻 :</text>
+<rect x="112" y="14" width="130" height="24" fill="#ffffff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="120" y="31" font-size="12" fill="#1a1a1a" text-anchor="start">2026/12/31</text>
+<rect x="250" y="14" width="130" height="24" fill="#ffffff" stroke="#7a7a7a" stroke-width="1"/>
+<text x="258" y="31" font-size="12" fill="#1a1a1a" text-anchor="start">23:59:50</text>
+<text x="104" y="66" font-size="12" fill="#1a1a1a" text-anchor="end">現在時刻 :</text>
+<text x="116" y="66" font-size="12" fill="#1a1a1a" text-anchor="start">2026/12/31(Thu) 23:59:55 &gt;&gt;</text>
+<text x="104" y="90" font-size="12" fill="#1a1a1a" text-anchor="end">システム時刻 :</text>
+<text x="116" y="90" font-size="12" fill="#1a1a1a" text-anchor="start">2026/12/13(Sun) 12:00:00</text>
+<rect x="212" y="108" width="80" height="28" rx="2" fill="#e1e1e1" stroke="#7a7a7a" stroke-width="1"/>
+<text x="252.0" y="126.0" font-size="12" fill="#1a1a1a" text-anchor="middle">適用(A)</text>
+<rect x="300" y="108" width="80" height="28" rx="2" fill="#e1e1e1" stroke="#7a7a7a" stroke-width="1"/>
+<text x="340.0" y="126.0" font-size="12" fill="#1a1a1a" text-anchor="middle">リセット(R)</text>
+</svg>
