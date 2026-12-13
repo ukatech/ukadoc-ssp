@@ -1,152 +1,118 @@
 # Basic usage: Right-click menu
 
-**Right-click** a character to open the right-click menu (owner-drawn menu).<br>
+**Right-click** a character to open the right-click menu (owner-draw menu).<br>
 Most SSP operations are performed through this menu.
 
-The right-click menu generally differs between the main character (Emily in Emily/Phase4.5) and the sub-characters (Teddy and Emilio in Emily/Phase4.5). Sub-character menus are shorter and contain only some of the items.<br>
-In the descriptions on this page, items marked <strong>【Sub】</strong> also appear in sub-character menus.
+If a character moves off-screen, **right-click** the SSP icon in the notification area (system tray) at the bottom right of the screen. This opens the same menu as right-clicking the main character.
 
-You can also display the main character's right-click menu by **right-clicking** the taskbar icon.<br>
-If both the main character and sub-characters disappear off-screen, don't panic.
+The right-click menus for the main character (Emily in Emily/Phase4.5) and sub-characters (Teddy and Emilio in Emily/Phase4.5) usually differ. The sub-character menu is shorter and contains only some of the items.<br>
+Items marked <strong>【Sub】</strong> in the descriptions on this page also appear in the sub-character menu.
 
 !!! tip "ヒント"
 
     ![Emily/Phase4.5 menu](../assets/screenshots/howto/rclick/1.png)<br>
-    *Menu item names may vary depending on the ghost* (the image shows the Emily/Phase4.5 menu).<br>
-    If you find them confusing, you can turn off ghost-defined menu labels under "[Ghost (1)](../config/ghost.md)" in Preferences.
+    *Menu item names may differ depending on the ghost* (the image shows the Emily/Phase4.5 menu).<br>
+    If you find this confusing, you can turn off ghost-defined menu labels under "[Ghost (1)](../config/ghost.md)" in Preferences.
 
-## Menu items
+## Menu layout
 
-Click an item to see its description.<br>
-![Default right-click menu](../assets/screenshots/howto/rclick/0.png)
+![Right-click menu diagram](../assets/screenshots/howto/rclick/menu.svg)
 
-- [1,Recommendations【Sub】](#1おすすめサブ)
-- [2,Portal sites](#2ポータルサイト)
-- [3,Network update](#3ネットワーク更新)
-- [4,Uninstall](#4アンインストール)
-- [5,RSS/Headline](#5rssヘッドライン)
-- [6,Plugins](#6プラグイン)
-- [7,Check mail](#7メールチェック)
-- [8,Shell scale](#8シェル倍率)
-- [9,Utilities](#9機能)
-- [10,Options](#10設定)
-- [11,Change ghost](#11ゴースト切り替え)
-- [12,Call another ghost](#12他のゴーストを呼ぶ)
-- [13,Shell](#13シェル)
-- [14,Dressup【Sub】](#14着せ替えサブ)
-- [15,Balloon](#15バルーン)
-- [16,Recently used](#16最近使ったもの)
-- [17,Information](#17情報)
-- [18,Minimize](#18アイコン化)
-- [19,Language](#19language)
-- [20,Exit【Sub】](#20終了サブ)
-- [21,Exit all【Sub】](#21全て終了サブ)
+The menu is organized by function as shown. This is a schematic diagram; the actual menu items may vary or become unavailable depending on the ghost and its state.
 
-### 1,Recommendations【Sub】
+1. [Ghost-related items](#ゴーストに関する項目): Recommendations, Portal sites, Network update, Uninstall
+2. [Headlines, plugins, and mail](#ヘッドラインプラグインメール): RSS/Headline, Plugin, Check mail
+3. [Size controls](#大きさを変える項目): Shell scale, Balloon scale
+4. [Utilities and Options](#機能と設定): Utilities, Options
+5. [Ghost, shell, and balloon switching](#ゴーストシェルバルーンを切り替える項目): Change ghost, Call another ghost, Shell, Dressup, Balloon, Recently used
+6. [Information, language, and minimize](#情報言語アイコン化): Information, Language, Minimize
+7. [Exit and Exit all](#終了と全て終了): Exit, Exit all
 
-A collection of links to sites recommended by the ghost's author, ghost download sites, and more.<br>
-Select an item from the menu to open the site in your browser.<br>
-You can change the browser used under "[External applications](../config/extprog.md)" in Preferences.
+## Ghost-related items
 
-### 2,Portal sites
+- **Recommendations** **【Sub】**<br>
+  A collection of links to sites and ghost download pages recommended by the ghost or its author.<br>
+  Select a link to open the site in your browser. You can change the browser under "[External apps](../config/extprog.md)" in Preferences.
+- **Portal sites**<br>
+  ![Emily/Phase4.5 recommendations menu](../assets/screenshots/howto/rclick/2.png)<br>
+  A collection of links to sites associated with ghost and shell authors, as well as portal sites.<br>
+  Select a link to open the site in your browser. You can change the browser under "[External apps](../config/extprog.md)" in Preferences.
+- **Network update**<br>
+  Updates the ghost over the internet to the latest version.<br>
+  This option is unavailable for ghosts that do not support it.
+- **Uninstall**<br>
+  Uninstalls the current ghost.<br>
+  A confirmation screen appears when you select this, so don't worry if you select it by mistake.<br>
+  ![Uninstall confirmation screen](../assets/screenshots/howto/rclick/5.png)<br>
+  Some ghosts disable this option. To make it always available, turn on "Always show uninstall menu" under "[General](../config/ippan.md)" in Preferences.
 
-![Emily/Phase4.5 recommendations menu](../assets/screenshots/howto/rclick/2.png)<br>
-A collection of links to sites associated with ghost and shell authors, portal sites, and more.<br>
-Select an item from the menu to open the site in your browser.<br>
-You can change the browser used under "[External applications](../config/extprog.md)" in Preferences.
+## Headlines, plugins, and mail
 
-### 3,Network update
+- **RSS/Headline**<br>
+  Select an installed headline sensor to retrieve website updates.<br>
+  ⇒ "[RSS/Headline](headline.md)"
+- **Plugin**<br>
+  Launch an installed plugin. Each plugin provides different features.<br>
+  ⇒ "[Plugin](plugin.md)"
+- **Check mail**<br>
+  Checks mail according to the "[POP](../config/pop.md)" settings in Preferences.<br>
+  You can change the mail application under "[External apps](../config/extprog.md)" in Preferences.
 
-Updates the ghost over the network to bring it up to date.<br>
-This option is unavailable for ghosts that do not support it.
+## Size controls
 
-### 4,Uninstall
+- **Shell scale**<br>
+  ![Shell scale submenu](../assets/screenshots/howto/rclick/4.png){ width="353" }<br>
+  Enlarges or reduces the character's image (shell).
+- **Balloon scale**<br>
+  Enlarges or reduces the balloon (speech bubble).<br>
+  If the balloon is set to follow the shell scale ("Link balloon scale too" in Ghost preferences), its size changes with the shell scale.<br>
+  ⇒ "[Options: Ghost preferences](../config/eachghost.md)"
 
-Uninstalls the ghost.<br>
-A confirmation dialog appears after you select it, so don't worry if you click it by mistake.<br>
-![Emily/Phase4.5 recommendations menu](../assets/screenshots/howto/rclick/5.png)
+## Utilities and Options
 
-### 5,RSS/Headline
+- **Utilities**<br>
+  Opens SSP features such as Calendar, SSP messenger, and Explorer.<br>
+  ⇒ "[Utilities menu](../functions/index.md)"
+- **Options**<br>
+  Contains dialogs for configuring SSP and ghosts, as well as items for toggling some settings directly.<br>
+  ⇒ "[Options menu](../config/index.md)"
 
-Select an installed headline sensor to retrieve information.
+## Ghost, shell, and balloon switching
 
-### 6,Plugins
+- **Change ghost**<br>
+  Changes the current ghost to another ghost.<br>
+  Selecting the current ghost reloads it.
+- **Call another ghost**<br>
+  Displays another ghost while keeping the current one open. Use this to display multiple ghosts at once.
+- **Shell**<br>
+  Changes the shell used by the current ghost to another installed shell.
+- **Dressup** **【Sub】**<br>
+  Available when the shell supports Dressup. Switches between the character's available dressup options.
+- **Balloon**<br>
+  Changes the balloon (speech bubble) used by the current ghost.
+- **Recently used**<br>
+  ![Recently used submenu](../assets/screenshots/howto/rclick/3.png)<br>
+  Shows the history of ghosts, balloons, headlines, and plugins you have used.<br>
+  You can use recently accessed items again from this menu.
 
-Launches an installed plugin.<br>
-Features vary by plugin.
+## Information, language, and minimize
 
-### 7,Check mail
+- **Information**<br>
+  Displays information about SSP and the current ghost. You can also open the current ghost's readme here.<br>
+  ⇒ "[Information menu](../about/information.md)"
+- **Language**<br>
+  Changes the language of the SSP interface. The change takes effect after restarting SSP.<br>
+  This does not translate the ghost's dialogue.
+- **Minimize** (Ctrl+I)<br>
+  Minimizes the ghost. To restore it, **double-click** its icon in the notification area (system tray).
 
-Checks mail according to the "[POP](../config/pop.md)" settings in Preferences.<br>
-You can change the mail client used under "[External applications](../config/extprog.md)" in Preferences.
+## Exit and Exit all
 
-### 8,Shell scale
+- **Exit** **【Sub】** (Ctrl+W)<br>
+  When multiple ghosts are open, closes only the ghost whose menu you opened.<br>
+  Closing the last ghost also exits SSP.
+- **Exit all** **【Sub】** (Ctrl+Q)<br>
+  Closes all ghosts and exits SSP.<br>
+  If SSP is set to restore ghosts from the previous session, all those ghosts will start the next time you launch SSP. You can change startup settings under "[Ghost (1)](../config/ghost.md)" in Preferences.
 
-![Shell scale submenu](../assets/screenshots/howto/rclick/4.png){ width="353" }<br>
-Enlarges or shrinks the character's image (shell).
-
-### 9,Utilities
-
-Opens features included with SSP, such as Calendar, SSP messenger, and Explorer.<br>
-⇒ For details, see the [Utilities menu](../functions/index.md) page.
-
-### 10,Options
-
-Provides dialogs for configuring SSP and ghosts, as well as quick switches for some settings.<br>
-⇒ For details, see the [Options menu](../config/index.md) page.
-
-### 11,Change ghost
-
-Changes the current ghost to another ghost.<br>
-If you select the current ghost, it reloads.
-
-### 12,Call another ghost
-
-Displays another ghost while keeping the current ghost open.<br>
-This lets you have multiple ghosts on screen at the same time.
-
-### 13,Shell
-
-Changes the shell used by the current ghost to another installed shell.
-
-### 14,Dressup【Sub】
-
-Available when the shell supports Dressup.<br>
-You can switch between the character's available Dressup options.
-
-### 15,Balloon
-
-Changes the balloon (speech bubble) used by the current ghost.
-
-### 16,Recently used
-
-![Recently used submenu](../assets/screenshots/howto/rclick/3.png)<br>
-Shows the usage history for ghosts, balloons, headlines, and plugins.<br>
-You can use this menu to reopen recently used items.
-
-### 17,Information
-
-Displays information about SSP, the current ghost, and more.<br>
-⇒ For details, see the [Information menu](../about/information.md) page.
-
-### 18,Minimize
-
-Minimizes the ghost.<br>
-To restore it, **double-click** its icon in the system tray.
-
-### 19,Language
-
-Changes the language of SSP.<br>
-The setting takes effect after restarting.<br>
-Note: This does not translate the ghost's dialogue.
-
-### 20,Exit【Sub】
-
-If multiple ghosts are open, closes only the ghost whose menu you opened.<br>
-SSP also exits when you close the last ghost.
-
-### 21,Exit all【Sub】
-
-Closes all ghosts and exits SSP.<br>
-If the startup settings are set to restore ghosts when exiting, all ghosts will start the next time SSP starts.<br>
-You can change the startup settings under "[Ghost (1)](../config/ghost.md)" in Preferences.
+See "[Shortcut list](../functions/shortcut.md)" for a list of keyboard shortcuts.

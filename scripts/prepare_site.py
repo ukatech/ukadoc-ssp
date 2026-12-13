@@ -65,6 +65,7 @@ SITE_URL = 'https://ukatech.shillest.net/ukadoc-ssp/'
 # SSP は本体設定のヘルプボタンや `--help ファイル名` で、旧ファイル名のページを開くので、名前は変えられない
 PAGES = {
     'index': 'INDEX.md',
+    'howto': 'howto/index.md',
     'howto-boot': 'howto/boot.md',
     'howto-use': 'howto/use.md',
     'howto-rclick': 'howto/rclick.md',

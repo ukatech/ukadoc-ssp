@@ -1,39 +1,40 @@
-# Basic usage: RSS/headlines
+# Basic usage: RSS/Headlines
 
-This feature lets a ghost read summaries of websites (headlines) aloud.
+This feature lets ghosts speak summaries of updates from websites on the Internet. These updates are called “headlines”.
 
-SSP comes with several preinstalled, but you can add more.<br>
-There are headlines for well-known sites and ones that announce updates to personal websites, so give them a try.
+Several are included when you install SSP, and you can add more.<br>
+Some cover well-known sites, while others report updates from personal websites, so give them a try.
 
 SSP also supports reading RSS feeds aloud.<br>
-For sites that support RSS, using a feed may be preferable.
+For sites that support RSS, you may prefer to use that.
 
-## Checking headlines/RSS
+## Check headlines/RSS
 
-Automatic checking is OFF when you first start SSP.<br>
-To change the automatic retrieval interval or enable automatic checking, configure “[Connection (2)](../config/conn2.md)” in Preferences.
+By default, the feature that automatically checks headlines at regular intervals (automatic polling) is off.<br>
+To change the interval or turn on automatic checking, use “[Connection (2)](../config/conn2.md)” in Preferences.
 
-In either case, you can select a specific headline/RSS feed to retrieve.<br>
-Select one under “RSS/headlines” in the [right-click menu](rclick.md).
+Whether automatic checking is on or off, you can select and retrieve a specific headline or RSS feed.<br>
+Choose one from “RSS/Headline” in the [right-click menu](rclick.md).
 
-## Adding a headline sensor
+## Add a headline sensor
 
-Headline sensors are distributed just like shells and ghosts.<br>
-**Drop** the downloaded file onto the ghost as is. If its contents are not corrupted, it will be ready to use immediately.
+A component that retrieves headlines is called a headline sensor.<br>
+Headline sensors are distributed just like ghosts and shells. Simply **drop** the downloaded file onto a character. If its contents are not damaged, it will be ready to use immediately.<br>
+For instructions on dropping files, see “[Add content](add.md#追加の基本)”.
 
-## Adding RSS feeds
+## Add RSS
 
-SSP supports update notification formats (feeds) called “RSS” and “Atom” for websites, blogs, and so on.<br>
-The supported formats are as follows.
+SSP supports “RSS” and “Atom”, which are mechanisms (feeds) for reporting updates to websites, blogs, and similar sources.<br>
+The supported specifications are as follows.
 
 - RSS 0.9x / 2.0
 - RSS 1.0
 - Atom 0.3 / 1.0
 
-You can add feeds to SSP in several ways:
+There are several ways to add a feed to SSP.
 
-- Drag and drop an icon labeled RSS or Atom on a site onto the character
-- Drag and drop the URL of a site that supports RSS directly from the address bar or a link onto the character (automatic recognition = RSS Auto Discovery)
-- Enter either of the URLs above, for example by pasting it into the “Address bar” accessible from “Utilities” in the right-click menu
+- Drag and drop an icon labeled RSS or Atom from a site onto a character.
+- Drag and drop the URL of an RSS-enabled site directly from your browser's address bar or a link onto a character (automatic recognition using RSS Auto Discovery).
+- Enter one of the URLs above, for example by pasting it into the “Address bar”, which you can open from “Utilities” in the right-click menu.
 
-Depending on how each site is set up, all of these methods produce much the same result.
+Depending on how each site is written, all methods produce roughly the same result.

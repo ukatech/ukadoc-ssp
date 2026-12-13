@@ -1,5 +1,6 @@
 nav:
-  - 啟動: boot.md
+  - index.md
+  - 安裝與啟動: boot.md
   - 與人格互動: use.md
   - 按右鍵選單: rclick.md
   - 新增內容: add.md

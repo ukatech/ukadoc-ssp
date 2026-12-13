@@ -1,5 +1,6 @@
 nav:
-  - 起動する: boot.md
+  - index.md
+  - インストールと起動: boot.md
   - ゴーストとあそぶ: use.md
   - 右クリックメニュー: rclick.md
   - コンテンツを追加する: add.md

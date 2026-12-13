@@ -1,15 +1,15 @@
 # Basic usage: Plugins
 
-SSP normally comes with several features, such as Calendar, but you can extend its functionality further with plugins.<br>
-There are several plugins available, including ones for freeing memory and monitoring battery status, so give them a try.
+SSP comes with several features, such as Calendar. You can add more features by installing plugins.<br>
+Plugins for tasks such as freeing memory and monitoring battery status are available, so give them a try.
 
-## Adding a plugin
+## Adding plugins
 
-Plugins are distributed in the same way as “shells” and “ghosts.”<br>
-Simply **drop** the downloaded file onto a character. If the contents are intact, the plugin will be ready to use right away.
+Plugins are distributed in the same way as ghosts and shells.<br>
+**Drop** the downloaded file onto the character as it is. If the contents are not damaged, the plugin will be ready to use immediately.<br>
+For instructions on dropping files, see [Adding content](add.md#追加の基本).
 
-## Configuring and running a plugin
+## Configuring and running plugins
 
-The menu that appears when you right-click a character has a “Plugins” item.<br>
-All installed plugins are listed here.<br>
-Select one to open its settings screen or run its features.
+The menu that appears when you right-click the character has a “Plugin” item, where all installed plugins are displayed.<br>
+Select a plugin to open its settings screen or run its feature.

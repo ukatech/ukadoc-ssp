@@ -1,5 +1,6 @@
 nav:
-  - Launch SSP: boot.md
+  - index.md
+  - Installation and startup: boot.md
   - Interact with ghosts: use.md
   - Right-click menu: rclick.md
   - Add content: add.md
